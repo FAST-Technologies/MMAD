@@ -8,4 +8,6 @@ pandas>=2.3.3
 scikit-learn>=1.8.0
 scipy>=1.16.3
 seaborn>=0.13.2
+shap>=0.52.0
+statsmodels>=0.14.6
 tabulate>=0.10.0
