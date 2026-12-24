@@ -1,5 +1,5 @@
 Model,Features,repeat,roc_auc
-ExtraTrees_fixed,Only_f17_f18_12,1,0.8994538089387192
+ExtraTrees_fixed,Only_f17_f18_12,1,0.8994538089387191
 ExtraTrees_fixed,Only_f17_f18_12,2,0.8758831208723699
 ExtraTrees_fixed,Only_f17_f18_12,3,0.885875825526033
 ExtraTrees_fixed,All_30,1,0.8351731684841038

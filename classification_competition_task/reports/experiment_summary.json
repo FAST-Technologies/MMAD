@@ -23,12 +23,12 @@
   "n_repeats": 3,
   "random_state": 42,
   "primary_repeat_roc_auc": [
-    0.8994538089387192,
+    0.8994538089387191,
     0.8758831208723699,
     0.885875825526033
   ],
-  "primary_mean_roc_auc": 0.8870709184457074,
-  "primary_std_roc_auc": 0.011830702400757,
+  "primary_mean_roc_auc": 0.8870709184457072,
+  "primary_std_roc_auc": 0.011830702400756942,
   "bilateral_experiment": [
     {
       "Features": "Baseline_12",
