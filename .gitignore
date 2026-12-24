@@ -6,6 +6,8 @@ __pycache__/
 # C extensions
 *.so
 
+classification_competition_task/output_data/
+
 # Distribution / packaging
 .Python
 build/
