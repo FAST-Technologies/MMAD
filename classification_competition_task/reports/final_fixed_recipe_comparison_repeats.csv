@@ -1,0 +1,10 @@
+Model,Repeat,ROC-AUC
+ExtraTrees_old_fixed,1,0.9066195668868069
+ExtraTrees_old_fixed,2,0.8712467362924283
+ExtraTrees_old_fixed,3,0.8826505145138996
+ExtraTrees_old_3_seeds,1,0.9056740516049762
+ExtraTrees_old_3_seeds,2,0.8711699431730917
+ExtraTrees_old_3_seeds,3,0.8830296805406236
+Stack_old_ET_RF_KNN,1,0.9189736599600676
+Stack_old_ET_RF_KNN,2,0.9010712640147442
+Stack_old_ET_RF_KNN,3,0.9186568883428045

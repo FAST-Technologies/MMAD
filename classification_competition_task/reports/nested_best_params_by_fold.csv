@@ -1,78 +1,78 @@
 Model,Repeat,Fold,Outer ROC-AUC,Best inner ROC-AUC,Best params
 ExtraTrees,1,1,0.8766233766233766,0.8076918830595301,"{'select': SelectPercentile(percentile=50,
-                 score_func=functools.partial(<function mutual_info_classif at 0x727511cee980>, random_state=42)), 'model__n_estimators': 800, 'model__min_samples_split': 2, 'model__min_samples_leaf': 1, 'model__max_features': 0.3, 'model__max_depth': 25, 'model__criterion': 'entropy', 'model__class_weight': None}"
+                 score_func=functools.partial(<function mutual_info_classif at 0x72e75e579a80>, random_state=42)), 'model__n_estimators': 800, 'model__min_samples_split': 2, 'model__min_samples_leaf': 1, 'model__max_features': 0.3, 'model__max_depth': 25, 'model__criterion': 'entropy', 'model__class_weight': None}"
 ExtraTrees,1,2,0.9074463118580767,0.7692875772711975,"{'select': 'passthrough', 'model__n_estimators': 600, 'model__min_samples_split': 2, 'model__min_samples_leaf': 1, 'model__max_features': 0.7, 'model__max_depth': 20, 'model__criterion': 'gini', 'model__class_weight': 'balanced'}"
 ExtraTrees,1,3,0.9022028564512224,0.8201737815050824,"{'select': SelectPercentile(percentile=50,
-                 score_func=functools.partial(<function mutual_info_classif at 0x727511cee980>, random_state=42)), 'model__n_estimators': 600, 'model__min_samples_split': 2, 'model__min_samples_leaf': 1, 'model__max_features': 0.7, 'model__max_depth': 15, 'model__criterion': 'entropy', 'model__class_weight': None}"
+                 score_func=functools.partial(<function mutual_info_classif at 0x72e75e579a80>, random_state=42)), 'model__n_estimators': 600, 'model__min_samples_split': 2, 'model__min_samples_leaf': 1, 'model__max_features': 0.7, 'model__max_depth': 15, 'model__criterion': 'entropy', 'model__class_weight': None}"
 ExtraTrees,1,4,0.8487049140643912,0.7790950652948502,"{'select': 'passthrough', 'model__n_estimators': 400, 'model__min_samples_split': 2, 'model__min_samples_leaf': 1, 'model__max_features': 0.4, 'model__max_depth': 20, 'model__criterion': 'entropy', 'model__class_weight': 'balanced'}"
 ExtraTrees,1,5,0.8766642459452918,0.7763377318016248,"{'select': SelectPercentile(percentile=75,
-                 score_func=functools.partial(<function mutual_info_classif at 0x727511cee980>, random_state=42)), 'model__n_estimators': 1000, 'model__min_samples_split': 2, 'model__min_samples_leaf': 1, 'model__max_features': 0.4, 'model__max_depth': 30, 'model__criterion': 'gini', 'model__class_weight': None}"
+                 score_func=functools.partial(<function mutual_info_classif at 0x72e75e579a80>, random_state=42)), 'model__n_estimators': 1000, 'model__min_samples_split': 2, 'model__min_samples_leaf': 1, 'model__max_features': 0.4, 'model__max_depth': 30, 'model__criterion': 'gini', 'model__class_weight': None}"
 ExtraTrees,2,1,0.7967772967772967,0.8287221044573986,"{'select': SelectPercentile(percentile=75,
-                 score_func=functools.partial(<function mutual_info_classif at 0x727511cee980>, random_state=42)), 'model__n_estimators': 800, 'model__min_samples_split': 2, 'model__min_samples_leaf': 1, 'model__max_features': 0.2, 'model__max_depth': 20, 'model__criterion': 'entropy', 'model__class_weight': 'balanced'}"
+                 score_func=functools.partial(<function mutual_info_classif at 0x72e75e579a80>, random_state=42)), 'model__n_estimators': 800, 'model__min_samples_split': 2, 'model__min_samples_leaf': 1, 'model__max_features': 0.2, 'model__max_depth': 20, 'model__criterion': 'entropy', 'model__class_weight': 'balanced'}"
 ExtraTrees,2,2,0.8991596638655462,0.7704013674123669,"{'select': SelectPercentile(percentile=75,
-                 score_func=functools.partial(<function mutual_info_classif at 0x727511cee980>, random_state=42)), 'model__n_estimators': 400, 'model__min_samples_split': 2, 'model__min_samples_leaf': 1, 'model__max_features': 0.3, 'model__max_depth': 30, 'model__criterion': 'gini', 'model__class_weight': 'balanced'}"
+                 score_func=functools.partial(<function mutual_info_classif at 0x72e75e579a80>, random_state=42)), 'model__n_estimators': 400, 'model__min_samples_split': 2, 'model__min_samples_leaf': 1, 'model__max_features': 0.3, 'model__max_depth': 30, 'model__criterion': 'gini', 'model__class_weight': 'balanced'}"
 ExtraTrees,2,3,0.8344226579520697,0.7882015803464871,"{'select': SelectPercentile(percentile=75,
-                 score_func=functools.partial(<function mutual_info_classif at 0x727511cee980>, random_state=42)), 'model__n_estimators': 600, 'model__min_samples_split': 2, 'model__min_samples_leaf': 1, 'model__max_features': 0.3, 'model__max_depth': 20, 'model__criterion': 'gini', 'model__class_weight': 'balanced'}"
+                 score_func=functools.partial(<function mutual_info_classif at 0x72e75e579a80>, random_state=42)), 'model__n_estimators': 600, 'model__min_samples_split': 2, 'model__min_samples_leaf': 1, 'model__max_features': 0.3, 'model__max_depth': 20, 'model__criterion': 'gini', 'model__class_weight': 'balanced'}"
 ExtraTrees,2,4,0.8361171629145484,0.7409867184257429,"{'select': 'passthrough', 'model__n_estimators': 800, 'model__min_samples_split': 2, 'model__min_samples_leaf': 2, 'model__max_features': 0.4, 'model__max_depth': 20, 'model__criterion': 'gini', 'model__class_weight': 'balanced'}"
 ExtraTrees,2,5,0.916243040426047,0.7968636618445322,"{'select': SelectPercentile(percentile=75,
-                 score_func=functools.partial(<function mutual_info_classif at 0x727511cee980>, random_state=42)), 'model__n_estimators': 600, 'model__min_samples_split': 2, 'model__min_samples_leaf': 1, 'model__max_features': 0.4, 'model__max_depth': 25, 'model__criterion': 'gini', 'model__class_weight': None}"
+                 score_func=functools.partial(<function mutual_info_classif at 0x72e75e579a80>, random_state=42)), 'model__n_estimators': 600, 'model__min_samples_split': 2, 'model__min_samples_leaf': 1, 'model__max_features': 0.4, 'model__max_depth': 25, 'model__criterion': 'gini', 'model__class_weight': None}"
 ExtraTrees,3,1,0.8013468013468014,0.8114634242085222,"{'select': SelectPercentile(percentile=75,
-                 score_func=functools.partial(<function mutual_info_classif at 0x727511cee980>, random_state=42)), 'model__n_estimators': 600, 'model__min_samples_split': 4, 'model__min_samples_leaf': 1, 'model__max_features': 0.4, 'model__max_depth': 15, 'model__criterion': 'entropy', 'model__class_weight': 'balanced'}"
-ExtraTrees,3,2,0.8095238095238095,0.8199057468515862,"{'select': 'passthrough', 'model__n_estimators': 400, 'model__min_samples_split': 4, 'model__min_samples_leaf': 1, 'model__max_features': 0.5, 'model__max_depth': 20, 'model__criterion': 'gini', 'model__class_weight': None}"
+                 score_func=functools.partial(<function mutual_info_classif at 0x72e75e579a80>, random_state=42)), 'model__n_estimators': 600, 'model__min_samples_split': 4, 'model__min_samples_leaf': 1, 'model__max_features': 0.4, 'model__max_depth': 15, 'model__criterion': 'entropy', 'model__class_weight': 'balanced'}"
+ExtraTrees,3,2,0.8095238095238095,0.8199284411144765,"{'select': 'passthrough', 'model__n_estimators': 400, 'model__min_samples_split': 4, 'model__min_samples_leaf': 1, 'model__max_features': 0.5, 'model__max_depth': 20, 'model__criterion': 'gini', 'model__class_weight': None}"
 ExtraTrees,3,3,0.9141854272573227,0.769221633757143,"{'select': 'passthrough', 'model__n_estimators': 800, 'model__min_samples_split': 2, 'model__min_samples_leaf': 1, 'model__max_features': 0.3, 'model__max_depth': None, 'model__criterion': 'entropy', 'model__class_weight': 'balanced'}"
 ExtraTrees,3,4,0.8910675381263615,0.7676331071626384,"{'select': 'passthrough', 'model__n_estimators': 600, 'model__min_samples_split': 2, 'model__min_samples_leaf': 1, 'model__max_features': 0.5, 'model__max_depth': 30, 'model__criterion': 'gini', 'model__class_weight': None}"
 ExtraTrees,3,5,0.9036552892762043,0.7885634558518345,"{'select': 'passthrough', 'model__n_estimators': 800, 'model__min_samples_split': 2, 'model__min_samples_leaf': 2, 'model__max_features': 0.7, 'model__max_depth': 25, 'model__criterion': 'gini', 'model__class_weight': None}"
 RandomForest,1,1,0.82996632996633,0.7438020127971109,"{'select': SelectPercentile(percentile=50,
-                 score_func=functools.partial(<function mutual_info_classif at 0x727511cee980>, random_state=42)), 'model__n_estimators': 800, 'model__min_samples_split': 2, 'model__min_samples_leaf': 1, 'model__max_features': 0.4, 'model__max_depth': None, 'model__class_weight': 'balanced'}"
+                 score_func=functools.partial(<function mutual_info_classif at 0x72e75e579a80>, random_state=42)), 'model__n_estimators': 800, 'model__min_samples_split': 2, 'model__min_samples_leaf': 1, 'model__max_features': 0.4, 'model__max_depth': None, 'model__class_weight': 'balanced'}"
 RandomForest,1,2,0.8627450980392156,0.7061878952122854,"{'select': 'passthrough', 'model__n_estimators': 600, 'model__min_samples_split': 2, 'model__min_samples_leaf': 2, 'model__max_features': 0.8, 'model__max_depth': 20, 'model__class_weight': 'balanced'}"
 RandomForest,1,3,0.8612926652142339,0.7723102197127784,"{'select': 'passthrough', 'model__n_estimators': 600, 'model__min_samples_split': 2, 'model__min_samples_leaf': 1, 'model__max_features': 0.6, 'model__max_depth': 30, 'model__class_weight': 'balanced_subsample'}"
 RandomForest,1,4,0.8288549987896393,0.7331264280780063,"{'select': SelectPercentile(percentile=75,
-                 score_func=functools.partial(<function mutual_info_classif at 0x727511cee980>, random_state=42)), 'model__n_estimators': 1000, 'model__min_samples_split': 2, 'model__min_samples_leaf': 1, 'model__max_features': 0.4, 'model__max_depth': 15, 'model__class_weight': 'balanced'}"
+                 score_func=functools.partial(<function mutual_info_classif at 0x72e75e579a80>, random_state=42)), 'model__n_estimators': 1000, 'model__min_samples_split': 2, 'model__min_samples_leaf': 1, 'model__max_features': 0.4, 'model__max_depth': 15, 'model__class_weight': 'balanced'}"
 RandomForest,1,5,0.7496974098281288,0.7043479275545274,"{'select': SelectPercentile(percentile=75,
-                 score_func=functools.partial(<function mutual_info_classif at 0x727511cee980>, random_state=42)), 'model__n_estimators': 800, 'model__min_samples_split': 2, 'model__min_samples_leaf': 1, 'model__max_features': 0.8, 'model__max_depth': 10, 'model__class_weight': 'balanced_subsample'}"
+                 score_func=functools.partial(<function mutual_info_classif at 0x72e75e579a80>, random_state=42)), 'model__n_estimators': 800, 'model__min_samples_split': 2, 'model__min_samples_leaf': 1, 'model__max_features': 0.8, 'model__max_depth': 10, 'model__class_weight': 'balanced_subsample'}"
 RandomForest,2,1,0.7113997113997114,0.7921996751653615,"{'select': 'passthrough', 'model__n_estimators': 800, 'model__min_samples_split': 2, 'model__min_samples_leaf': 1, 'model__max_features': 'sqrt', 'model__max_depth': 15, 'model__class_weight': None}"
 RandomForest,2,2,0.8060224089635855,0.7031702224701984,"{'select': SelectPercentile(percentile=50,
-                 score_func=functools.partial(<function mutual_info_classif at 0x727511cee980>, random_state=42)), 'model__n_estimators': 1000, 'model__min_samples_split': 4, 'model__min_samples_leaf': 1, 'model__max_features': 0.8, 'model__max_depth': 30, 'model__class_weight': 'balanced'}"
+                 score_func=functools.partial(<function mutual_info_classif at 0x72e75e579a80>, random_state=42)), 'model__n_estimators': 1000, 'model__min_samples_split': 4, 'model__min_samples_leaf': 1, 'model__max_features': 0.8, 'model__max_depth': 30, 'model__class_weight': 'balanced'}"
 RandomForest,2,3,0.8102154442023723,0.7171309700422565,"{'select': SelectPercentile(percentile=75,
-                 score_func=functools.partial(<function mutual_info_classif at 0x727511cee980>, random_state=42)), 'model__n_estimators': 600, 'model__min_samples_split': 2, 'model__min_samples_leaf': 1, 'model__max_features': 0.4, 'model__max_depth': 20, 'model__class_weight': 'balanced'}"
+                 score_func=functools.partial(<function mutual_info_classif at 0x72e75e579a80>, random_state=42)), 'model__n_estimators': 600, 'model__min_samples_split': 2, 'model__min_samples_leaf': 1, 'model__max_features': 0.4, 'model__max_depth': 20, 'model__class_weight': 'balanced'}"
 RandomForest,2,4,0.8047688211086904,0.7319401629032188,"{'select': 'passthrough', 'model__n_estimators': 800, 'model__min_samples_split': 2, 'model__min_samples_leaf': 1, 'model__max_features': 0.6, 'model__max_depth': 20, 'model__class_weight': 'balanced'}"
 RandomForest,2,5,0.8530622125393368,0.7475121163727095,"{'select': SelectPercentile(percentile=75,
-                 score_func=functools.partial(<function mutual_info_classif at 0x727511cee980>, random_state=42)), 'model__n_estimators': 800, 'model__min_samples_split': 4, 'model__min_samples_leaf': 1, 'model__max_features': 0.6, 'model__max_depth': 15, 'model__class_weight': 'balanced_subsample'}"
+                 score_func=functools.partial(<function mutual_info_classif at 0x72e75e579a80>, random_state=42)), 'model__n_estimators': 800, 'model__min_samples_split': 4, 'model__min_samples_leaf': 1, 'model__max_features': 0.6, 'model__max_depth': 15, 'model__class_weight': 'balanced_subsample'}"
 RandomForest,3,1,0.7965367965367965,0.7764995387544408,"{'select': SelectPercentile(percentile=75,
-                 score_func=functools.partial(<function mutual_info_classif at 0x727511cee980>, random_state=42)), 'model__n_estimators': 1000, 'model__min_samples_split': 4, 'model__min_samples_leaf': 1, 'model__max_features': 0.4, 'model__max_depth': 30, 'model__class_weight': None}"
+                 score_func=functools.partial(<function mutual_info_classif at 0x72e75e579a80>, random_state=42)), 'model__n_estimators': 1000, 'model__min_samples_split': 4, 'model__min_samples_leaf': 1, 'model__max_features': 0.4, 'model__max_depth': 30, 'model__class_weight': None}"
 RandomForest,3,2,0.6995798319327732,0.7665198735320686,"{'select': SelectPercentile(percentile=75,
-                 score_func=functools.partial(<function mutual_info_classif at 0x727511cee980>, random_state=42)), 'model__n_estimators': 1000, 'model__min_samples_split': 2, 'model__min_samples_leaf': 2, 'model__max_features': 0.6, 'model__max_depth': 30, 'model__class_weight': 'balanced_subsample'}"
+                 score_func=functools.partial(<function mutual_info_classif at 0x72e75e579a80>, random_state=42)), 'model__n_estimators': 1000, 'model__min_samples_split': 2, 'model__min_samples_leaf': 2, 'model__max_features': 0.6, 'model__max_depth': 30, 'model__class_weight': 'balanced_subsample'}"
 RandomForest,3,3,0.8651658194141855,0.7350551142965059,"{'select': SelectPercentile(percentile=75,
-                 score_func=functools.partial(<function mutual_info_classif at 0x727511cee980>, random_state=42)), 'model__n_estimators': 600, 'model__min_samples_split': 2, 'model__min_samples_leaf': 1, 'model__max_features': 0.8, 'model__max_depth': 15, 'model__class_weight': 'balanced'}"
+                 score_func=functools.partial(<function mutual_info_classif at 0x72e75e579a80>, random_state=42)), 'model__n_estimators': 600, 'model__min_samples_split': 2, 'model__min_samples_leaf': 1, 'model__max_features': 0.8, 'model__max_depth': 15, 'model__class_weight': 'balanced'}"
 RandomForest,3,4,0.8065843621399177,0.707007934524673,"{'select': SelectPercentile(percentile=50,
-                 score_func=functools.partial(<function mutual_info_classif at 0x727511cee980>, random_state=42)), 'model__n_estimators': 400, 'model__min_samples_split': 4, 'model__min_samples_leaf': 2, 'model__max_features': 0.8, 'model__max_depth': 30, 'model__class_weight': 'balanced_subsample'}"
+                 score_func=functools.partial(<function mutual_info_classif at 0x72e75e579a80>, random_state=42)), 'model__n_estimators': 400, 'model__min_samples_split': 4, 'model__min_samples_leaf': 2, 'model__max_features': 0.8, 'model__max_depth': 30, 'model__class_weight': 'balanced_subsample'}"
 RandomForest,3,5,0.8566932946017912,0.7494514720363595,"{'select': 'passthrough', 'model__n_estimators': 400, 'model__min_samples_split': 2, 'model__min_samples_leaf': 1, 'model__max_features': 0.4, 'model__max_depth': 20, 'model__class_weight': None}"
 SVM,1,1,0.6139971139971139,0.699098608412334,"{'model__C': np.float64(5.456725485601478), 'model__class_weight': None, 'model__gamma': 'auto', 'model__kernel': 'rbf', 'select': SelectPercentile(percentile=75,
-                 score_func=functools.partial(<function mutual_info_classif at 0x727511cee980>, random_state=42))}"
+                 score_func=functools.partial(<function mutual_info_classif at 0x72e75e579a80>, random_state=42))}"
 SVM,1,2,0.6372549019607844,0.6477447437873072,"{'model__C': np.float64(38.63572613542374), 'model__class_weight': None, 'model__gamma': 'auto', 'model__kernel': 'rbf', 'select': SelectPercentile(percentile=75,
-                 score_func=functools.partial(<function mutual_info_classif at 0x727511cee980>, random_state=42))}"
+                 score_func=functools.partial(<function mutual_info_classif at 0x72e75e579a80>, random_state=42))}"
 SVM,1,3,0.7523602033405955,0.668009125816395,"{'model__C': np.float64(59.347561835142315), 'model__class_weight': None, 'model__gamma': 'scale', 'model__kernel': 'rbf', 'select': 'passthrough'}"
 SVM,1,4,0.6891793754538853,0.6502424950057661,"{'model__C': np.float64(18.93985415322833), 'model__class_weight': None, 'model__gamma': 'scale', 'model__kernel': 'rbf', 'select': SelectPercentile(percentile=75,
-                 score_func=functools.partial(<function mutual_info_classif at 0x727511cee980>, random_state=42))}"
+                 score_func=functools.partial(<function mutual_info_classif at 0x72e75e579a80>, random_state=42))}"
 SVM,1,5,0.728152989590898,0.6198550295872152,"{'model__C': np.float64(90.93797913748737), 'model__class_weight': None, 'model__gamma': 'auto', 'model__kernel': 'rbf', 'select': SelectPercentile(percentile=75,
-                 score_func=functools.partial(<function mutual_info_classif at 0x727511cee980>, random_state=42))}"
+                 score_func=functools.partial(<function mutual_info_classif at 0x72e75e579a80>, random_state=42))}"
 SVM,2,1,0.6654641654641654,0.6638722055388722,"{'model__C': np.float64(43.51267701189689), 'model__class_weight': 'balanced', 'model__gamma': 'auto', 'model__kernel': 'rbf', 'select': SelectPercentile(percentile=75,
-                 score_func=functools.partial(<function mutual_info_classif at 0x727511cee980>, random_state=42))}"
+                 score_func=functools.partial(<function mutual_info_classif at 0x72e75e579a80>, random_state=42))}"
 SVM,2,2,0.6729691876750701,0.664999911437023,"{'model__C': np.float64(1.291601644491818), 'model__class_weight': None, 'model__gamma': 'scale', 'model__kernel': 'rbf', 'select': 'passthrough'}"
 SVM,2,3,0.7729363350278382,0.6482272743810286,"{'model__C': np.float64(69.8424988191933), 'model__class_weight': None, 'model__coef0': 0.5, 'model__degree': 4, 'model__gamma': 'scale', 'model__kernel': 'poly', 'select': SelectPercentile(percentile=75,
-                 score_func=functools.partial(<function mutual_info_classif at 0x727511cee980>, random_state=42))}"
+                 score_func=functools.partial(<function mutual_info_classif at 0x72e75e579a80>, random_state=42))}"
 SVM,2,4,0.6804647785039941,0.6243449331684625,"{'model__C': np.float64(55.44359043834075), 'model__class_weight': 'balanced', 'model__gamma': 'scale', 'model__kernel': 'rbf', 'select': SelectPercentile(percentile=50,
-                 score_func=functools.partial(<function mutual_info_classif at 0x727511cee980>, random_state=42))}"
+                 score_func=functools.partial(<function mutual_info_classif at 0x72e75e579a80>, random_state=42))}"
 SVM,2,5,0.6930525296538368,0.6986415336905534,"{'model__C': np.float64(82.25369247547569), 'model__class_weight': 'balanced', 'model__gamma': 'scale', 'model__kernel': 'rbf', 'select': SelectPercentile(percentile=75,
-                 score_func=functools.partial(<function mutual_info_classif at 0x727511cee980>, random_state=42))}"
+                 score_func=functools.partial(<function mutual_info_classif at 0x72e75e579a80>, random_state=42))}"
 SVM,3,1,0.5627705627705628,0.6889585664095468,"{'model__C': np.float64(15.298123619696387), 'model__class_weight': None, 'model__coef0': 1.0, 'model__degree': 4, 'model__gamma': 'scale', 'model__kernel': 'poly', 'select': SelectPercentile(percentile=50,
-                 score_func=functools.partial(<function mutual_info_classif at 0x727511cee980>, random_state=42))}"
+                 score_func=functools.partial(<function mutual_info_classif at 0x72e75e579a80>, random_state=42))}"
 SVM,3,2,0.6146125116713352,0.7369447101333758,"{'model__C': np.float64(91.27783735662061), 'model__class_weight': 'balanced', 'model__gamma': 'scale', 'model__kernel': 'rbf', 'select': SelectPercentile(percentile=75,
-                 score_func=functools.partial(<function mutual_info_classif at 0x727511cee980>, random_state=42))}"
+                 score_func=functools.partial(<function mutual_info_classif at 0x72e75e579a80>, random_state=42))}"
 SVM,3,3,0.7027354151537158,0.6187201070032251,"{'model__C': np.float64(0.5987739789733472), 'model__class_weight': None, 'model__gamma': 'scale', 'model__kernel': 'rbf', 'select': SelectPercentile(percentile=50,
-                 score_func=functools.partial(<function mutual_info_classif at 0x727511cee980>, random_state=42))}"
+                 score_func=functools.partial(<function mutual_info_classif at 0x72e75e579a80>, random_state=42))}"
 SVM,3,4,0.6574679254417817,0.6201872604311629,"{'model__C': np.float64(85.89531638715944), 'model__class_weight': 'balanced', 'model__gamma': 'auto', 'model__kernel': 'rbf', 'select': SelectPercentile(percentile=50,
-                 score_func=functools.partial(<function mutual_info_classif at 0x727511cee980>, random_state=42))}"
+                 score_func=functools.partial(<function mutual_info_classif at 0x72e75e579a80>, random_state=42))}"
 SVM,3,5,0.739530380053256,0.6976403052981245,"{'model__C': np.float64(24.12204525379473), 'model__class_weight': 'balanced', 'model__coef0': 0.5, 'model__degree': 4, 'model__gamma': 'auto', 'model__kernel': 'poly', 'select': 'passthrough'}"
 HistGradientBoosting,1,1,0.8078403078403078,0.7498147657461383,"{'select': 'passthrough', 'model__min_samples_leaf': 15, 'model__max_leaf_nodes': 15, 'model__max_iter': 300, 'model__max_depth': None, 'model__learning_rate': 0.05, 'model__l2_regularization': 0.1}"
 HistGradientBoosting,1,2,0.8496732026143791,0.6748709194608286,"{'select': 'passthrough', 'model__min_samples_leaf': 10, 'model__max_leaf_nodes': 20, 'model__max_iter': 400, 'model__max_depth': None, 'model__learning_rate': 0.03, 'model__l2_regularization': 0.1}"
@@ -80,118 +80,118 @@ HistGradientBoosting,1,3,0.8218349068022269,0.7784119934137869,"{'select': 'pass
 HistGradientBoosting,1,4,0.8184458968772694,0.6876114995914135,"{'select': 'passthrough', 'model__min_samples_leaf': 20, 'model__max_leaf_nodes': 15, 'model__max_iter': 400, 'model__max_depth': 7, 'model__learning_rate': 0.15, 'model__l2_regularization': 3.0}"
 HistGradientBoosting,1,5,0.7731784071653353,0.6991671968477325,"{'select': 'passthrough', 'model__min_samples_leaf': 10, 'model__max_leaf_nodes': 20, 'model__max_iter': 300, 'model__max_depth': None, 'model__learning_rate': 0.05, 'model__l2_regularization': 0.0}"
 HistGradientBoosting,2,1,0.7349687349687349,0.7530520716795227,"{'select': SelectPercentile(percentile=75,
-                 score_func=functools.partial(<function mutual_info_classif at 0x727511cee980>, random_state=42)), 'model__min_samples_leaf': 10, 'model__max_leaf_nodes': 15, 'model__max_iter': 100, 'model__max_depth': None, 'model__learning_rate': 0.15, 'model__l2_regularization': 1.0}"
+                 score_func=functools.partial(<function mutual_info_classif at 0x72e75e579a80>, random_state=42)), 'model__min_samples_leaf': 10, 'model__max_leaf_nodes': 15, 'model__max_iter': 100, 'model__max_depth': None, 'model__learning_rate': 0.15, 'model__l2_regularization': 1.0}"
 HistGradientBoosting,2,2,0.7705415499533147,0.6995795472660609,"{'select': SelectPercentile(percentile=50,
-                 score_func=functools.partial(<function mutual_info_classif at 0x727511cee980>, random_state=42)), 'model__min_samples_leaf': 15, 'model__max_leaf_nodes': 25, 'model__max_iter': 400, 'model__max_depth': 3, 'model__learning_rate': 0.15, 'model__l2_regularization': 1.0}"
+                 score_func=functools.partial(<function mutual_info_classif at 0x72e75e579a80>, random_state=42)), 'model__min_samples_leaf': 15, 'model__max_leaf_nodes': 25, 'model__max_iter': 400, 'model__max_depth': 3, 'model__learning_rate': 0.15, 'model__l2_regularization': 1.0}"
 HistGradientBoosting,2,3,0.7124183006535948,0.6888292225750381,"{'select': 'passthrough', 'model__min_samples_leaf': 20, 'model__max_leaf_nodes': 25, 'model__max_iter': 200, 'model__max_depth': 3, 'model__learning_rate': 0.15, 'model__l2_regularization': 0.1}"
 HistGradientBoosting,2,4,0.7317840716533527,0.7382749679378087,"{'select': SelectPercentile(percentile=75,
-                 score_func=functools.partial(<function mutual_info_classif at 0x727511cee980>, random_state=42)), 'model__min_samples_leaf': 10, 'model__max_leaf_nodes': 20, 'model__max_iter': 500, 'model__max_depth': None, 'model__learning_rate': 0.15, 'model__l2_regularization': 0.1}"
+                 score_func=functools.partial(<function mutual_info_classif at 0x72e75e579a80>, random_state=42)), 'model__min_samples_leaf': 10, 'model__max_leaf_nodes': 20, 'model__max_iter': 500, 'model__max_depth': None, 'model__learning_rate': 0.15, 'model__l2_regularization': 0.1}"
 HistGradientBoosting,2,5,0.8487049140643912,0.7606481062602536,"{'select': 'passthrough', 'model__min_samples_leaf': 30, 'model__max_leaf_nodes': 20, 'model__max_iter': 500, 'model__max_depth': 3, 'model__learning_rate': 0.1, 'model__l2_regularization': 0.1}"
 HistGradientBoosting,3,1,0.7756132756132756,0.7756138491432609,"{'select': 'passthrough', 'model__min_samples_leaf': 15, 'model__max_leaf_nodes': 31, 'model__max_iter': 500, 'model__max_depth': 7, 'model__learning_rate': 0.15, 'model__l2_regularization': 3.0}"
 HistGradientBoosting,3,2,0.7102007469654529,0.7656903705474963,"{'select': SelectPercentile(percentile=75,
-                 score_func=functools.partial(<function mutual_info_classif at 0x727511cee980>, random_state=42)), 'model__min_samples_leaf': 10, 'model__max_leaf_nodes': 25, 'model__max_iter': 150, 'model__max_depth': None, 'model__learning_rate': 0.15, 'model__l2_regularization': 1.0}"
+                 score_func=functools.partial(<function mutual_info_classif at 0x72e75e579a80>, random_state=42)), 'model__min_samples_leaf': 10, 'model__max_leaf_nodes': 25, 'model__max_iter': 150, 'model__max_depth': None, 'model__learning_rate': 0.15, 'model__l2_regularization': 1.0}"
 HistGradientBoosting,3,3,0.8048898571774388,0.7111477570348924,"{'select': SelectPercentile(percentile=75,
-                 score_func=functools.partial(<function mutual_info_classif at 0x727511cee980>, random_state=42)), 'model__min_samples_leaf': 15, 'model__max_leaf_nodes': 10, 'model__max_iter': 400, 'model__max_depth': 5, 'model__learning_rate': 0.1, 'model__l2_regularization': 0.1}"
+                 score_func=functools.partial(<function mutual_info_classif at 0x72e75e579a80>, random_state=42)), 'model__min_samples_leaf': 15, 'model__max_leaf_nodes': 10, 'model__max_iter': 400, 'model__max_depth': 5, 'model__learning_rate': 0.1, 'model__l2_regularization': 0.1}"
 HistGradientBoosting,3,4,0.794480755265069,0.7097387559726153,"{'select': 'passthrough', 'model__min_samples_leaf': 10, 'model__max_leaf_nodes': 15, 'model__max_iter': 300, 'model__max_depth': None, 'model__learning_rate': 0.1, 'model__l2_regularization': 3.0}"
 HistGradientBoosting,3,5,0.7804405712902445,0.7357709275511762,"{'select': 'passthrough', 'model__min_samples_leaf': 10, 'model__max_leaf_nodes': 15, 'model__max_iter': 300, 'model__max_depth': 7, 'model__learning_rate': 0.02, 'model__l2_regularization': 0.0}"
 KNN,1,1,0.8645983645983647,0.8114585173408703,"{'select': 'passthrough', 'model__weights': 'distance', 'model__p': 1, 'model__n_neighbors': 3, 'model__leaf_size': 30}"
 KNN,1,2,0.8369514472455648,0.7419861576066742,"{'select': SelectPercentile(percentile=50,
-                 score_func=functools.partial(<function mutual_info_classif at 0x727511cee980>, random_state=42)), 'model__weights': 'distance', 'model__p': 2, 'model__n_neighbors': 5, 'model__leaf_size': 20}"
+                 score_func=functools.partial(<function mutual_info_classif at 0x72e75e579a80>, random_state=42)), 'model__weights': 'distance', 'model__p': 2, 'model__n_neighbors': 5, 'model__leaf_size': 20}"
 KNN,1,3,0.9561849431130476,0.7875640435988357,"{'select': SelectPercentile(percentile=50,
-                 score_func=functools.partial(<function mutual_info_classif at 0x727511cee980>, random_state=42)), 'model__weights': 'distance', 'model__p': 1, 'model__n_neighbors': 3, 'model__leaf_size': 40}"
+                 score_func=functools.partial(<function mutual_info_classif at 0x72e75e579a80>, random_state=42)), 'model__weights': 'distance', 'model__p': 1, 'model__n_neighbors': 3, 'model__leaf_size': 40}"
 KNN,1,4,0.8169934640522876,0.7675335905010702,"{'select': SelectPercentile(percentile=75,
-                 score_func=functools.partial(<function mutual_info_classif at 0x727511cee980>, random_state=42)), 'model__weights': 'distance', 'model__p': 1, 'model__n_neighbors': 3, 'model__leaf_size': 30}"
+                 score_func=functools.partial(<function mutual_info_classif at 0x72e75e579a80>, random_state=42)), 'model__weights': 'distance', 'model__p': 1, 'model__n_neighbors': 3, 'model__leaf_size': 30}"
 KNN,1,5,0.746550472040668,0.7104773472659652,"{'select': 'passthrough', 'model__weights': 'distance', 'model__p': 2, 'model__n_neighbors': 9, 'model__leaf_size': 20}"
 KNN,2,1,0.8199855699855699,0.7982890979214509,"{'select': 'passthrough', 'model__weights': 'distance', 'model__p': 1, 'model__n_neighbors': 7, 'model__leaf_size': 30}"
 KNN,2,2,0.7756769374416432,0.7193818968418443,"{'select': SelectPercentile(percentile=50,
-                 score_func=functools.partial(<function mutual_info_classif at 0x727511cee980>, random_state=42)), 'model__weights': 'distance', 'model__p': 2, 'model__n_neighbors': 21, 'model__leaf_size': 40}"
+                 score_func=functools.partial(<function mutual_info_classif at 0x72e75e579a80>, random_state=42)), 'model__weights': 'distance', 'model__p': 2, 'model__n_neighbors': 21, 'model__leaf_size': 40}"
 KNN,2,3,0.7745098039215687,0.7682865553262493,"{'select': SelectPercentile(percentile=75,
-                 score_func=functools.partial(<function mutual_info_classif at 0x727511cee980>, random_state=42)), 'model__weights': 'distance', 'model__p': 1, 'model__n_neighbors': 5, 'model__leaf_size': 40}"
+                 score_func=functools.partial(<function mutual_info_classif at 0x72e75e579a80>, random_state=42)), 'model__weights': 'distance', 'model__p': 1, 'model__n_neighbors': 5, 'model__leaf_size': 40}"
 KNN,2,4,0.8424110384894697,0.7170960475061384,"{'select': SelectPercentile(percentile=50,
-                 score_func=functools.partial(<function mutual_info_classif at 0x727511cee980>, random_state=42)), 'model__weights': 'distance', 'model__p': 2, 'model__n_neighbors': 3, 'model__leaf_size': 15}"
+                 score_func=functools.partial(<function mutual_info_classif at 0x72e75e579a80>, random_state=42)), 'model__weights': 'distance', 'model__p': 2, 'model__n_neighbors': 3, 'model__leaf_size': 15}"
 KNN,2,5,0.7806826434277414,0.7537809330133577,"{'select': 'passthrough', 'model__weights': 'distance', 'model__p': 1, 'model__n_neighbors': 11, 'model__leaf_size': 20}"
 KNN,3,1,0.8043530543530544,0.779596998959744,"{'select': 'passthrough', 'model__weights': 'distance', 'model__p': 1, 'model__n_neighbors': 7, 'model__leaf_size': 15}"
 KNN,3,2,0.7285247432306254,0.7802189055387286,"{'select': 'passthrough', 'model__weights': 'distance', 'model__p': 1, 'model__n_neighbors': 13, 'model__leaf_size': 20}"
 KNN,3,3,0.8396272089082547,0.7214525501110867,"{'select': 'passthrough', 'model__weights': 'distance', 'model__p': 1, 'model__n_neighbors': 7, 'model__leaf_size': 30}"
 KNN,3,4,0.8685548293391431,0.7214556438313015,"{'select': SelectPercentile(percentile=75,
-                 score_func=functools.partial(<function mutual_info_classif at 0x727511cee980>, random_state=42)), 'model__weights': 'distance', 'model__p': 2, 'model__n_neighbors': 3, 'model__leaf_size': 30}"
+                 score_func=functools.partial(<function mutual_info_classif at 0x72e75e579a80>, random_state=42)), 'model__weights': 'distance', 'model__p': 2, 'model__n_neighbors': 3, 'model__leaf_size': 30}"
 KNN,3,5,0.8838053740014524,0.8112253214477031,"{'select': 'passthrough', 'model__weights': 'distance', 'model__p': 1, 'model__n_neighbors': 5, 'model__leaf_size': 40}"
 GradientBoosting,1,1,0.8157768157768157,0.7498981824962216,"{'model__learning_rate': np.float64(0.0774366101159884), 'model__max_depth': 4, 'model__max_features': None, 'model__min_samples_leaf': 6, 'model__min_samples_split': 6, 'model__n_estimators': 300, 'model__subsample': 0.8, 'select': 'passthrough'}"
 GradientBoosting,1,2,0.8508403361344538,0.6711317905662716,"{'model__learning_rate': np.float64(0.1559100111704251), 'model__max_depth': 4, 'model__max_features': None, 'model__min_samples_leaf': 6, 'model__min_samples_split': 6, 'model__n_estimators': 200, 'model__subsample': 1.0, 'select': SelectPercentile(percentile=75,
-                 score_func=functools.partial(<function mutual_info_classif at 0x727511cee980>, random_state=42))}"
+                 score_func=functools.partial(<function mutual_info_classif at 0x72e75e579a80>, random_state=42))}"
 GradientBoosting,1,3,0.7953280077463084,0.7390914078832539,"{'model__learning_rate': np.float64(0.09008183112948148), 'model__max_depth': 4, 'model__max_features': None, 'model__min_samples_leaf': 4, 'model__min_samples_split': 2, 'model__n_estimators': 200, 'model__subsample': 1.0, 'select': SelectPercentile(percentile=75,
-                 score_func=functools.partial(<function mutual_info_classif at 0x727511cee980>, random_state=42))}"
+                 score_func=functools.partial(<function mutual_info_classif at 0x72e75e579a80>, random_state=42))}"
 GradientBoosting,1,4,0.8472524812394093,0.7255237841859077,"{'model__learning_rate': np.float64(0.18719520146749433), 'model__max_depth': 4, 'model__max_features': 0.5, 'model__min_samples_leaf': 4, 'model__min_samples_split': 10, 'model__n_estimators': 500, 'model__subsample': 0.7, 'select': 'passthrough'}"
 GradientBoosting,1,5,0.7177438876785283,0.6869213965280441,"{'model__learning_rate': np.float64(0.049742673939224165), 'model__max_depth': 4, 'model__max_features': 0.8, 'model__min_samples_leaf': 1, 'model__min_samples_split': 6, 'model__n_estimators': 300, 'model__subsample': 0.9, 'select': SelectPercentile(percentile=50,
-                 score_func=functools.partial(<function mutual_info_classif at 0x727511cee980>, random_state=42))}"
+                 score_func=functools.partial(<function mutual_info_classif at 0x72e75e579a80>, random_state=42))}"
 GradientBoosting,2,1,0.7195767195767195,0.7556858328917152,"{'model__learning_rate': np.float64(0.14120538005057667), 'model__max_depth': 4, 'model__max_features': 'sqrt', 'model__min_samples_leaf': 4, 'model__min_samples_split': 2, 'model__n_estimators': 100, 'model__subsample': 0.7, 'select': SelectPercentile(percentile=75,
-                 score_func=functools.partial(<function mutual_info_classif at 0x727511cee980>, random_state=42))}"
+                 score_func=functools.partial(<function mutual_info_classif at 0x72e75e579a80>, random_state=42))}"
 GradientBoosting,2,2,0.8155929038281979,0.7024806489894965,"{'model__learning_rate': np.float64(0.050969893141981734), 'model__max_depth': 4, 'model__max_features': 0.8, 'model__min_samples_leaf': 4, 'model__min_samples_split': 2, 'model__n_estimators': 500, 'model__subsample': 1.0, 'select': 'passthrough'}"
 GradientBoosting,2,3,0.8015008472524812,0.7191462445228586,"{'model__learning_rate': np.float64(0.19325153606444173), 'model__max_depth': 4, 'model__max_features': 0.8, 'model__min_samples_leaf': 6, 'model__min_samples_split': 2, 'model__n_estimators': 200, 'model__subsample': 0.8, 'select': SelectPercentile(percentile=75,
-                 score_func=functools.partial(<function mutual_info_classif at 0x727511cee980>, random_state=42))}"
+                 score_func=functools.partial(<function mutual_info_classif at 0x72e75e579a80>, random_state=42))}"
 GradientBoosting,2,4,0.7523602033405954,0.721168424522083,"{'model__learning_rate': np.float64(0.07405036852504467), 'model__max_depth': 4, 'model__max_features': 0.5, 'model__min_samples_leaf': 4, 'model__min_samples_split': 2, 'model__n_estimators': 300, 'model__subsample': 1.0, 'select': 'passthrough'}"
 GradientBoosting,2,5,0.8244977003146937,0.7235476988226868,"{'model__learning_rate': np.float64(0.04311585038835819), 'model__max_depth': 4, 'model__max_features': 0.8, 'model__min_samples_leaf': 4, 'model__min_samples_split': 2, 'model__n_estimators': 300, 'model__subsample': 0.7, 'select': SelectPercentile(percentile=75,
-                 score_func=functools.partial(<function mutual_info_classif at 0x727511cee980>, random_state=42))}"
+                 score_func=functools.partial(<function mutual_info_classif at 0x72e75e579a80>, random_state=42))}"
 GradientBoosting,3,1,0.7419432419432419,0.7467442933129207,"{'model__learning_rate': np.float64(0.05932452120902613), 'model__max_depth': 4, 'model__max_features': None, 'model__min_samples_leaf': 2, 'model__min_samples_split': 4, 'model__n_estimators': 100, 'model__subsample': 0.8, 'select': SelectPercentile(percentile=75,
-                 score_func=functools.partial(<function mutual_info_classif at 0x727511cee980>, random_state=42))}"
+                 score_func=functools.partial(<function mutual_info_classif at 0x72e75e579a80>, random_state=42))}"
 GradientBoosting,3,2,0.7747432306255836,0.7693698301362097,"{'model__learning_rate': np.float64(0.19415050560480882), 'model__max_depth': 4, 'model__max_features': 0.5, 'model__min_samples_leaf': 6, 'model__min_samples_split': 10, 'model__n_estimators': 300, 'model__subsample': 0.9, 'select': 'passthrough'}"
 GradientBoosting,3,3,0.7927862503025902,0.7236747089030685,"{'model__learning_rate': np.float64(0.05061227696432832), 'model__max_depth': 4, 'model__max_features': 0.8, 'model__min_samples_leaf': 1, 'model__min_samples_split': 6, 'model__n_estimators': 300, 'model__subsample': 0.8, 'select': 'passthrough'}"
 GradientBoosting,3,4,0.7724521907528444,0.7125262038700585,"{'model__learning_rate': np.float64(0.13430852715485775), 'model__max_depth': 4, 'model__max_features': 0.5, 'model__min_samples_leaf': 2, 'model__min_samples_split': 2, 'model__n_estimators': 100, 'model__subsample': 0.9, 'select': 'passthrough'}"
 GradientBoosting,3,5,0.7852820140401839,0.704660453136063,"{'model__learning_rate': np.float64(0.033260567132992476), 'model__max_depth': 3, 'model__max_features': 'sqrt', 'model__min_samples_leaf': 6, 'model__min_samples_split': 10, 'model__n_estimators': 500, 'model__subsample': 0.7, 'select': 'passthrough'}"
 LogisticRegression,1,1,0.5567580567580568,0.5570190288327542,"{'model__C': np.float64(35.20481045526041), 'model__class_weight': 'balanced', 'model__solver': 'lbfgs', 'select': SelectPercentile(percentile=50,
-                 score_func=functools.partial(<function mutual_info_classif at 0x727511cee980>, random_state=42))}"
+                 score_func=functools.partial(<function mutual_info_classif at 0x72e75e579a80>, random_state=42))}"
 LogisticRegression,1,2,0.5158730158730159,0.5542738278689977,"{'model__C': np.float64(0.0016798260088881048), 'model__class_weight': None, 'model__solver': 'lbfgs', 'select': SelectPercentile(percentile=75,
-                 score_func=functools.partial(<function mutual_info_classif at 0x727511cee980>, random_state=42))}"
+                 score_func=functools.partial(<function mutual_info_classif at 0x72e75e579a80>, random_state=42))}"
 LogisticRegression,1,3,0.5185185185185185,0.5782708820728907,"{'model__C': np.float64(2.1098689886256516), 'model__class_weight': 'balanced', 'model__penalty': 'l1', 'model__solver': 'liblinear', 'select': SelectPercentile(percentile=75,
-                 score_func=functools.partial(<function mutual_info_classif at 0x727511cee980>, random_state=42))}"
+                 score_func=functools.partial(<function mutual_info_classif at 0x72e75e579a80>, random_state=42))}"
 LogisticRegression,1,4,0.5775841200677801,0.5578084600621664,"{'model__C': np.float64(21.599248389344737), 'model__class_weight': None, 'model__penalty': 'l2', 'model__solver': 'liblinear', 'select': SelectPercentile(percentile=75,
-                 score_func=functools.partial(<function mutual_info_classif at 0x727511cee980>, random_state=42))}"
+                 score_func=functools.partial(<function mutual_info_classif at 0x72e75e579a80>, random_state=42))}"
 LogisticRegression,1,5,0.5659646574679255,0.5833594294916629,"{'model__C': np.float64(20.555111953535732), 'model__class_weight': 'balanced', 'model__penalty': 'l2', 'model__solver': 'liblinear', 'select': 'passthrough'}"
 LogisticRegression,2,1,0.5493025493025494,0.5932721937623898,"{'model__C': np.float64(5.449093367618206), 'model__class_weight': 'balanced', 'model__penalty': 'l2', 'model__solver': 'liblinear', 'select': SelectPercentile(percentile=50,
-                 score_func=functools.partial(<function mutual_info_classif at 0x727511cee980>, random_state=42))}"
+                 score_func=functools.partial(<function mutual_info_classif at 0x72e75e579a80>, random_state=42))}"
 LogisticRegression,2,2,0.4376750700280112,0.6291006872487026,"{'model__C': np.float64(69.13850200576661), 'model__class_weight': None, 'model__penalty': 'l1', 'model__solver': 'liblinear', 'select': 'passthrough'}"
 LogisticRegression,2,3,0.6586782861292666,0.5685438606947454,"{'model__C': np.float64(6.615835986889842), 'model__class_weight': 'balanced', 'model__penalty': 'l2', 'model__solver': 'liblinear', 'select': 'passthrough'}"
 LogisticRegression,2,4,0.5315904139433552,0.5875397516119659,"{'model__C': np.float64(4.607210385817742), 'model__class_weight': None, 'model__solver': 'lbfgs', 'select': 'passthrough'}"
 LogisticRegression,2,5,0.579762769305253,0.5604677489541191,"{'model__C': np.float64(5.9318745692386825), 'model__class_weight': None, 'model__solver': 'lbfgs', 'select': 'passthrough'}"
 LogisticRegression,3,1,0.6089466089466089,0.5699228640405111,"{'model__C': np.float64(13.779189130143935), 'model__class_weight': 'balanced', 'model__solver': 'lbfgs', 'select': SelectPercentile(percentile=75,
-                 score_func=functools.partial(<function mutual_info_classif at 0x727511cee980>, random_state=42))}"
+                 score_func=functools.partial(<function mutual_info_classif at 0x72e75e579a80>, random_state=42))}"
 LogisticRegression,3,2,0.48155929038281975,0.6301946614237385,"{'model__C': np.float64(20.425397072394084), 'model__class_weight': 'balanced', 'model__penalty': 'l2', 'model__solver': 'liblinear', 'select': SelectPercentile(percentile=75,
-                 score_func=functools.partial(<function mutual_info_classif at 0x727511cee980>, random_state=42))}"
+                 score_func=functools.partial(<function mutual_info_classif at 0x72e75e579a80>, random_state=42))}"
 LogisticRegression,3,3,0.6390704429920118,0.5883573913463918,"{'model__C': np.float64(1.1698716583742113), 'model__class_weight': None, 'model__penalty': 'l1', 'model__solver': 'liblinear', 'select': SelectPercentile(percentile=50,
-                 score_func=functools.partial(<function mutual_info_classif at 0x727511cee980>, random_state=42))}"
+                 score_func=functools.partial(<function mutual_info_classif at 0x72e75e579a80>, random_state=42))}"
 LogisticRegression,3,4,0.6044541273299444,0.5699025543956199,"{'model__C': np.float64(0.6204868937213467), 'model__class_weight': 'balanced', 'model__penalty': 'l1', 'model__solver': 'liblinear', 'select': 'passthrough'}"
 LogisticRegression,3,5,0.6853062212539336,0.5736719921739051,"{'model__C': np.float64(11.202855306438078), 'model__class_weight': None, 'model__solver': 'lbfgs', 'select': SelectPercentile(percentile=75,
-                 score_func=functools.partial(<function mutual_info_classif at 0x727511cee980>, random_state=42))}"
+                 score_func=functools.partial(<function mutual_info_classif at 0x72e75e579a80>, random_state=42))}"
 LDA,1,1,0.5678210678210678,0.5649914620502856,"{'select': SelectPercentile(percentile=75,
-                 score_func=functools.partial(<function mutual_info_classif at 0x727511cee980>, random_state=42)), 'model__solver': 'svd'}"
+                 score_func=functools.partial(<function mutual_info_classif at 0x72e75e579a80>, random_state=42)), 'model__solver': 'svd'}"
 LDA,1,2,0.5186741363211952,0.5555571054076555,"{'select': SelectPercentile(percentile=50,
-                 score_func=functools.partial(<function mutual_info_classif at 0x727511cee980>, random_state=42)), 'model__solver': 'lsqr', 'model__shrinkage': 0.9}"
+                 score_func=functools.partial(<function mutual_info_classif at 0x72e75e579a80>, random_state=42)), 'model__solver': 'lsqr', 'model__shrinkage': 0.9}"
 LDA,1,3,0.5398208666182522,0.5935576597640204,"{'select': SelectPercentile(percentile=75,
-                 score_func=functools.partial(<function mutual_info_classif at 0x727511cee980>, random_state=42)), 'model__solver': 'svd'}"
+                 score_func=functools.partial(<function mutual_info_classif at 0x72e75e579a80>, random_state=42)), 'model__solver': 'svd'}"
 LDA,1,4,0.5906560154926168,0.5674677786346843,"{'select': SelectPercentile(percentile=75,
-                 score_func=functools.partial(<function mutual_info_classif at 0x727511cee980>, random_state=42)), 'model__solver': 'svd'}"
+                 score_func=functools.partial(<function mutual_info_classif at 0x72e75e579a80>, random_state=42)), 'model__solver': 'svd'}"
 LDA,1,5,0.5553134834180585,0.5810515680673499,"{'select': SelectPercentile(percentile=50,
-                 score_func=functools.partial(<function mutual_info_classif at 0x727511cee980>, random_state=42)), 'model__solver': 'svd'}"
+                 score_func=functools.partial(<function mutual_info_classif at 0x72e75e579a80>, random_state=42)), 'model__solver': 'svd'}"
 LDA,2,1,0.5663780663780664,0.5934635616008165,"{'select': SelectPercentile(percentile=50,
-                 score_func=functools.partial(<function mutual_info_classif at 0x727511cee980>, random_state=42)), 'model__solver': 'svd'}"
+                 score_func=functools.partial(<function mutual_info_classif at 0x72e75e579a80>, random_state=42)), 'model__solver': 'svd'}"
 LDA,2,2,0.45751633986928103,0.631718830260198,"{'select': 'passthrough', 'model__solver': 'lsqr', 'model__shrinkage': 'auto'}"
 LDA,2,3,0.6715081094166061,0.5544085513059688,"{'select': 'passthrough', 'model__solver': 'svd'}"
 LDA,2,4,0.5470830307431614,0.5882423133319833,"{'select': SelectPercentile(percentile=75,
-                 score_func=functools.partial(<function mutual_info_classif at 0x727511cee980>, random_state=42)), 'model__solver': 'svd'}"
+                 score_func=functools.partial(<function mutual_info_classif at 0x72e75e579a80>, random_state=42)), 'model__solver': 'svd'}"
 LDA,2,5,0.5933188090050835,0.571154332237546,"{'select': SelectPercentile(percentile=75,
-                 score_func=functools.partial(<function mutual_info_classif at 0x727511cee980>, random_state=42)), 'model__solver': 'svd'}"
+                 score_func=functools.partial(<function mutual_info_classif at 0x72e75e579a80>, random_state=42)), 'model__solver': 'svd'}"
 LDA,3,1,0.6031746031746033,0.5743562189640622,"{'select': 'passthrough', 'model__solver': 'lsqr', 'model__shrinkage': 'auto'}"
 LDA,3,2,0.46405228758169936,0.630307579219583,"{'select': 'passthrough', 'model__solver': 'svd'}"
 LDA,3,3,0.6090534979423868,0.5886061276484519,"{'select': SelectPercentile(percentile=50,
-                 score_func=functools.partial(<function mutual_info_classif at 0x727511cee980>, random_state=42)), 'model__solver': 'lsqr', 'model__shrinkage': 'auto'}"
+                 score_func=functools.partial(<function mutual_info_classif at 0x72e75e579a80>, random_state=42)), 'model__solver': 'lsqr', 'model__shrinkage': 'auto'}"
 LDA,3,4,0.625514403292181,0.5668602186595969,"{'select': 'passthrough', 'model__solver': 'lsqr', 'model__shrinkage': 'auto'}"
 LDA,3,5,0.6799806342290002,0.5618530295000883,"{'select': 'passthrough', 'model__solver': 'lsqr', 'model__shrinkage': 'auto'}"
 QDA,1,1,0.6515151515151515,0.6338752968654929,"{'select': 'passthrough', 'model__reg_param': 0.0}"
 QDA,1,2,0.5931372549019608,0.5623835396850702,"{'select': 'passthrough', 'model__reg_param': 0.01}"
 QDA,1,3,0.48825950133139673,0.5635867694571663,"{'select': SelectPercentile(percentile=75,
-                 score_func=functools.partial(<function mutual_info_classif at 0x727511cee980>, random_state=42)), 'model__reg_param': 0.7}"
+                 score_func=functools.partial(<function mutual_info_classif at 0x72e75e579a80>, random_state=42)), 'model__reg_param': 0.7}"
 QDA,1,4,0.6211571048172355,0.5491395089494086,"{'select': SelectPercentile(percentile=75,
-                 score_func=functools.partial(<function mutual_info_classif at 0x727511cee980>, random_state=42)), 'model__reg_param': 0.0}"
+                 score_func=functools.partial(<function mutual_info_classif at 0x72e75e579a80>, random_state=42)), 'model__reg_param': 0.0}"
 QDA,1,5,0.579278625030259,0.6027264351869804,"{'select': 'passthrough', 'model__reg_param': 0.0}"
 QDA,2,1,0.6043771043771042,0.591671328190936,"{'select': 'passthrough', 'model__reg_param': 0.0}"
 QDA,2,2,0.4549486461251167,0.6471174965017624,"{'select': 'passthrough', 'model__reg_param': 0.01}"
@@ -199,158 +199,344 @@ QDA,2,3,0.6194625998547567,0.5857257125609588,"{'select': 'passthrough', 'model_
 QDA,2,4,0.6010651174049868,0.6197910069323269,"{'select': 'passthrough', 'model__reg_param': 0.01}"
 QDA,2,5,0.6262406197046719,0.551430046737316,"{'select': 'passthrough', 'model__reg_param': 0.01}"
 QDA,3,1,0.537037037037037,0.6037667569530314,"{'select': SelectPercentile(percentile=50,
-                 score_func=functools.partial(<function mutual_info_classif at 0x727511cee980>, random_state=42)), 'model__reg_param': 0.0}"
+                 score_func=functools.partial(<function mutual_info_classif at 0x72e75e579a80>, random_state=42)), 'model__reg_param': 0.0}"
 QDA,3,2,0.5410830999066293,0.6284896027064846,"{'select': 'passthrough', 'model__reg_param': 0.01}"
 QDA,3,3,0.6301137739046235,0.5922282038135697,"{'select': 'passthrough', 'model__reg_param': 0.01}"
 QDA,3,4,0.5904139433551198,0.5697657186119645,"{'select': SelectPercentile(percentile=75,
-                 score_func=functools.partial(<function mutual_info_classif at 0x727511cee980>, random_state=42)), 'model__reg_param': 0.0}"
+                 score_func=functools.partial(<function mutual_info_classif at 0x72e75e579a80>, random_state=42)), 'model__reg_param': 0.0}"
 QDA,3,5,0.6707818930041153,0.5892853458432129,"{'select': 'passthrough', 'model__reg_param': 0.01}"
 GaussianNB,1,1,0.5625300625300625,0.44925072130954485,"{'model__var_smoothing': np.float64(1.7670169402947963e-10), 'select': 'passthrough'}"
 GaussianNB,1,2,0.526844070961718,0.5496076660113006,"{'model__var_smoothing': np.float64(1.0784384644149313e-11), 'select': SelectPercentile(percentile=75,
-                 score_func=functools.partial(<function mutual_info_classif at 0x727511cee980>, random_state=42))}"
+                 score_func=functools.partial(<function mutual_info_classif at 0x72e75e579a80>, random_state=42))}"
 GaussianNB,1,3,0.4824497700314694,0.5569022274306827,"{'model__var_smoothing': np.float64(1.2779450354462104e-11), 'select': SelectPercentile(percentile=75,
-                 score_func=functools.partial(<function mutual_info_classif at 0x727511cee980>, random_state=42))}"
+                 score_func=functools.partial(<function mutual_info_classif at 0x72e75e579a80>, random_state=42))}"
 GaussianNB,1,4,0.5860566448801743,0.5340668083195582,"{'model__var_smoothing': np.float64(4.8829672527447426e-11), 'select': SelectPercentile(percentile=50,
-                 score_func=functools.partial(<function mutual_info_classif at 0x727511cee980>, random_state=42))}"
+                 score_func=functools.partial(<function mutual_info_classif at 0x72e75e579a80>, random_state=42))}"
 GaussianNB,1,5,0.5436940208182038,0.5326143276226968,"{'model__var_smoothing': np.float64(1.2743942121284416e-08), 'select': SelectPercentile(percentile=75,
-                 score_func=functools.partial(<function mutual_info_classif at 0x727511cee980>, random_state=42))}"
+                 score_func=functools.partial(<function mutual_info_classif at 0x72e75e579a80>, random_state=42))}"
 GaussianNB,2,1,0.46897546897546893,0.5708404482914287,"{'model__var_smoothing': np.float64(6.275200548673503e-08), 'select': SelectPercentile(percentile=50,
-                 score_func=functools.partial(<function mutual_info_classif at 0x727511cee980>, random_state=42))}"
+                 score_func=functools.partial(<function mutual_info_classif at 0x72e75e579a80>, random_state=42))}"
 GaussianNB,2,2,0.5121381886087768,0.5505557326815098,"{'model__var_smoothing': np.float64(6.22097225962262e-11), 'select': SelectPercentile(percentile=75,
-                 score_func=functools.partial(<function mutual_info_classif at 0x727511cee980>, random_state=42))}"
+                 score_func=functools.partial(<function mutual_info_classif at 0x72e75e579a80>, random_state=42))}"
 GaussianNB,2,3,0.5698378116678771,0.5481507930694922,"{'model__var_smoothing': np.float64(1.256406366673602e-11), 'select': SelectPercentile(percentile=75,
-                 score_func=functools.partial(<function mutual_info_classif at 0x727511cee980>, random_state=42))}"
+                 score_func=functools.partial(<function mutual_info_classif at 0x72e75e579a80>, random_state=42))}"
 GaussianNB,2,4,0.6025175502299686,0.5378600085020458,"{'model__var_smoothing': np.float64(9.281322708910235e-10), 'select': SelectPercentile(percentile=50,
-                 score_func=functools.partial(<function mutual_info_classif at 0x727511cee980>, random_state=42))}"
+                 score_func=functools.partial(<function mutual_info_classif at 0x72e75e579a80>, random_state=42))}"
 GaussianNB,2,5,0.5705640280803679,0.5125804546775373,"{'model__var_smoothing': np.float64(1.133413791870775e-08), 'select': SelectPercentile(percentile=50,
-                 score_func=functools.partial(<function mutual_info_classif at 0x727511cee980>, random_state=42))}"
+                 score_func=functools.partial(<function mutual_info_classif at 0x72e75e579a80>, random_state=42))}"
 GaussianNB,3,1,0.5687830687830687,0.5477425955367132,"{'model__var_smoothing': np.float64(8.682844917717064e-08), 'select': SelectPercentile(percentile=50,
-                 score_func=functools.partial(<function mutual_info_classif at 0x727511cee980>, random_state=42))}"
+                 score_func=functools.partial(<function mutual_info_classif at 0x72e75e579a80>, random_state=42))}"
 GaussianNB,3,2,0.5464519140989729,0.5552522273588748,"{'model__var_smoothing': np.float64(6.410175705279511e-12), 'select': SelectPercentile(percentile=75,
-                 score_func=functools.partial(<function mutual_info_classif at 0x727511cee980>, random_state=42))}"
+                 score_func=functools.partial(<function mutual_info_classif at 0x72e75e579a80>, random_state=42))}"
 GaussianNB,3,3,0.4766400387315419,0.5597684903937893,"{'model__var_smoothing': np.float64(1.0353808537758938e-12), 'select': SelectPercentile(percentile=50,
-                 score_func=functools.partial(<function mutual_info_classif at 0x727511cee980>, random_state=42))}"
+                 score_func=functools.partial(<function mutual_info_classif at 0x72e75e579a80>, random_state=42))}"
 GaussianNB,3,4,0.5548293391430646,0.5200433695292616,"{'model__var_smoothing': np.float64(8.001287631645295e-10), 'select': SelectPercentile(percentile=50,
-                 score_func=functools.partial(<function mutual_info_classif at 0x727511cee980>, random_state=42))}"
+                 score_func=functools.partial(<function mutual_info_classif at 0x72e75e579a80>, random_state=42))}"
 GaussianNB,3,5,0.5751633986928104,0.5349985686308022,"{'model__var_smoothing': np.float64(8.038057401460953e-07), 'select': 'passthrough'}"
+MLP,1,1,0.5529100529100529,0.5854199788023317,"{'model__activation': 'relu', 'model__alpha': np.float64(8.17949947521167e-05), 'model__hidden_layer_sizes': (64, 32, 16), 'model__learning_rate_init': np.float64(0.0007309539835912913), 'model__solver': 'adam', 'select': SelectPercentile(percentile=75,
+                 score_func=functools.partial(<function mutual_info_classif at 0x72e75e579a80>, random_state=42))}"
+MLP,1,2,0.5574229691876751,0.5944353667392883,"{'model__activation': 'tanh', 'model__alpha': np.float64(3.958078742541297e-05), 'model__hidden_layer_sizes': (32,), 'model__learning_rate_init': np.float64(0.0010809788362447792), 'model__solver': 'sgd', 'select': 'passthrough'}"
+MLP,1,3,0.4877753570564028,0.5704055143139314,"{'model__activation': 'tanh', 'model__alpha': np.float64(0.007677725859344758), 'model__hidden_layer_sizes': (64,), 'model__learning_rate_init': np.float64(0.00016517602399899485), 'model__solver': 'adam', 'select': SelectPercentile(percentile=75,
+                 score_func=functools.partial(<function mutual_info_classif at 0x72e75e579a80>, random_state=42))}"
+MLP,1,4,0.523117889130961,0.6134038091175823,"{'model__activation': 'tanh', 'model__alpha': np.float64(0.002622209040309294), 'model__hidden_layer_sizes': (32,), 'model__learning_rate_init': np.float64(0.00041701134951456633), 'model__solver': 'adam', 'select': 'passthrough'}"
+MLP,1,5,0.579036552892762,0.6001818712543247,"{'model__activation': 'relu', 'model__alpha': np.float64(0.00013080767708419262), 'model__hidden_layer_sizes': (32,), 'model__learning_rate_init': np.float64(0.007912970210243737), 'model__solver': 'sgd', 'select': 'passthrough'}"
+MLP,2,1,0.6325156325156324,0.5869276138883982,"{'model__activation': 'tanh', 'model__alpha': np.float64(0.0035914722204010868), 'model__hidden_layer_sizes': (32,), 'model__learning_rate_init': np.float64(0.00286727446474214), 'model__solver': 'adam', 'select': 'passthrough'}"
+MLP,2,2,0.511204481792717,0.635108799617408,"{'model__activation': 'tanh', 'model__alpha': np.float64(0.0046631678573447214), 'model__hidden_layer_sizes': (32,), 'model__learning_rate_init': np.float64(0.003099568470370771), 'model__solver': 'sgd', 'select': 'passthrough'}"
+MLP,2,3,0.5870249334301623,0.5897132007665246,"{'model__activation': 'tanh', 'model__alpha': np.float64(0.00342368592337588), 'model__hidden_layer_sizes': (32,), 'model__learning_rate_init': np.float64(0.0002446537407414132), 'model__solver': 'sgd', 'select': 'passthrough'}"
+MLP,2,4,0.6325344952795933,0.6006118804122152,"{'model__activation': 'tanh', 'model__alpha': np.float64(3.1650139497858736e-05), 'model__hidden_layer_sizes': (32,), 'model__learning_rate_init': np.float64(0.00012720886631747348), 'model__solver': 'adam', 'select': 'passthrough'}"
+MLP,2,5,0.5775841200677801,0.5497548241689801,"{'model__activation': 'relu', 'model__alpha': np.float64(8.923484018218657e-05), 'model__hidden_layer_sizes': (64, 32, 16), 'model__learning_rate_init': np.float64(0.0051714958426209425), 'model__solver': 'adam', 'select': SelectPercentile(percentile=75,
+                 score_func=functools.partial(<function mutual_info_classif at 0x72e75e579a80>, random_state=42))}"
+MLP,3,1,0.6204906204906204,0.5389519421382166,"{'model__activation': 'relu', 'model__alpha': np.float64(0.00010220887001492091), 'model__hidden_layer_sizes': (64, 32, 16), 'model__learning_rate_init': np.float64(0.00015484904374816485), 'model__solver': 'sgd', 'select': SelectPercentile(percentile=75,
+                 score_func=functools.partial(<function mutual_info_classif at 0x72e75e579a80>, random_state=42))}"
+MLP,3,2,0.5520541549953315,0.6105144180526773,"{'model__activation': 'tanh', 'model__alpha': np.float64(1.4131586667938912e-05), 'model__hidden_layer_sizes': (32,), 'model__learning_rate_init': np.float64(0.002169725513927682), 'model__solver': 'sgd', 'select': 'passthrough'}"
+MLP,3,3,0.6337448559670781,0.5938078262384815,"{'model__activation': 'tanh', 'model__alpha': np.float64(0.00073320354469898), 'model__hidden_layer_sizes': (32,), 'model__learning_rate_init': np.float64(0.00015263088775811822), 'model__solver': 'adam', 'select': 'passthrough'}"
+MLP,3,4,0.597918179617526,0.5736170352562032,"{'model__activation': 'tanh', 'model__alpha': np.float64(0.00014343786323654713), 'model__hidden_layer_sizes': (64,), 'model__learning_rate_init': np.float64(0.00025157037396577095), 'model__solver': 'adam', 'select': SelectPercentile(percentile=50,
+                 score_func=functools.partial(<function mutual_info_classif at 0x72e75e579a80>, random_state=42))}"
+MLP,3,5,0.5928346647300895,0.5676299924984765,"{'model__activation': 'tanh', 'model__alpha': np.float64(3.674222353429705e-05), 'model__hidden_layer_sizes': (32,), 'model__learning_rate_init': np.float64(0.00010075923754967362), 'model__solver': 'adam', 'select': 'passthrough'}"
+AdaBoost,1,1,0.632034632034632,0.65982587980137,"{'select': 'passthrough', 'model__n_estimators': 300, 'model__learning_rate': 1.0}"
+AdaBoost,1,2,0.6909430438842203,0.6223385718334308,"{'select': 'passthrough', 'model__n_estimators': 500, 'model__learning_rate': 1.0}"
+AdaBoost,1,3,0.6646090534979424,0.6891977672316028,"{'select': SelectPercentile(percentile=75,
+                 score_func=functools.partial(<function mutual_info_classif at 0x72e75e579a80>, random_state=42)), 'model__n_estimators': 500, 'model__learning_rate': 1.0}"
+AdaBoost,1,4,0.6780440571290244,0.6257584012754984,"{'select': SelectPercentile(percentile=75,
+                 score_func=functools.partial(<function mutual_info_classif at 0x72e75e579a80>, random_state=42)), 'model__n_estimators': 300, 'model__learning_rate': 1.0}"
+AdaBoost,1,5,0.6410070200919874,0.6122225315942437,"{'select': SelectPercentile(percentile=50,
+                 score_func=functools.partial(<function mutual_info_classif at 0x72e75e579a80>, random_state=42)), 'model__n_estimators': 300, 'model__learning_rate': 1.0}"
+AdaBoost,2,1,0.632034632034632,0.6466331527606037,"{'select': SelectPercentile(percentile=50,
+                 score_func=functools.partial(<function mutual_info_classif at 0x72e75e579a80>, random_state=42)), 'model__n_estimators': 200, 'model__learning_rate': 1.0}"
+AdaBoost,2,2,0.5601073762838469,0.6466084807906902,"{'select': SelectPercentile(percentile=75,
+                 score_func=functools.partial(<function mutual_info_classif at 0x72e75e579a80>, random_state=42)), 'model__n_estimators': 500, 'model__learning_rate': 0.5}"
+AdaBoost,2,3,0.6655773420479303,0.563423257068642,"{'select': 'passthrough', 'model__n_estimators': 100, 'model__learning_rate': 1.0}"
+AdaBoost,2,4,0.6069958847736626,0.6299097040608279,"{'select': 'passthrough', 'model__n_estimators': 300, 'model__learning_rate': 1.0}"
+AdaBoost,2,5,0.738562091503268,0.6793302508630102,"{'select': SelectPercentile(percentile=75,
+                 score_func=functools.partial(<function mutual_info_classif at 0x72e75e579a80>, random_state=42)), 'model__n_estimators': 500, 'model__learning_rate': 1.0}"
+AdaBoost,3,1,0.5577200577200578,0.6655258199375846,"{'select': SelectPercentile(percentile=50,
+                 score_func=functools.partial(<function mutual_info_classif at 0x72e75e579a80>, random_state=42)), 'model__n_estimators': 200, 'model__learning_rate': 1.0}"
+AdaBoost,3,2,0.5462184873949579,0.6761303956993818,"{'select': SelectPercentile(percentile=50,
+                 score_func=functools.partial(<function mutual_info_classif at 0x72e75e579a80>, random_state=42)), 'model__n_estimators': 500, 'model__learning_rate': 1.0}"
+AdaBoost,3,3,0.659283466473009,0.6112214049295589,"{'select': 'passthrough', 'model__n_estimators': 500, 'model__learning_rate': 0.5}"
+AdaBoost,3,4,0.5236020334059549,0.5602303762394628,"{'select': SelectPercentile(percentile=50,
+                 score_func=functools.partial(<function mutual_info_classif at 0x72e75e579a80>, random_state=42)), 'model__n_estimators': 100, 'model__learning_rate': 0.05}"
+AdaBoost,3,5,0.6895424836601307,0.5880025709592903,"{'select': SelectPercentile(percentile=50,
+                 score_func=functools.partial(<function mutual_info_classif at 0x72e75e579a80>, random_state=42)), 'model__n_estimators': 200, 'model__learning_rate': 1.0}"
+SGD,1,1,0.5976430976430976,0.6071954307248425,"{'model__alpha': np.float64(0.0002801635158716264), 'model__class_weight': 'balanced', 'model__eta0': 0.1, 'model__learning_rate': 'optimal', 'model__penalty': 'l2', 'select': SelectPercentile(percentile=75,
+                 score_func=functools.partial(<function mutual_info_classif at 0x72e75e579a80>, random_state=42))}"
+SGD,1,2,0.5441176470588236,0.5620301734063092,"{'model__alpha': np.float64(2.885481309612603e-06), 'model__class_weight': 'balanced', 'model__eta0': 0.01, 'model__learning_rate': 'optimal', 'model__penalty': 'elasticnet', 'select': 'passthrough'}"
+SGD,1,3,0.49358508835633014,0.5801852964873051,"{'model__alpha': np.float64(1.0662775842230454e-05), 'model__class_weight': 'balanced', 'model__eta0': 0.1, 'model__learning_rate': 'optimal', 'model__penalty': 'elasticnet', 'select': SelectPercentile(percentile=50,
+                 score_func=functools.partial(<function mutual_info_classif at 0x72e75e579a80>, random_state=42))}"
+SGD,1,4,0.5453885257806826,0.5952518755005602,"{'model__alpha': np.float64(5.9962258713353515e-05), 'model__class_weight': 'balanced', 'model__eta0': 0.001, 'model__learning_rate': 'optimal', 'model__penalty': 'elasticnet', 'select': SelectPercentile(percentile=50,
+                 score_func=functools.partial(<function mutual_info_classif at 0x72e75e579a80>, random_state=42))}"
+SGD,1,5,0.5640280803679496,0.5439064183743763,"{'model__alpha': np.float64(0.008240768218337772), 'model__class_weight': 'balanced', 'model__eta0': 0.001, 'model__learning_rate': 'invscaling', 'model__penalty': 'elasticnet', 'select': SelectPercentile(percentile=75,
+                 score_func=functools.partial(<function mutual_info_classif at 0x72e75e579a80>, random_state=42))}"
+SGD,2,1,0.531986531986532,0.5605397063730396,"{'model__alpha': np.float64(0.001579131899429055), 'model__class_weight': 'balanced', 'model__eta0': 0.01, 'model__learning_rate': 'invscaling', 'model__penalty': 'elasticnet', 'select': SelectPercentile(percentile=75,
+                 score_func=functools.partial(<function mutual_info_classif at 0x72e75e579a80>, random_state=42))}"
+SGD,2,2,0.4838935574229692,0.6316550649166622,"{'model__alpha': np.float64(0.00020748244665646126), 'model__class_weight': 'balanced', 'model__eta0': 0.1, 'model__learning_rate': 'constant', 'model__penalty': 'l1', 'select': SelectPercentile(percentile=50,
+                 score_func=functools.partial(<function mutual_info_classif at 0x72e75e579a80>, random_state=42))}"
+SGD,2,3,0.6436698136044541,0.5511688098907133,"{'model__alpha': np.float64(6.94536931442158e-06), 'model__class_weight': None, 'model__eta0': 0.1, 'model__learning_rate': 'invscaling', 'model__penalty': 'elasticnet', 'select': SelectPercentile(percentile=50,
+                 score_func=functools.partial(<function mutual_info_classif at 0x72e75e579a80>, random_state=42))}"
+SGD,2,4,0.6042120551924474,0.5647637175674,"{'model__alpha': np.float64(0.00531272174732277), 'model__class_weight': None, 'model__eta0': 0.01, 'model__learning_rate': 'constant', 'model__penalty': 'l1', 'select': 'passthrough'}"
+SGD,2,5,0.5294117647058824,0.5872323363535702,"{'model__alpha': np.float64(0.0009368761089363911), 'model__class_weight': None, 'model__eta0': 0.1, 'model__learning_rate': 'optimal', 'model__penalty': 'l1', 'select': 'passthrough'}"
+SGD,3,1,0.5322270322270322,0.5770194213821664,"{'model__alpha': np.float64(1.601345547884095e-05), 'model__class_weight': None, 'model__eta0': 0.01, 'model__learning_rate': 'optimal', 'model__penalty': 'l2', 'select': 'passthrough'}"
+SGD,3,2,0.5123716153127917,0.5995250810351241,"{'model__alpha': np.float64(0.003093028398725392), 'model__class_weight': None, 'model__eta0': 0.1, 'model__learning_rate': 'optimal', 'model__penalty': 'l1', 'select': SelectPercentile(percentile=75,
+                 score_func=functools.partial(<function mutual_info_classif at 0x72e75e579a80>, random_state=42))}"
+SGD,3,3,0.5923505204550956,0.5904520493712268,"{'model__alpha': np.float64(4.794373548013892e-05), 'model__class_weight': None, 'model__eta0': 0.01, 'model__learning_rate': 'constant', 'model__penalty': 'l1', 'select': SelectPercentile(percentile=50,
+                 score_func=functools.partial(<function mutual_info_classif at 0x72e75e579a80>, random_state=42))}"
+SGD,3,4,0.6160735899297991,0.587410928384147,"{'model__alpha': np.float64(1.207294584829187e-06), 'model__class_weight': None, 'model__eta0': 0.1, 'model__learning_rate': 'constant', 'model__penalty': 'l1', 'select': SelectPercentile(percentile=50,
+                 score_func=functools.partial(<function mutual_info_classif at 0x72e75e579a80>, random_state=42))}"
+SGD,3,5,0.4732510288065844,0.5834667642295571,"{'model__alpha': np.float64(2.506627207999097e-05), 'model__class_weight': None, 'model__eta0': 0.1, 'model__learning_rate': 'optimal', 'model__penalty': 'elasticnet', 'select': SelectPercentile(percentile=50,
+                 score_func=functools.partial(<function mutual_info_classif at 0x72e75e579a80>, random_state=42))}"
+BernoulliNB,1,1,0.48148148148148145,0.5106209150326797,"{'model__alpha': np.float64(0.0012087541473056963), 'model__binarize': 0.0, 'select': SelectPercentile(percentile=50,
+                 score_func=functools.partial(<function mutual_info_classif at 0x72e75e579a80>, random_state=42))}"
+BernoulliNB,1,2,0.5140056022408963,0.5593075260817967,"{'model__alpha': np.float64(0.001514298321475944), 'model__binarize': None, 'select': SelectPercentile(percentile=75,
+                 score_func=functools.partial(<function mutual_info_classif at 0x72e75e579a80>, random_state=42))}"
+BernoulliNB,1,3,0.49164851125635434,0.5597207980338061,"{'model__alpha': np.float64(0.33580259601078283), 'model__binarize': None, 'select': SelectPercentile(percentile=50,
+                 score_func=functools.partial(<function mutual_info_classif at 0x72e75e579a80>, random_state=42))}"
+BernoulliNB,1,4,0.5393367223432582,0.5445726333698595,"{'model__alpha': np.float64(0.002909396057508643), 'model__binarize': None, 'select': SelectPercentile(percentile=75,
+                 score_func=functools.partial(<function mutual_info_classif at 0x72e75e579a80>, random_state=42))}"
+BernoulliNB,1,5,0.5635439360929557,0.5443139935727215,"{'model__alpha': np.float64(0.0017567759286446966), 'model__binarize': None, 'select': SelectPercentile(percentile=75,
+                 score_func=functools.partial(<function mutual_info_classif at 0x72e75e579a80>, random_state=42))}"
+BernoulliNB,2,1,0.5317460317460317,0.5567638717148521,"{'model__alpha': np.float64(0.858439723055892), 'model__binarize': None, 'select': SelectPercentile(percentile=75,
+                 score_func=functools.partial(<function mutual_info_classif at 0x72e75e579a80>, random_state=42))}"
+BernoulliNB,2,2,0.4794584500466853,0.5632968453867545,"{'model__alpha': np.float64(1.472777167335231), 'model__binarize': None, 'select': 'passthrough'}"
+BernoulliNB,2,3,0.5698378116678771,0.5479802794185864,"{'model__alpha': np.float64(0.01599034461145827), 'model__binarize': None, 'select': SelectPercentile(percentile=50,
+                 score_func=functools.partial(<function mutual_info_classif at 0x72e75e579a80>, random_state=42))}"
+BernoulliNB,2,4,0.6010651174049866,0.5393453293082656,"{'model__alpha': np.float64(0.0038182769519862665), 'model__binarize': None, 'select': SelectPercentile(percentile=50,
+                 score_func=functools.partial(<function mutual_info_classif at 0x72e75e579a80>, random_state=42))}"
+BernoulliNB,2,5,0.5381263616557733,0.5347919775346844,"{'model__alpha': np.float64(0.3863511211151343), 'model__binarize': 0.5, 'select': SelectPercentile(percentile=75,
+                 score_func=functools.partial(<function mutual_info_classif at 0x72e75e579a80>, random_state=42))}"
+BernoulliNB,3,1,0.575036075036075,0.5569110777444112,"{'model__alpha': np.float64(0.2531000500593417), 'model__binarize': None, 'select': SelectPercentile(percentile=50,
+                 score_func=functools.partial(<function mutual_info_classif at 0x72e75e579a80>, random_state=42))}"
+BernoulliNB,3,2,0.5254435107376283,0.5563473085711249,"{'model__alpha': np.float64(0.008236029513591177), 'model__binarize': None, 'select': SelectPercentile(percentile=75,
+                 score_func=functools.partial(<function mutual_info_classif at 0x72e75e579a80>, random_state=42))}"
+BernoulliNB,3,3,0.5128298232873396,0.5480425697098341,"{'model__alpha': np.float64(0.04794373548013887), 'model__binarize': 0.5, 'select': SelectPercentile(percentile=50,
+                 score_func=functools.partial(<function mutual_info_classif at 0x72e75e579a80>, random_state=42))}"
+BernoulliNB,3,4,0.5424836601307189,0.5531381632708748,"{'model__alpha': np.float64(0.0012072945848291855), 'model__binarize': None, 'select': SelectPercentile(percentile=75,
+                 score_func=functools.partial(<function mutual_info_classif at 0x72e75e579a80>, random_state=42))}"
+BernoulliNB,3,5,0.5435729847494554,0.5516156430222666,"{'model__alpha': np.float64(0.4952294905262134), 'model__binarize': 0.5, 'select': SelectPercentile(percentile=75,
+                 score_func=functools.partial(<function mutual_info_classif at 0x72e75e579a80>, random_state=42))}"
+ComplementNB,1,1,0.6204906204906204,0.44442113682309764,"{'model__alpha': np.float64(0.29507066707905333), 'model__norm': False, 'select': SelectPercentile(percentile=50,
+                 score_func=functools.partial(<function mutual_info_classif at 0x72e75e579a80>, random_state=42))}"
+ComplementNB,1,2,0.5165732959850606,0.5603933081814478,"{'model__alpha': np.float64(0.4092820456065526), 'model__norm': False, 'select': SelectPercentile(percentile=75,
+                 score_func=functools.partial(<function mutual_info_classif at 0x72e75e579a80>, random_state=42))}"
+ComplementNB,1,3,0.49624788186879687,0.5631520568871119,"{'model__alpha': np.float64(2.6153801196303426), 'model__norm': True, 'select': SelectPercentile(percentile=75,
+                 score_func=functools.partial(<function mutual_info_classif at 0x72e75e579a80>, random_state=42))}"
+ComplementNB,1,4,0.5589445654805131,0.5492665130458053,"{'model__alpha': np.float64(4.927176912697252), 'model__norm': True, 'select': 'passthrough'}"
+ComplementNB,1,5,0.5642701525054467,0.5464196022899992,"{'model__alpha': np.float64(0.058005451785441836), 'model__norm': False, 'select': SelectPercentile(percentile=75,
+                 score_func=functools.partial(<function mutual_info_classif at 0x72e75e579a80>, random_state=42))}"
+ComplementNB,2,1,0.5307840307840308,0.5595595595595596,"{'model__alpha': np.float64(0.03966202702728365), 'model__norm': True, 'select': SelectPercentile(percentile=50,
+                 score_func=functools.partial(<function mutual_info_classif at 0x72e75e579a80>, random_state=42))}"
+ComplementNB,2,2,0.47945845004668536,0.5716873018403387,"{'model__alpha': np.float64(3.1706718564242684), 'model__norm': True, 'select': SelectPercentile(percentile=75,
+                 score_func=functools.partial(<function mutual_info_classif at 0x72e75e579a80>, random_state=42))}"
+ComplementNB,2,3,0.5703219559428709,0.5504632741301799,"{'model__alpha': np.float64(0.6767611889657343), 'model__norm': False, 'select': SelectPercentile(percentile=50,
+                 score_func=functools.partial(<function mutual_info_classif at 0x72e75e579a80>, random_state=42))}"
+ComplementNB,2,4,0.5986443960300168,0.5476132935900989,"{'model__alpha': np.float64(3.5710846922779065), 'model__norm': True, 'select': SelectPercentile(percentile=75,
+                 score_func=functools.partial(<function mutual_info_classif at 0x72e75e579a80>, random_state=42))}"
+ComplementNB,2,5,0.5637860082304527,0.5343834748186733,"{'model__alpha': np.float64(0.004272486263531633), 'model__norm': False, 'select': 'passthrough'}"
+ComplementNB,3,1,0.5731120731120731,0.5566951755677246,"{'model__alpha': np.float64(1.9608364112500696), 'model__norm': False, 'select': SelectPercentile(percentile=50,
+                 score_func=functools.partial(<function mutual_info_classif at 0x72e75e579a80>, random_state=42))}"
+ComplementNB,3,2,0.5273109243697479,0.564035682023487,"{'model__alpha': np.float64(2.806314927688756), 'model__norm': False, 'select': SelectPercentile(percentile=50,
+                 score_func=functools.partial(<function mutual_info_classif at 0x72e75e579a80>, random_state=42))}"
+ComplementNB,3,3,0.5366739288307916,0.5528199648716148,"{'model__alpha': np.float64(0.17284161401868886), 'model__norm': False, 'select': SelectPercentile(percentile=50,
+                 score_func=functools.partial(<function mutual_info_classif at 0x72e75e579a80>, random_state=42))}"
+ComplementNB,3,4,0.5422415879932219,0.5549451531876208,"{'model__alpha': np.float64(0.81112709449116), 'model__norm': False, 'select': SelectPercentile(percentile=75,
+                 score_func=functools.partial(<function mutual_info_classif at 0x72e75e579a80>, random_state=42))}"
+ComplementNB,3,5,0.6138949406923263,0.5476177516588803,"{'model__alpha': np.float64(3.338424277597204), 'model__norm': False, 'select': SelectPercentile(percentile=50,
+                 score_func=functools.partial(<function mutual_info_classif at 0x72e75e579a80>, random_state=42))}"
+NuSVC,1,1,0.8431938431938432,0.7183715578323421,"{'select': SelectPercentile(percentile=75,
+                 score_func=functools.partial(<function mutual_info_classif at 0x72e75e579a80>, random_state=42)), 'model__nu': 0.1, 'model__kernel': 'rbf', 'model__gamma': 'auto', 'model__degree': 4, 'model__class_weight': 'balanced'}"
+NuSVC,1,2,0.7436974789915967,0.7138629842180775,"{'select': 'passthrough', 'model__nu': 0.12, 'model__kernel': 'rbf', 'model__gamma': 'scale', 'model__degree': 3, 'model__class_weight': None}"
+NuSVC,1,3,0.7903655289276205,0.7176754588160614,"{'select': 'passthrough', 'model__nu': 0.08, 'model__kernel': 'rbf', 'model__gamma': 'auto', 'model__degree': 3, 'model__class_weight': None}"
+NuSVC,1,4,0.7835875090777051,0.678038440161826,"{'select': 'passthrough', 'model__nu': 0.1, 'model__kernel': 'rbf', 'model__gamma': 'scale', 'model__degree': 4, 'model__class_weight': 'balanced'}"
+NuSVC,1,5,0.682885499878964,0.685659404023823,"{'select': SelectPercentile(percentile=75,
+                 score_func=functools.partial(<function mutual_info_classif at 0x72e75e579a80>, random_state=42)), 'model__nu': 0.1, 'model__kernel': 'rbf', 'model__gamma': 'scale', 'model__degree': 3, 'model__class_weight': None}"
+NuSVC,2,1,0.7640692640692641,0.7095625036801508,"{'select': 'passthrough', 'model__nu': 0.05, 'model__kernel': 'rbf', 'model__gamma': 'auto', 'model__degree': 4, 'model__class_weight': None}"
+NuSVC,2,2,0.7910830999066293,0.7327100713817596,"{'select': 'passthrough', 'model__nu': 0.12, 'model__kernel': 'rbf', 'model__gamma': 'scale', 'model__degree': 4, 'model__class_weight': None}"
+NuSVC,2,3,0.6562575647542969,0.6568199476377381,"{'select': SelectPercentile(percentile=75,
+                 score_func=functools.partial(<function mutual_info_classif at 0x72e75e579a80>, random_state=42)), 'model__nu': 0.08, 'model__kernel': 'rbf', 'model__gamma': 'scale', 'model__degree': 3, 'model__class_weight': 'balanced'}"
+NuSVC,2,4,0.7063664972161704,0.6861788378526782,"{'select': SelectPercentile(percentile=75,
+                 score_func=functools.partial(<function mutual_info_classif at 0x72e75e579a80>, random_state=42)), 'model__nu': 0.08, 'model__kernel': 'rbf', 'model__gamma': 'scale', 'model__degree': 2, 'model__class_weight': None}"
+NuSVC,2,5,0.7414669571532316,0.7200912473927777,"{'select': 'passthrough', 'model__nu': 0.08, 'model__kernel': 'rbf', 'model__gamma': 'auto', 'model__degree': 4, 'model__class_weight': None}"
+NuSVC,3,1,0.6993746993746993,0.7381302871498949,"{'select': SelectPercentile(percentile=75,
+                 score_func=functools.partial(<function mutual_info_classif at 0x72e75e579a80>, random_state=42)), 'model__nu': 0.08, 'model__kernel': 'rbf', 'model__gamma': 'scale', 'model__degree': 3, 'model__class_weight': None}"
+NuSVC,3,2,0.6988795518207284,0.743819411233328,"{'select': SelectPercentile(percentile=75,
+                 score_func=functools.partial(<function mutual_info_classif at 0x72e75e579a80>, random_state=42)), 'model__nu': 0.12, 'model__kernel': 'rbf', 'model__gamma': 'scale', 'model__degree': 3, 'model__class_weight': 'balanced'}"
+NuSVC,3,3,0.8167513919147906,0.7230608777117625,"{'select': SelectPercentile(percentile=75,
+                 score_func=functools.partial(<function mutual_info_classif at 0x72e75e579a80>, random_state=42)), 'model__nu': 0.1, 'model__kernel': 'rbf', 'model__gamma': 'auto', 'model__degree': 4, 'model__class_weight': 'balanced'}"
+NuSVC,3,4,0.7831033648027113,0.6354407013421839,"{'select': 'passthrough', 'model__nu': 0.05, 'model__kernel': 'rbf', 'model__gamma': 'auto', 'model__degree': 3, 'model__class_weight': 'balanced'}"
+NuSVC,3,5,0.8266763495521665,0.7400853627419863,"{'select': 'passthrough', 'model__nu': 0.08, 'model__kernel': 'rbf', 'model__gamma': 'auto', 'model__degree': 4, 'model__class_weight': 'balanced'}"
 LightGBM,1,1,0.7931697931697932,0.7524614074859173,"{'model__colsample_bytree': 1.0, 'model__learning_rate': np.float64(0.08779238696445962), 'model__max_depth': -1, 'model__min_child_samples': 5, 'model__n_estimators': 200, 'model__num_leaves': 7, 'model__reg_alpha': np.float64(0.0009853225172032562), 'model__reg_lambda': np.float64(0.0010562112558846718), 'model__subsample': 0.9, 'model__subsample_freq': 5, 'select': 'passthrough'}"
 LightGBM,1,2,0.8408029878618114,0.6719485626228812,"{'model__colsample_bytree': 0.6, 'model__learning_rate': np.float64(0.1494721486223698), 'model__max_depth': 5, 'model__min_child_samples': 15, 'model__n_estimators': 1000, 'model__num_leaves': 31, 'model__reg_alpha': np.float64(0.0028649262611567935), 'model__reg_lambda': np.float64(0.0018795941110805695), 'model__subsample': 0.9, 'model__subsample_freq': 1, 'select': SelectPercentile(percentile=75,
-                 score_func=functools.partial(<function mutual_info_classif at 0x727511cee980>, random_state=42))}"
+                 score_func=functools.partial(<function mutual_info_classif at 0x72e75e579a80>, random_state=42))}"
 LightGBM,1,3,0.8595981602517551,0.7796520725651525,"{'model__colsample_bytree': 0.7, 'model__learning_rate': np.float64(0.10887486093085934), 'model__max_depth': -1, 'model__min_child_samples': 10, 'model__n_estimators': 800, 'model__num_leaves': 40, 'model__reg_alpha': np.float64(0.11120552627531052), 'model__reg_lambda': np.float64(0.0029862043367578956), 'model__subsample': 0.9, 'model__subsample_freq': 1, 'select': 'passthrough'}"
 LightGBM,1,4,0.8128782377148389,0.7199067132651543,"{'model__colsample_bytree': 0.9, 'model__learning_rate': np.float64(0.034541536376914), 'model__max_depth': 7, 'model__min_child_samples': 15, 'model__n_estimators': 600, 'model__num_leaves': 31, 'model__reg_alpha': np.float64(0.00035580054692248124), 'model__reg_lambda': np.float64(1.3344072020988744), 'model__subsample': 0.8, 'model__subsample_freq': 5, 'select': 'passthrough'}"
 LightGBM,1,5,0.7758412006778019,0.7160925751193564,"{'model__colsample_bytree': 0.6, 'model__learning_rate': np.float64(0.14597704445201862), 'model__max_depth': 10, 'model__min_child_samples': 10, 'model__n_estimators': 1000, 'model__num_leaves': 7, 'model__reg_alpha': np.float64(0.0010004848017494637), 'model__reg_lambda': np.float64(0.07158083340888863), 'model__subsample': 0.9, 'model__subsample_freq': 1, 'select': 'passthrough'}"
 LightGBM,2,1,0.7323232323232323,0.7566132308779366,"{'model__colsample_bytree': 1.0, 'model__learning_rate': np.float64(0.02061882295705228), 'model__max_depth': 5, 'model__min_child_samples': 5, 'model__n_estimators': 800, 'model__num_leaves': 25, 'model__reg_alpha': np.float64(0.054253137060444954), 'model__reg_lambda': np.float64(0.012958323639869321), 'model__subsample': 0.8, 'model__subsample_freq': 1, 'select': 'passthrough'}"
 LightGBM,2,2,0.8284313725490197,0.7311836884708717,"{'model__colsample_bytree': 0.8, 'model__learning_rate': np.float64(0.12290310151750812), 'model__max_depth': -1, 'model__min_child_samples': 5, 'model__n_estimators': 1000, 'model__num_leaves': 25, 'model__reg_alpha': np.float64(0.004880969102813364), 'model__reg_lambda': np.float64(0.0011662792304104872), 'model__subsample': 0.9, 'model__subsample_freq': 5, 'select': SelectPercentile(percentile=50,
-                 score_func=functools.partial(<function mutual_info_classif at 0x727511cee980>, random_state=42))}"
+                 score_func=functools.partial(<function mutual_info_classif at 0x72e75e579a80>, random_state=42))}"
 LightGBM,2,3,0.766642459452917,0.7148987042997086,"{'model__colsample_bytree': 0.8, 'model__learning_rate': np.float64(0.036070995860760464), 'model__max_depth': 10, 'model__min_child_samples': 15, 'model__n_estimators': 1000, 'model__num_leaves': 40, 'model__reg_alpha': np.float64(0.003937498831380372), 'model__reg_lambda': np.float64(0.0014297681909092087), 'model__subsample': 0.9, 'model__subsample_freq': 1, 'select': 'passthrough'}"
 LightGBM,2,4,0.7412248850157346,0.7580717404396266,"{'model__colsample_bytree': 0.9, 'model__learning_rate': np.float64(0.08308215530448329), 'model__max_depth': -1, 'model__min_child_samples': 20, 'model__n_estimators': 1000, 'model__num_leaves': 15, 'model__reg_alpha': np.float64(0.0029829620461709035), 'model__reg_lambda': np.float64(0.4493454143428563), 'model__subsample': 0.8, 'model__subsample_freq': 5, 'select': 'passthrough'}"
 LightGBM,2,5,0.8520939239893488,0.7613518587932745,"{'model__colsample_bytree': 1.0, 'model__learning_rate': np.float64(0.05551234854344495), 'model__max_depth': 10, 'model__min_child_samples': 30, 'model__n_estimators': 600, 'model__num_leaves': 15, 'model__reg_alpha': np.float64(0.0037794449541216483), 'model__reg_lambda': np.float64(0.003030565330095493), 'model__subsample': 1.0, 'model__subsample_freq': 1, 'select': 'passthrough'}"
 LightGBM,3,1,0.7717652717652719,0.773319888515967,"{'model__colsample_bytree': 0.8, 'model__learning_rate': np.float64(0.059046932264234145), 'model__max_depth': -1, 'model__min_child_samples': 5, 'model__n_estimators': 1000, 'model__num_leaves': 40, 'model__reg_alpha': np.float64(0.004092446432439835), 'model__reg_lambda': np.float64(12.894701840752619), 'model__subsample': 0.7, 'model__subsample_freq': 3, 'select': 'passthrough'}"
 LightGBM,3,2,0.7553688141923437,0.7515632472501196,"{'model__colsample_bytree': 0.7, 'model__learning_rate': np.float64(0.02649533846640331), 'model__max_depth': 10, 'model__min_child_samples': 5, 'model__n_estimators': 800, 'model__num_leaves': 15, 'model__reg_alpha': np.float64(0.0032039948905895244), 'model__reg_lambda': np.float64(0.01409107055531699), 'model__subsample': 0.7, 'model__subsample_freq': 3, 'select': SelectPercentile(percentile=75,
-                 score_func=functools.partial(<function mutual_info_classif at 0x727511cee980>, random_state=42))}"
+                 score_func=functools.partial(<function mutual_info_classif at 0x72e75e579a80>, random_state=42))}"
 LightGBM,3,3,0.7967804405712902,0.7390834611512517,"{'model__colsample_bytree': 0.8, 'model__learning_rate': np.float64(0.12936064123377647), 'model__max_depth': 10, 'model__min_child_samples': 30, 'model__n_estimators': 200, 'model__num_leaves': 40, 'model__reg_alpha': np.float64(0.006831220517087693), 'model__reg_lambda': np.float64(0.06924677022268923), 'model__subsample': 1.0, 'model__subsample_freq': 5, 'select': 'passthrough'}"
 LightGBM,3,4,0.8201404018397482,0.7177622086457571,"{'model__colsample_bytree': 0.8, 'model__learning_rate': np.float64(0.13891720421432635), 'model__max_depth': 7, 'model__min_child_samples': 10, 'model__n_estimators': 200, 'model__num_leaves': 25, 'model__reg_alpha': np.float64(0.0012298412803380743), 'model__reg_lambda': np.float64(0.8818734731554626), 'model__subsample': 0.9, 'model__subsample_freq': 1, 'select': 'passthrough'}"
 LightGBM,3,5,0.850157346889373,0.7595068466362105,"{'model__colsample_bytree': 0.6, 'model__learning_rate': np.float64(0.07506005922723855), 'model__max_depth': 10, 'model__min_child_samples': 15, 'model__n_estimators': 200, 'model__num_leaves': 15, 'model__reg_alpha': np.float64(0.00013400001814542215), 'model__reg_lambda': np.float64(0.005747524674341333), 'model__subsample': 0.8, 'model__subsample_freq': 5, 'select': 'passthrough'}"
 XGBoost,1,1,0.8258778258778259,0.7422888574849359,"{'model__colsample_bytree': 1.0, 'model__gamma': 0.1, 'model__learning_rate': np.float64(0.08696451105631693), 'model__max_depth': 7, 'model__min_child_weight': 2, 'model__n_estimators': 800, 'model__reg_alpha': np.float64(0.0008260808399079611), 'model__reg_lambda': np.float64(0.02034955951308026), 'model__scale_pos_weight': 5.0, 'model__subsample': 0.9, 'select': 'passthrough'}"
 XGBoost,1,2,0.7815126050420168,0.6747801424092672,"{'model__colsample_bytree': 0.7, 'model__gamma': 0, 'model__learning_rate': np.float64(0.16217639264990547), 'model__max_depth': 3, 'model__min_child_weight': 1, 'model__n_estimators': 400, 'model__reg_alpha': np.float64(0.03286231577367098), 'model__reg_lambda': np.float64(7.404968632844834), 'model__scale_pos_weight': 5.0, 'model__subsample': 0.8, 'select': 'passthrough'}"
 XGBoost,1,3,0.7835875090777051,0.7512159487320894,"{'model__colsample_bytree': 0.7, 'model__gamma': 1.0, 'model__learning_rate': np.float64(0.016785778406618854), 'model__max_depth': 7, 'model__min_child_weight': 3, 'model__n_estimators': 400, 'model__reg_alpha': np.float64(0.19559408799269365), 'model__reg_lambda': np.float64(0.00849761705532468), 'model__scale_pos_weight': 5.0, 'model__subsample': 0.8, 'select': SelectPercentile(percentile=75,
-                 score_func=functools.partial(<function mutual_info_classif at 0x727511cee980>, random_state=42))}"
+                 score_func=functools.partial(<function mutual_info_classif at 0x72e75e579a80>, random_state=42))}"
 XGBoost,1,4,0.7949648995400629,0.7195902382535574,"{'model__colsample_bytree': 0.7, 'model__gamma': 0.1, 'model__learning_rate': np.float64(0.030504174141438897), 'model__max_depth': 6, 'model__min_child_weight': 1, 'model__n_estimators': 200, 'model__reg_alpha': np.float64(0.003863150657285606), 'model__reg_lambda': np.float64(0.0029576221571167806), 'model__scale_pos_weight': 5.0, 'model__subsample': 1.0, 'select': 'passthrough'}"
 XGBoost,1,5,0.691600096828855,0.6838909629380696,"{'model__colsample_bytree': 0.6, 'model__gamma': 0.3, 'model__learning_rate': np.float64(0.16845606683691094), 'model__max_depth': 4, 'model__min_child_weight': 1, 'model__n_estimators': 600, 'model__reg_alpha': np.float64(0.42930254899583825), 'model__reg_lambda': np.float64(0.0346677767576789), 'model__scale_pos_weight': 2.0, 'model__subsample': 0.8, 'select': SelectPercentile(percentile=75,
-                 score_func=functools.partial(<function mutual_info_classif at 0x727511cee980>, random_state=42))}"
+                 score_func=functools.partial(<function mutual_info_classif at 0x72e75e579a80>, random_state=42))}"
 XGBoost,2,1,0.7246272246272246,0.7407983964356513,"{'model__colsample_bytree': 0.9, 'model__gamma': 0.1, 'model__learning_rate': np.float64(0.1327294575889065), 'model__max_depth': 7, 'model__min_child_weight': 1, 'model__n_estimators': 600, 'model__reg_alpha': np.float64(0.0037486861658708594), 'model__reg_lambda': np.float64(0.001467838048003706), 'model__scale_pos_weight': 5.0, 'model__subsample': 0.7, 'select': SelectPercentile(percentile=50,
-                 score_func=functools.partial(<function mutual_info_classif at 0x727511cee980>, random_state=42))}"
+                 score_func=functools.partial(<function mutual_info_classif at 0x72e75e579a80>, random_state=42))}"
 XGBoost,2,2,0.7747432306255836,0.6761054873620632,"{'model__colsample_bytree': 0.8, 'model__gamma': 0.5, 'model__learning_rate': np.float64(0.15235327959082007), 'model__max_depth': 7, 'model__min_child_weight': 5, 'model__n_estimators': 200, 'model__reg_alpha': np.float64(0.2613597949019152), 'model__reg_lambda': np.float64(0.24913586408652394), 'model__scale_pos_weight': 5.0, 'model__subsample': 1.0, 'select': SelectPercentile(percentile=75,
-                 score_func=functools.partial(<function mutual_info_classif at 0x727511cee980>, random_state=42))}"
+                 score_func=functools.partial(<function mutual_info_classif at 0x72e75e579a80>, random_state=42))}"
 XGBoost,2,3,0.746550472040668,0.6931075563846966,"{'model__colsample_bytree': 0.9, 'model__gamma': 0.1, 'model__learning_rate': np.float64(0.08627871578801358), 'model__max_depth': 4, 'model__min_child_weight': 1, 'model__n_estimators': 400, 'model__reg_alpha': np.float64(0.1533760190949824), 'model__reg_lambda': np.float64(0.1755925101333475), 'model__scale_pos_weight': 1.0, 'model__subsample': 0.8, 'select': SelectPercentile(percentile=75,
-                 score_func=functools.partial(<function mutual_info_classif at 0x727511cee980>, random_state=42))}"
+                 score_func=functools.partial(<function mutual_info_classif at 0x72e75e579a80>, random_state=42))}"
 XGBoost,2,4,0.7397724521907528,0.7216111825598913,"{'model__colsample_bytree': 0.6, 'model__gamma': 0, 'model__learning_rate': np.float64(0.19237337575985733), 'model__max_depth': 6, 'model__min_child_weight': 3, 'model__n_estimators': 1000, 'model__reg_alpha': np.float64(0.1698368558910398), 'model__reg_lambda': np.float64(1.914959169549053), 'model__scale_pos_weight': 5.0, 'model__subsample': 0.9, 'select': 'passthrough'}"
 XGBoost,2,5,0.8184458968772693,0.7346389730237172,"{'model__colsample_bytree': 0.6, 'model__gamma': 0.1, 'model__learning_rate': np.float64(0.08978326933749267), 'model__max_depth': 6, 'model__min_child_weight': 1, 'model__n_estimators': 200, 'model__reg_alpha': np.float64(0.0012415227327043923), 'model__reg_lambda': np.float64(0.5013181801177247), 'model__scale_pos_weight': 1.0, 'model__subsample': 0.6, 'select': SelectPercentile(percentile=75,
-                 score_func=functools.partial(<function mutual_info_classif at 0x727511cee980>, random_state=42))}"
+                 score_func=functools.partial(<function mutual_info_classif at 0x72e75e579a80>, random_state=42))}"
 XGBoost,3,1,0.7465127465127465,0.767596027399949,"{'model__colsample_bytree': 0.9, 'model__gamma': 1.0, 'model__learning_rate': np.float64(0.10347242112793914), 'model__max_depth': 5, 'model__min_child_weight': 2, 'model__n_estimators': 600, 'model__reg_alpha': np.float64(0.014707773320833619), 'model__reg_lambda': np.float64(0.10083143184616875), 'model__scale_pos_weight': 5.0, 'model__subsample': 0.7, 'select': 'passthrough'}"
 XGBoost,3,2,0.6640989729225023,0.7508857404750517,"{'model__colsample_bytree': 0.9, 'model__gamma': 1.0, 'model__learning_rate': np.float64(0.021789051782004822), 'model__max_depth': 4, 'model__min_child_weight': 2, 'model__n_estimators': 800, 'model__reg_alpha': np.float64(0.00721241919347341), 'model__reg_lambda': np.float64(0.24804187329537764), 'model__scale_pos_weight': 4.0, 'model__subsample': 0.9, 'select': SelectPercentile(percentile=75,
-                 score_func=functools.partial(<function mutual_info_classif at 0x727511cee980>, random_state=42))}"
+                 score_func=functools.partial(<function mutual_info_classif at 0x72e75e579a80>, random_state=42))}"
 XGBoost,3,3,0.7593802953280077,0.7044648576122752,"{'model__colsample_bytree': 1.0, 'model__gamma': 0.3, 'model__learning_rate': np.float64(0.1679372481465896), 'model__max_depth': 6, 'model__min_child_weight': 7, 'model__n_estimators': 800, 'model__reg_alpha': np.float64(1.2654049998187953), 'model__reg_lambda': np.float64(0.023188200725384734), 'model__scale_pos_weight': 5.0, 'model__subsample': 0.7, 'select': 'passthrough'}"
 XGBoost,3,4,0.7448559670781892,0.7157311962847591,"{'model__colsample_bytree': 0.6, 'model__gamma': 0, 'model__learning_rate': np.float64(0.02369817485154125), 'model__max_depth': 6, 'model__min_child_weight': 1, 'model__n_estimators': 400, 'model__reg_alpha': np.float64(0.00021923833162519588), 'model__reg_lambda': np.float64(9.747375782861557), 'model__scale_pos_weight': 2.0, 'model__subsample': 1.0, 'select': SelectPercentile(percentile=50,
-                 score_func=functools.partial(<function mutual_info_classif at 0x727511cee980>, random_state=42))}"
+                 score_func=functools.partial(<function mutual_info_classif at 0x72e75e579a80>, random_state=42))}"
 XGBoost,3,5,0.8211086903897361,0.7373488624923344,"{'model__colsample_bytree': 1.0, 'model__gamma': 0, 'model__learning_rate': np.float64(0.07524991640724099), 'model__max_depth': 4, 'model__min_child_weight': 2, 'model__n_estimators': 800, 'model__reg_alpha': np.float64(1.1663523424307785), 'model__reg_lambda': np.float64(0.011641484494932153), 'model__scale_pos_weight': 3.0, 'model__subsample': 0.7, 'select': 'passthrough'}"
-Voting,1,1,0.8749398749398749,0.8117210347602505,"{'model__weights': [3, 1, 1], 'model__svm__select': 'passthrough', 'model__lr__select': SelectPercentile(percentile=75,
-                 score_func=functools.partial(<function mutual_info_classif at 0x727511cee980>, random_state=42)), 'model__extra__select': SelectPercentile(percentile=75,
-                 score_func=functools.partial(<function mutual_info_classif at 0x727511cee980>, random_state=42))}"
-Voting,1,2,0.9003267973856208,0.7691313743202791,"{'model__weights': [3, 1, 1], 'model__svm__select': SelectPercentile(percentile=75,
-                 score_func=functools.partial(<function mutual_info_classif at 0x727511cee980>, random_state=42)), 'model__lr__select': SelectPercentile(percentile=50,
-                 score_func=functools.partial(<function mutual_info_classif at 0x727511cee980>, random_state=42)), 'model__extra__select': 'passthrough'}"
-Voting,1,3,0.9501331396756233,0.8138325317187106,"{'model__weights': [3, 1, 1], 'model__svm__select': SelectPercentile(percentile=50,
-                 score_func=functools.partial(<function mutual_info_classif at 0x727511cee980>, random_state=42)), 'model__lr__select': SelectPercentile(percentile=75,
-                 score_func=functools.partial(<function mutual_info_classif at 0x727511cee980>, random_state=42)), 'model__extra__select': 'passthrough'}"
-Voting,1,4,0.8579036552892763,0.7797482860670332,"{'model__weights': [3, 1, 1], 'model__svm__select': SelectPercentile(percentile=50,
-                 score_func=functools.partial(<function mutual_info_classif at 0x727511cee980>, random_state=42)), 'model__lr__select': SelectPercentile(percentile=50,
-                 score_func=functools.partial(<function mutual_info_classif at 0x727511cee980>, random_state=42)), 'model__extra__select': 'passthrough'}"
-Voting,1,5,0.8484628419268941,0.7584020594003856,"{'model__weights': [3, 1, 1], 'model__svm__select': SelectPercentile(percentile=50,
-                 score_func=functools.partial(<function mutual_info_classif at 0x727511cee980>, random_state=42)), 'model__lr__select': 'passthrough', 'model__extra__select': 'passthrough'}"
-Voting,2,1,0.7657527657527657,0.8153140885984024,"{'model__weights': [2, 1, 1], 'model__svm__select': 'passthrough', 'model__lr__select': SelectPercentile(percentile=75,
-                 score_func=functools.partial(<function mutual_info_classif at 0x727511cee980>, random_state=42)), 'model__extra__select': SelectPercentile(percentile=75,
-                 score_func=functools.partial(<function mutual_info_classif at 0x727511cee980>, random_state=42))}"
-Voting,2,2,0.8704481792717087,0.7706234390775281,"{'model__weights': [2, 1, 1], 'model__svm__select': 'passthrough', 'model__lr__select': SelectPercentile(percentile=50,
-                 score_func=functools.partial(<function mutual_info_classif at 0x727511cee980>, random_state=42)), 'model__extra__select': 'passthrough'}"
-Voting,2,3,0.8484628419268941,0.7754692461471516,"{'model__weights': [2, 2, 1], 'model__svm__select': 'passthrough', 'model__lr__select': 'passthrough', 'model__extra__select': SelectPercentile(percentile=75,
-                 score_func=functools.partial(<function mutual_info_classif at 0x727511cee980>, random_state=42))}"
-Voting,2,4,0.8617768094892279,0.7518386751170109,"{'model__weights': [2, 2, 1], 'model__svm__select': 'passthrough', 'model__lr__select': SelectPercentile(percentile=50,
-                 score_func=functools.partial(<function mutual_info_classif at 0x727511cee980>, random_state=42)), 'model__extra__select': 'passthrough'}"
-Voting,2,5,0.906560154926168,0.7831901784615797,"{'model__weights': [2, 1, 1], 'model__svm__select': SelectPercentile(percentile=75,
-                 score_func=functools.partial(<function mutual_info_classif at 0x727511cee980>, random_state=42)), 'model__lr__select': SelectPercentile(percentile=50,
-                 score_func=functools.partial(<function mutual_info_classif at 0x727511cee980>, random_state=42)), 'model__extra__select': SelectPercentile(percentile=75,
-                 score_func=functools.partial(<function mutual_info_classif at 0x727511cee980>, random_state=42))}"
-Voting,3,1,0.8554593554593554,0.8316637716147519,"{'model__weights': [2, 1, 1], 'model__svm__select': 'passthrough', 'model__lr__select': 'passthrough', 'model__extra__select': 'passthrough'}"
-Voting,3,2,0.7635387488328665,0.835482978195795,"{'model__weights': [2, 1, 1], 'model__svm__select': 'passthrough', 'model__lr__select': SelectPercentile(percentile=75,
-                 score_func=functools.partial(<function mutual_info_classif at 0x727511cee980>, random_state=42)), 'model__extra__select': SelectPercentile(percentile=75,
-                 score_func=functools.partial(<function mutual_info_classif at 0x727511cee980>, random_state=42))}"
-Voting,3,3,0.924957637375938,0.7721663557388091,"{'model__weights': [2, 2, 1], 'model__svm__select': SelectPercentile(percentile=50,
-                 score_func=functools.partial(<function mutual_info_classif at 0x727511cee980>, random_state=42)), 'model__lr__select': SelectPercentile(percentile=50,
-                 score_func=functools.partial(<function mutual_info_classif at 0x727511cee980>, random_state=42)), 'model__extra__select': 'passthrough'}"
-Voting,3,4,0.8963931251512951,0.7578598086369487,"{'model__weights': [1, 1, 1], 'model__svm__select': SelectPercentile(percentile=50,
-                 score_func=functools.partial(<function mutual_info_classif at 0x727511cee980>, random_state=42)), 'model__lr__select': SelectPercentile(percentile=75,
-                 score_func=functools.partial(<function mutual_info_classif at 0x727511cee980>, random_state=42)), 'model__extra__select': 'passthrough'}"
-Voting,3,5,0.9281045751633986,0.8125247677136725,"{'model__weights': [3, 1, 1], 'model__svm__select': SelectPercentile(percentile=50,
-                 score_func=functools.partial(<function mutual_info_classif at 0x727511cee980>, random_state=42)), 'model__lr__select': 'passthrough', 'model__extra__select': 'passthrough'}"
-Stacking,1,1,0.8722943722943723,0.85670229052582,"{'model__extra__select': SelectPercentile(percentile=75,
-                 score_func=functools.partial(<function mutual_info_classif at 0x727511cee980>, random_state=42)), 'model__final_estimator__model__C': np.float64(0.19069966103000435), 'model__lr__select': SelectPercentile(percentile=75,
-                 score_func=functools.partial(<function mutual_info_classif at 0x727511cee980>, random_state=42)), 'model__passthrough': True, 'model__svm__select': SelectPercentile(percentile=75,
-                 score_func=functools.partial(<function mutual_info_classif at 0x727511cee980>, random_state=42))}"
-Stacking,1,2,0.9154995331465919,0.786549055033034,"{'model__extra__select': 'passthrough', 'model__final_estimator__model__C': np.float64(0.012739282822778216), 'model__lr__select': SelectPercentile(percentile=50,
-                 score_func=functools.partial(<function mutual_info_classif at 0x727511cee980>, random_state=42)), 'model__passthrough': False, 'model__svm__select': 'passthrough'}"
-Stacking,1,3,0.9803921568627452,0.8453605745870213,"{'model__extra__select': 'passthrough', 'model__final_estimator__model__C': np.float64(9.999180392982279), 'model__lr__select': SelectPercentile(percentile=75,
-                 score_func=functools.partial(<function mutual_info_classif at 0x727511cee980>, random_state=42)), 'model__passthrough': False, 'model__svm__select': 'passthrough'}"
-Stacking,1,4,0.8821108690389735,0.7998401438262749,"{'model__extra__select': 'passthrough', 'model__final_estimator__model__C': np.float64(1.7803775340503685), 'model__lr__select': SelectPercentile(percentile=75,
-                 score_func=functools.partial(<function mutual_info_classif at 0x727511cee980>, random_state=42)), 'model__passthrough': False, 'model__svm__select': 'passthrough'}"
-Stacking,1,5,0.8772694262890341,0.7847805241875064,"{'model__extra__select': SelectPercentile(percentile=75,
-                 score_func=functools.partial(<function mutual_info_classif at 0x727511cee980>, random_state=42)), 'model__final_estimator__model__C': np.float64(1.294751256384803), 'model__lr__select': 'passthrough', 'model__passthrough': False, 'model__svm__select': SelectPercentile(percentile=75,
-                 score_func=functools.partial(<function mutual_info_classif at 0x727511cee980>, random_state=42))}"
-Stacking,2,1,0.8484848484848485,0.8401882274431293,"{'model__extra__select': 'passthrough', 'model__final_estimator__model__C': np.float64(0.2556210866494801), 'model__lr__select': SelectPercentile(percentile=50,
-                 score_func=functools.partial(<function mutual_info_classif at 0x727511cee980>, random_state=42)), 'model__passthrough': False, 'model__svm__select': SelectPercentile(percentile=50,
-                 score_func=functools.partial(<function mutual_info_classif at 0x727511cee980>, random_state=42))}"
-Stacking,2,2,0.8979925303454714,0.783988477956675,"{'model__extra__select': SelectPercentile(percentile=75,
-                 score_func=functools.partial(<function mutual_info_classif at 0x727511cee980>, random_state=42)), 'model__final_estimator__model__C': np.float64(6.723237336887908), 'model__lr__select': SelectPercentile(percentile=75,
-                 score_func=functools.partial(<function mutual_info_classif at 0x727511cee980>, random_state=42)), 'model__passthrough': False, 'model__svm__select': SelectPercentile(percentile=50,
-                 score_func=functools.partial(<function mutual_info_classif at 0x727511cee980>, random_state=42))}"
-Stacking,2,3,0.8809005083514888,0.8127222691366641,"{'model__extra__select': SelectPercentile(percentile=75,
-                 score_func=functools.partial(<function mutual_info_classif at 0x727511cee980>, random_state=42)), 'model__final_estimator__model__C': np.float64(4.057441648769642), 'model__lr__select': SelectPercentile(percentile=50,
-                 score_func=functools.partial(<function mutual_info_classif at 0x727511cee980>, random_state=42)), 'model__passthrough': False, 'model__svm__select': 'passthrough'}"
-Stacking,2,4,0.869523117889131,0.7663235748900502,"{'model__extra__select': 'passthrough', 'model__final_estimator__model__C': np.float64(0.0012799150942330128), 'model__lr__select': SelectPercentile(percentile=75,
-                 score_func=functools.partial(<function mutual_info_classif at 0x727511cee980>, random_state=42)), 'model__passthrough': False, 'model__svm__select': SelectPercentile(percentile=50,
-                 score_func=functools.partial(<function mutual_info_classif at 0x727511cee980>, random_state=42))}"
-Stacking,2,5,0.8881626724763979,0.8216097134915881,"{'model__extra__select': SelectPercentile(percentile=75,
-                 score_func=functools.partial(<function mutual_info_classif at 0x727511cee980>, random_state=42)), 'model__final_estimator__model__C': np.float64(13.519348479383856), 'model__lr__select': 'passthrough', 'model__passthrough': False, 'model__svm__select': 'passthrough'}"
-Stacking,3,1,0.8677248677248677,0.8409205774401852,"{'model__extra__select': 'passthrough', 'model__final_estimator__model__C': np.float64(6.680000163172967), 'model__lr__select': SelectPercentile(percentile=75,
-                 score_func=functools.partial(<function mutual_info_classif at 0x727511cee980>, random_state=42)), 'model__passthrough': True, 'model__svm__select': SelectPercentile(percentile=50,
-                 score_func=functools.partial(<function mutual_info_classif at 0x727511cee980>, random_state=42))}"
-Stacking,3,2,0.8625116713352008,0.8408649503161699,"{'model__extra__select': 'passthrough', 'model__final_estimator__model__C': np.float64(0.134483952485794), 'model__lr__select': 'passthrough', 'model__passthrough': True, 'model__svm__select': SelectPercentile(percentile=50,
-                 score_func=functools.partial(<function mutual_info_classif at 0x727511cee980>, random_state=42))}"
-Stacking,3,3,0.924957637375938,0.7829313651288782,"{'model__extra__select': SelectPercentile(percentile=75,
-                 score_func=functools.partial(<function mutual_info_classif at 0x727511cee980>, random_state=42)), 'model__final_estimator__model__C': np.float64(0.10567449838095058), 'model__lr__select': 'passthrough', 'model__passthrough': True, 'model__svm__select': SelectPercentile(percentile=75,
-                 score_func=functools.partial(<function mutual_info_classif at 0x727511cee980>, random_state=42))}"
-Stacking,3,4,0.9174534011135318,0.7627423214702028,"{'model__extra__select': SelectPercentile(percentile=75,
-                 score_func=functools.partial(<function mutual_info_classif at 0x727511cee980>, random_state=42)), 'model__final_estimator__model__C': np.float64(0.03616363338111653), 'model__lr__select': SelectPercentile(percentile=75,
-                 score_func=functools.partial(<function mutual_info_classif at 0x727511cee980>, random_state=42)), 'model__passthrough': False, 'model__svm__select': SelectPercentile(percentile=50,
-                 score_func=functools.partial(<function mutual_info_classif at 0x727511cee980>, random_state=42))}"
-Stacking,3,5,0.944081336238199,0.8403483528961768,"{'model__extra__select': 'passthrough', 'model__final_estimator__model__C': np.float64(0.043549618633634046), 'model__lr__select': 'passthrough', 'model__passthrough': False, 'model__svm__select': 'passthrough'}"
+Voting,1,1,0.8903318903318903,0.8076213468370331,"{'model__weights': [3, 1, 1, 1, 1], 'model__svm__select': 'passthrough', 'model__mlp__select': 'passthrough', 'model__lr__select': SelectPercentile(percentile=75,
+                 score_func=functools.partial(<function mutual_info_classif at 0x72e75e579a80>, random_state=42)), 'model__extra__select': 'passthrough', 'model__adaboost__select': SelectPercentile(percentile=75,
+                 score_func=functools.partial(<function mutual_info_classif at 0x72e75e579a80>, random_state=42))}"
+Voting,1,2,0.8793183940242765,0.7570573622402891,"{'model__weights': [2, 2, 1, 1, 1], 'model__svm__select': SelectPercentile(percentile=50,
+                 score_func=functools.partial(<function mutual_info_classif at 0x72e75e579a80>, random_state=42)), 'model__mlp__select': SelectPercentile(percentile=50,
+                 score_func=functools.partial(<function mutual_info_classif at 0x72e75e579a80>, random_state=42)), 'model__lr__select': SelectPercentile(percentile=50,
+                 score_func=functools.partial(<function mutual_info_classif at 0x72e75e579a80>, random_state=42)), 'model__extra__select': 'passthrough', 'model__adaboost__select': SelectPercentile(percentile=75,
+                 score_func=functools.partial(<function mutual_info_classif at 0x72e75e579a80>, random_state=42))}"
+Voting,1,3,0.9259259259259259,0.819383910452777,"{'model__weights': [3, 1, 1, 1, 1], 'model__svm__select': 'passthrough', 'model__mlp__select': 'passthrough', 'model__lr__select': SelectPercentile(percentile=75,
+                 score_func=functools.partial(<function mutual_info_classif at 0x72e75e579a80>, random_state=42)), 'model__extra__select': 'passthrough', 'model__adaboost__select': SelectPercentile(percentile=50,
+                 score_func=functools.partial(<function mutual_info_classif at 0x72e75e579a80>, random_state=42))}"
+Voting,1,4,0.831759864439603,0.764186975114761,"{'model__weights': [2, 1, 2, 1, 1], 'model__svm__select': SelectPercentile(percentile=50,
+                 score_func=functools.partial(<function mutual_info_classif at 0x72e75e579a80>, random_state=42)), 'model__mlp__select': SelectPercentile(percentile=50,
+                 score_func=functools.partial(<function mutual_info_classif at 0x72e75e579a80>, random_state=42)), 'model__lr__select': SelectPercentile(percentile=50,
+                 score_func=functools.partial(<function mutual_info_classif at 0x72e75e579a80>, random_state=42)), 'model__extra__select': 'passthrough', 'model__adaboost__select': 'passthrough'}"
+Voting,1,5,0.793754538852578,0.7507480759094819,"{'model__weights': [1, 1, 1, 1, 2], 'model__svm__select': 'passthrough', 'model__mlp__select': SelectPercentile(percentile=75,
+                 score_func=functools.partial(<function mutual_info_classif at 0x72e75e579a80>, random_state=42)), 'model__lr__select': SelectPercentile(percentile=75,
+                 score_func=functools.partial(<function mutual_info_classif at 0x72e75e579a80>, random_state=42)), 'model__extra__select': SelectPercentile(percentile=75,
+                 score_func=functools.partial(<function mutual_info_classif at 0x72e75e579a80>, random_state=42)), 'model__adaboost__select': SelectPercentile(percentile=75,
+                 score_func=functools.partial(<function mutual_info_classif at 0x72e75e579a80>, random_state=42))}"
+Voting,2,1,0.7806637806637806,0.8191672064221084,"{'model__weights': [3, 1, 1, 1, 1], 'model__svm__select': SelectPercentile(percentile=75,
+                 score_func=functools.partial(<function mutual_info_classif at 0x72e75e579a80>, random_state=42)), 'model__mlp__select': 'passthrough', 'model__lr__select': SelectPercentile(percentile=50,
+                 score_func=functools.partial(<function mutual_info_classif at 0x72e75e579a80>, random_state=42)), 'model__extra__select': SelectPercentile(percentile=75,
+                 score_func=functools.partial(<function mutual_info_classif at 0x72e75e579a80>, random_state=42)), 'model__adaboost__select': SelectPercentile(percentile=75,
+                 score_func=functools.partial(<function mutual_info_classif at 0x72e75e579a80>, random_state=42))}"
+Voting,2,2,0.8167600373482726,0.7680956303027083,"{'model__weights': [2, 2, 1, 1, 1], 'model__svm__select': SelectPercentile(percentile=75,
+                 score_func=functools.partial(<function mutual_info_classif at 0x72e75e579a80>, random_state=42)), 'model__mlp__select': SelectPercentile(percentile=75,
+                 score_func=functools.partial(<function mutual_info_classif at 0x72e75e579a80>, random_state=42)), 'model__lr__select': SelectPercentile(percentile=75,
+                 score_func=functools.partial(<function mutual_info_classif at 0x72e75e579a80>, random_state=42)), 'model__extra__select': SelectPercentile(percentile=75,
+                 score_func=functools.partial(<function mutual_info_classif at 0x72e75e579a80>, random_state=42)), 'model__adaboost__select': 'passthrough'}"
+Voting,2,3,0.8729121278140886,0.7584592004725913,"{'model__weights': [2, 1, 1, 1, 1], 'model__svm__select': SelectPercentile(percentile=50,
+                 score_func=functools.partial(<function mutual_info_classif at 0x72e75e579a80>, random_state=42)), 'model__mlp__select': 'passthrough', 'model__lr__select': SelectPercentile(percentile=75,
+                 score_func=functools.partial(<function mutual_info_classif at 0x72e75e579a80>, random_state=42)), 'model__extra__select': 'passthrough', 'model__adaboost__select': SelectPercentile(percentile=50,
+                 score_func=functools.partial(<function mutual_info_classif at 0x72e75e579a80>, random_state=42))}"
+Voting,2,4,0.8620188816267248,0.7651801430794736,"{'model__weights': [3, 1, 1, 1, 1], 'model__svm__select': SelectPercentile(percentile=75,
+                 score_func=functools.partial(<function mutual_info_classif at 0x72e75e579a80>, random_state=42)), 'model__mlp__select': SelectPercentile(percentile=75,
+                 score_func=functools.partial(<function mutual_info_classif at 0x72e75e579a80>, random_state=42)), 'model__lr__select': SelectPercentile(percentile=50,
+                 score_func=functools.partial(<function mutual_info_classif at 0x72e75e579a80>, random_state=42)), 'model__extra__select': 'passthrough', 'model__adaboost__select': SelectPercentile(percentile=75,
+                 score_func=functools.partial(<function mutual_info_classif at 0x72e75e579a80>, random_state=42))}"
+Voting,2,5,0.8864681675139191,0.7695619280207994,"{'model__weights': [3, 1, 1, 1, 1], 'model__svm__select': 'passthrough', 'model__mlp__select': 'passthrough', 'model__lr__select': SelectPercentile(percentile=75,
+                 score_func=functools.partial(<function mutual_info_classif at 0x72e75e579a80>, random_state=42)), 'model__extra__select': SelectPercentile(percentile=50,
+                 score_func=functools.partial(<function mutual_info_classif at 0x72e75e579a80>, random_state=42)), 'model__adaboost__select': 'passthrough'}"
+Voting,3,1,0.8468013468013469,0.8364430607077665,"{'model__weights': [3, 1, 1, 1, 1], 'model__svm__select': 'passthrough', 'model__mlp__select': SelectPercentile(percentile=50,
+                 score_func=functools.partial(<function mutual_info_classif at 0x72e75e579a80>, random_state=42)), 'model__lr__select': 'passthrough', 'model__extra__select': 'passthrough', 'model__adaboost__select': SelectPercentile(percentile=75,
+                 score_func=functools.partial(<function mutual_info_classif at 0x72e75e579a80>, random_state=42))}"
+Voting,3,2,0.7453314659197012,0.8122951981153799,"{'model__weights': [1, 1, 1, 1, 1], 'model__svm__select': SelectPercentile(percentile=50,
+                 score_func=functools.partial(<function mutual_info_classif at 0x72e75e579a80>, random_state=42)), 'model__mlp__select': SelectPercentile(percentile=75,
+                 score_func=functools.partial(<function mutual_info_classif at 0x72e75e579a80>, random_state=42)), 'model__lr__select': SelectPercentile(percentile=50,
+                 score_func=functools.partial(<function mutual_info_classif at 0x72e75e579a80>, random_state=42)), 'model__extra__select': 'passthrough', 'model__adaboost__select': SelectPercentile(percentile=50,
+                 score_func=functools.partial(<function mutual_info_classif at 0x72e75e579a80>, random_state=42))}"
+Voting,3,3,0.9181796175260228,0.7626346396611821,"{'model__weights': [2, 1, 1, 1, 1], 'model__svm__select': SelectPercentile(percentile=50,
+                 score_func=functools.partial(<function mutual_info_classif at 0x72e75e579a80>, random_state=42)), 'model__mlp__select': 'passthrough', 'model__lr__select': SelectPercentile(percentile=50,
+                 score_func=functools.partial(<function mutual_info_classif at 0x72e75e579a80>, random_state=42)), 'model__extra__select': 'passthrough', 'model__adaboost__select': SelectPercentile(percentile=75,
+                 score_func=functools.partial(<function mutual_info_classif at 0x72e75e579a80>, random_state=42))}"
+Voting,3,4,0.9005083514887436,0.7513219400653645,"{'model__weights': [2, 1, 2, 1, 1], 'model__svm__select': 'passthrough', 'model__mlp__select': SelectPercentile(percentile=75,
+                 score_func=functools.partial(<function mutual_info_classif at 0x72e75e579a80>, random_state=42)), 'model__lr__select': SelectPercentile(percentile=75,
+                 score_func=functools.partial(<function mutual_info_classif at 0x72e75e579a80>, random_state=42)), 'model__extra__select': 'passthrough', 'model__adaboost__select': 'passthrough'}"
+Voting,3,5,0.9026870007262163,0.8038788549429391,"{'model__weights': [2, 2, 1, 1, 1], 'model__svm__select': SelectPercentile(percentile=50,
+                 score_func=functools.partial(<function mutual_info_classif at 0x72e75e579a80>, random_state=42)), 'model__mlp__select': 'passthrough', 'model__lr__select': SelectPercentile(percentile=50,
+                 score_func=functools.partial(<function mutual_info_classif at 0x72e75e579a80>, random_state=42)), 'model__extra__select': 'passthrough', 'model__adaboost__select': SelectPercentile(percentile=75,
+                 score_func=functools.partial(<function mutual_info_classif at 0x72e75e579a80>, random_state=42))}"
+Stacking,1,1,0.8826358826358827,0.8672078941686784,"{'model__adaboost__select': 'passthrough', 'model__extra__select': SelectPercentile(percentile=75,
+                 score_func=functools.partial(<function mutual_info_classif at 0x72e75e579a80>, random_state=42)), 'model__final_estimator__model__C': np.float64(19.938938493554577), 'model__lr__select': SelectPercentile(percentile=75,
+                 score_func=functools.partial(<function mutual_info_classif at 0x72e75e579a80>, random_state=42)), 'model__mlp__select': 'passthrough', 'model__passthrough': False, 'model__svm__select': SelectPercentile(percentile=75,
+                 score_func=functools.partial(<function mutual_info_classif at 0x72e75e579a80>, random_state=42))}"
+Stacking,1,2,0.9131652661064426,0.7850928582815241,"{'model__adaboost__select': SelectPercentile(percentile=50,
+                 score_func=functools.partial(<function mutual_info_classif at 0x72e75e579a80>, random_state=42)), 'model__extra__select': 'passthrough', 'model__final_estimator__model__C': np.float64(0.03806118934428564), 'model__lr__select': 'passthrough', 'model__mlp__select': SelectPercentile(percentile=75,
+                 score_func=functools.partial(<function mutual_info_classif at 0x72e75e579a80>, random_state=42)), 'model__passthrough': False, 'model__svm__select': 'passthrough'}"
+Stacking,1,3,0.9765190026627935,0.8364737585505161,"{'model__adaboost__select': SelectPercentile(percentile=50,
+                 score_func=functools.partial(<function mutual_info_classif at 0x72e75e579a80>, random_state=42)), 'model__extra__select': 'passthrough', 'model__final_estimator__model__C': np.float64(3.0700792829875), 'model__lr__select': SelectPercentile(percentile=50,
+                 score_func=functools.partial(<function mutual_info_classif at 0x72e75e579a80>, random_state=42)), 'model__mlp__select': SelectPercentile(percentile=50,
+                 score_func=functools.partial(<function mutual_info_classif at 0x72e75e579a80>, random_state=42)), 'model__passthrough': False, 'model__svm__select': SelectPercentile(percentile=75,
+                 score_func=functools.partial(<function mutual_info_classif at 0x72e75e579a80>, random_state=42))}"
+Stacking,1,4,0.8535463568143307,0.791289382400095,"{'model__adaboost__select': 'passthrough', 'model__extra__select': 'passthrough', 'model__final_estimator__model__C': np.float64(0.18127279589903253), 'model__lr__select': SelectPercentile(percentile=75,
+                 score_func=functools.partial(<function mutual_info_classif at 0x72e75e579a80>, random_state=42)), 'model__mlp__select': 'passthrough', 'model__passthrough': True, 'model__svm__select': 'passthrough'}"
+Stacking,1,5,0.8683127572016461,0.8045250355568386,"{'model__adaboost__select': 'passthrough', 'model__extra__select': SelectPercentile(percentile=75,
+                 score_func=functools.partial(<function mutual_info_classif at 0x72e75e579a80>, random_state=42)), 'model__final_estimator__model__C': np.float64(38.83707181151422), 'model__lr__select': SelectPercentile(percentile=75,
+                 score_func=functools.partial(<function mutual_info_classif at 0x72e75e579a80>, random_state=42)), 'model__mlp__select': 'passthrough', 'model__passthrough': False, 'model__svm__select': 'passthrough'}"
+Stacking,2,1,0.8388648388648388,0.8354396062729396,"{'model__adaboost__select': 'passthrough', 'model__extra__select': 'passthrough', 'model__final_estimator__model__C': np.float64(0.021679648113270503), 'model__lr__select': SelectPercentile(percentile=75,
+                 score_func=functools.partial(<function mutual_info_classif at 0x72e75e579a80>, random_state=42)), 'model__mlp__select': 'passthrough', 'model__passthrough': True, 'model__svm__select': SelectPercentile(percentile=50,
+                 score_func=functools.partial(<function mutual_info_classif at 0x72e75e579a80>, random_state=42))}"
+Stacking,2,2,0.9012605042016807,0.7935745346015551,"{'model__adaboost__select': SelectPercentile(percentile=50,
+                 score_func=functools.partial(<function mutual_info_classif at 0x72e75e579a80>, random_state=42)), 'model__extra__select': 'passthrough', 'model__final_estimator__model__C': np.float64(0.2294052190097249), 'model__lr__select': SelectPercentile(percentile=50,
+                 score_func=functools.partial(<function mutual_info_classif at 0x72e75e579a80>, random_state=42)), 'model__mlp__select': 'passthrough', 'model__passthrough': True, 'model__svm__select': SelectPercentile(percentile=75,
+                 score_func=functools.partial(<function mutual_info_classif at 0x72e75e579a80>, random_state=42))}"
+Stacking,2,3,0.8482207697893971,0.814207087288149,"{'model__adaboost__select': SelectPercentile(percentile=50,
+                 score_func=functools.partial(<function mutual_info_classif at 0x72e75e579a80>, random_state=42)), 'model__extra__select': SelectPercentile(percentile=75,
+                 score_func=functools.partial(<function mutual_info_classif at 0x72e75e579a80>, random_state=42)), 'model__final_estimator__model__C': np.float64(0.059722289602713155), 'model__lr__select': SelectPercentile(percentile=50,
+                 score_func=functools.partial(<function mutual_info_classif at 0x72e75e579a80>, random_state=42)), 'model__mlp__select': SelectPercentile(percentile=50,
+                 score_func=functools.partial(<function mutual_info_classif at 0x72e75e579a80>, random_state=42)), 'model__passthrough': True, 'model__svm__select': 'passthrough'}"
+Stacking,2,4,0.8632292423142096,0.7627077340372415,"{'model__adaboost__select': 'passthrough', 'model__extra__select': 'passthrough', 'model__final_estimator__model__C': np.float64(0.0018251285366696062), 'model__lr__select': SelectPercentile(percentile=75,
+                 score_func=functools.partial(<function mutual_info_classif at 0x72e75e579a80>, random_state=42)), 'model__mlp__select': 'passthrough', 'model__passthrough': False, 'model__svm__select': 'passthrough'}"
+Stacking,2,5,0.9036552892762043,0.8113835320255692,"{'model__adaboost__select': SelectPercentile(percentile=50,
+                 score_func=functools.partial(<function mutual_info_classif at 0x72e75e579a80>, random_state=42)), 'model__extra__select': SelectPercentile(percentile=75,
+                 score_func=functools.partial(<function mutual_info_classif at 0x72e75e579a80>, random_state=42)), 'model__final_estimator__model__C': np.float64(0.034633679728813725), 'model__lr__select': SelectPercentile(percentile=50,
+                 score_func=functools.partial(<function mutual_info_classif at 0x72e75e579a80>, random_state=42)), 'model__mlp__select': SelectPercentile(percentile=50,
+                 score_func=functools.partial(<function mutual_info_classif at 0x72e75e579a80>, random_state=42)), 'model__passthrough': False, 'model__svm__select': SelectPercentile(percentile=50,
+                 score_func=functools.partial(<function mutual_info_classif at 0x72e75e579a80>, random_state=42))}"
+Stacking,3,1,0.8679653679653679,0.8523216844295275,"{'model__adaboost__select': SelectPercentile(percentile=50,
+                 score_func=functools.partial(<function mutual_info_classif at 0x72e75e579a80>, random_state=42)), 'model__extra__select': SelectPercentile(percentile=75,
+                 score_func=functools.partial(<function mutual_info_classif at 0x72e75e579a80>, random_state=42)), 'model__final_estimator__model__C': np.float64(0.23263752020006465), 'model__lr__select': SelectPercentile(percentile=75,
+                 score_func=functools.partial(<function mutual_info_classif at 0x72e75e579a80>, random_state=42)), 'model__mlp__select': SelectPercentile(percentile=50,
+                 score_func=functools.partial(<function mutual_info_classif at 0x72e75e579a80>, random_state=42)), 'model__passthrough': True, 'model__svm__select': SelectPercentile(percentile=50,
+                 score_func=functools.partial(<function mutual_info_classif at 0x72e75e579a80>, random_state=42))}"
+Stacking,3,2,0.8249299719887956,0.8428496466337213,"{'model__adaboost__select': SelectPercentile(percentile=50,
+                 score_func=functools.partial(<function mutual_info_classif at 0x72e75e579a80>, random_state=42)), 'model__extra__select': 'passthrough', 'model__final_estimator__model__C': np.float64(0.019947420905921488), 'model__lr__select': SelectPercentile(percentile=75,
+                 score_func=functools.partial(<function mutual_info_classif at 0x72e75e579a80>, random_state=42)), 'model__mlp__select': SelectPercentile(percentile=50,
+                 score_func=functools.partial(<function mutual_info_classif at 0x72e75e579a80>, random_state=42)), 'model__passthrough': True, 'model__svm__select': SelectPercentile(percentile=50,
+                 score_func=functools.partial(<function mutual_info_classif at 0x72e75e579a80>, random_state=42))}"
+Stacking,3,3,0.9278625030259017,0.7835219006668074,"{'model__adaboost__select': SelectPercentile(percentile=50,
+                 score_func=functools.partial(<function mutual_info_classif at 0x72e75e579a80>, random_state=42)), 'model__extra__select': 'passthrough', 'model__final_estimator__model__C': np.float64(9.131411543770739), 'model__lr__select': 'passthrough', 'model__mlp__select': 'passthrough', 'model__passthrough': True, 'model__svm__select': 'passthrough'}"
+Stacking,3,4,0.9186637618010167,0.7605652460207697,"{'model__adaboost__select': 'passthrough', 'model__extra__select': SelectPercentile(percentile=75,
+                 score_func=functools.partial(<function mutual_info_classif at 0x72e75e579a80>, random_state=42)), 'model__final_estimator__model__C': np.float64(0.6107601142514796), 'model__lr__select': SelectPercentile(percentile=75,
+                 score_func=functools.partial(<function mutual_info_classif at 0x72e75e579a80>, random_state=42)), 'model__mlp__select': SelectPercentile(percentile=75,
+                 score_func=functools.partial(<function mutual_info_classif at 0x72e75e579a80>, random_state=42)), 'model__passthrough': False, 'model__svm__select': 'passthrough'}"
+Stacking,3,5,0.9428709755507141,0.8432353084792109,"{'model__adaboost__select': 'passthrough', 'model__extra__select': 'passthrough', 'model__final_estimator__model__C': np.float64(0.006709511443196702), 'model__lr__select': 'passthrough', 'model__mlp__select': 'passthrough', 'model__passthrough': False, 'model__svm__select': 'passthrough'}"
