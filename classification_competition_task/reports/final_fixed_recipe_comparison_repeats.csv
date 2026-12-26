@@ -1,5 +1,5 @@
 Model,Repeat,ROC-AUC
-ExtraTrees_old_fixed,1,0.9066195668868069
+ExtraTrees_old_fixed,1,0.906619566886807
 ExtraTrees_old_fixed,2,0.8712467362924283
 ExtraTrees_old_fixed,3,0.8826505145138996
 ExtraTrees_old_3_seeds,1,0.9056740516049762

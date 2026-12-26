@@ -1,2 +1,0 @@
-n_estimators,min_samples_split,min_samples_leaf,max_features,max_depth,criterion,class_weight,best_cv_roc_auc
-600,2,1,0.5,25,gini,,0.8372027149804927

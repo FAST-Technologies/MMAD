@@ -1,223 +1,223 @@
 Model,Repeat,Fold,Outer ROC-AUC,Best inner ROC-AUC,Best params
 Stack_ET_SVM_LR,1,1,0.8633958633958633,0.8307609079667904,"{'model__et__select': 'passthrough', 'model__final_estimator__model__C': np.float64(1.2229467525390603), 'model__lr__select': SelectPercentile(percentile=50,
-                 score_func=functools.partial(<function mutual_info_classif at 0x72e75e579a80>, random_state=42)), 'model__passthrough': True, 'model__svm__select': 'passthrough'}"
+                 score_func=functools.partial(<function mutual_info_classif at 0x7e1301629800>, random_state=42)), 'model__passthrough': True, 'model__svm__select': 'passthrough'}"
 Stack_ET_SVM_LR,1,2,0.911297852474323,0.7660553607170059,"{'model__et__select': 'passthrough', 'model__final_estimator__model__C': np.float64(0.012739282822778216), 'model__lr__select': SelectPercentile(percentile=50,
-                 score_func=functools.partial(<function mutual_info_classif at 0x72e75e579a80>, random_state=42)), 'model__passthrough': False, 'model__svm__select': 'passthrough'}"
+                 score_func=functools.partial(<function mutual_info_classif at 0x7e1301629800>, random_state=42)), 'model__passthrough': False, 'model__svm__select': 'passthrough'}"
 Stack_ET_SVM_LR,1,3,0.951585572500605,0.8402377030306251,"{'model__et__select': 'passthrough', 'model__final_estimator__model__C': np.float64(4.664174326090816), 'model__lr__select': 'passthrough', 'model__passthrough': False, 'model__svm__select': 'passthrough'}"
 Stack_ET_SVM_LR,1,4,0.8823529411764707,0.7875914771777995,"{'model__et__select': 'passthrough', 'model__final_estimator__model__C': np.float64(1.7803775340503685), 'model__lr__select': SelectPercentile(percentile=75,
-                 score_func=functools.partial(<function mutual_info_classif at 0x72e75e579a80>, random_state=42)), 'model__passthrough': False, 'model__svm__select': 'passthrough'}"
+                 score_func=functools.partial(<function mutual_info_classif at 0x7e1301629800>, random_state=42)), 'model__passthrough': False, 'model__svm__select': 'passthrough'}"
 Stack_ET_SVM_LR,1,5,0.8441055434519488,0.7500302490438789,"{'model__et__select': SelectPercentile(percentile=75,
-                 score_func=functools.partial(<function mutual_info_classif at 0x72e75e579a80>, random_state=42)), 'model__final_estimator__model__C': np.float64(0.1354406269150556), 'model__lr__select': SelectPercentile(percentile=75,
-                 score_func=functools.partial(<function mutual_info_classif at 0x72e75e579a80>, random_state=42)), 'model__passthrough': True, 'model__svm__select': 'passthrough'}"
+                 score_func=functools.partial(<function mutual_info_classif at 0x7e1301629800>, random_state=42)), 'model__final_estimator__model__C': np.float64(0.1354406269150556), 'model__lr__select': SelectPercentile(percentile=75,
+                 score_func=functools.partial(<function mutual_info_classif at 0x7e1301629800>, random_state=42)), 'model__passthrough': True, 'model__svm__select': 'passthrough'}"
 Stack_ET_SVM_LR,2,1,0.8253968253968254,0.8148700170758995,"{'model__et__select': 'passthrough', 'model__final_estimator__model__C': np.float64(0.040835675152469574), 'model__lr__select': SelectPercentile(percentile=75,
-                 score_func=functools.partial(<function mutual_info_classif at 0x72e75e579a80>, random_state=42)), 'model__passthrough': False, 'model__svm__select': SelectPercentile(percentile=75,
-                 score_func=functools.partial(<function mutual_info_classif at 0x72e75e579a80>, random_state=42))}"
+                 score_func=functools.partial(<function mutual_info_classif at 0x7e1301629800>, random_state=42)), 'model__passthrough': False, 'model__svm__select': SelectPercentile(percentile=75,
+                 score_func=functools.partial(<function mutual_info_classif at 0x7e1301629800>, random_state=42))}"
 Stack_ET_SVM_LR,2,2,0.9056956115779646,0.7540508705740653,"{'model__et__select': 'passthrough', 'model__final_estimator__model__C': np.float64(0.13564969517770573), 'model__lr__select': 'passthrough', 'model__passthrough': True, 'model__svm__select': 'passthrough'}"
 Stack_ET_SVM_LR,2,3,0.8540305010893248,0.7980118449391526,"{'model__et__select': SelectPercentile(percentile=75,
-                 score_func=functools.partial(<function mutual_info_classif at 0x72e75e579a80>, random_state=42)), 'model__final_estimator__model__C': np.float64(6.503521995349808), 'model__lr__select': SelectPercentile(percentile=50,
-                 score_func=functools.partial(<function mutual_info_classif at 0x72e75e579a80>, random_state=42)), 'model__passthrough': False, 'model__svm__select': 'passthrough'}"
+                 score_func=functools.partial(<function mutual_info_classif at 0x7e1301629800>, random_state=42)), 'model__final_estimator__model__C': np.float64(6.503521995349808), 'model__lr__select': SelectPercentile(percentile=50,
+                 score_func=functools.partial(<function mutual_info_classif at 0x7e1301629800>, random_state=42)), 'model__passthrough': False, 'model__svm__select': 'passthrough'}"
 Stack_ET_SVM_LR,2,4,0.8523359961268457,0.7556246286937345,"{'model__et__select': 'passthrough', 'model__final_estimator__model__C': np.float64(0.0012799150942330128), 'model__lr__select': SelectPercentile(percentile=75,
-                 score_func=functools.partial(<function mutual_info_classif at 0x72e75e579a80>, random_state=42)), 'model__passthrough': False, 'model__svm__select': SelectPercentile(percentile=50,
-                 score_func=functools.partial(<function mutual_info_classif at 0x72e75e579a80>, random_state=42))}"
+                 score_func=functools.partial(<function mutual_info_classif at 0x7e1301629800>, random_state=42)), 'model__passthrough': False, 'model__svm__select': SelectPercentile(percentile=50,
+                 score_func=functools.partial(<function mutual_info_classif at 0x7e1301629800>, random_state=42))}"
 Stack_ET_SVM_LR,2,5,0.8668603243766643,0.809038839173942,"{'model__et__select': 'passthrough', 'model__final_estimator__model__C': np.float64(0.5481628294036462), 'model__lr__select': 'passthrough', 'model__passthrough': True, 'model__svm__select': SelectPercentile(percentile=50,
-                 score_func=functools.partial(<function mutual_info_classif at 0x72e75e579a80>, random_state=42))}"
+                 score_func=functools.partial(<function mutual_info_classif at 0x7e1301629800>, random_state=42))}"
 Stack_ET_SVM_LR,3,1,0.8431938431938433,0.8284939351115822,"{'model__et__select': 'passthrough', 'model__final_estimator__model__C': np.float64(6.680000163172967), 'model__lr__select': SelectPercentile(percentile=75,
-                 score_func=functools.partial(<function mutual_info_classif at 0x72e75e579a80>, random_state=42)), 'model__passthrough': True, 'model__svm__select': SelectPercentile(percentile=50,
-                 score_func=functools.partial(<function mutual_info_classif at 0x72e75e579a80>, random_state=42))}"
+                 score_func=functools.partial(<function mutual_info_classif at 0x7e1301629800>, random_state=42)), 'model__passthrough': True, 'model__svm__select': SelectPercentile(percentile=50,
+                 score_func=functools.partial(<function mutual_info_classif at 0x7e1301629800>, random_state=42))}"
 Stack_ET_SVM_LR,3,2,0.800186741363212,0.8251722549905237,"{'model__et__select': 'passthrough', 'model__final_estimator__model__C': np.float64(0.021023789212833294), 'model__lr__select': SelectPercentile(percentile=50,
-                 score_func=functools.partial(<function mutual_info_classif at 0x72e75e579a80>, random_state=42)), 'model__passthrough': False, 'model__svm__select': SelectPercentile(percentile=75,
-                 score_func=functools.partial(<function mutual_info_classif at 0x72e75e579a80>, random_state=42))}"
+                 score_func=functools.partial(<function mutual_info_classif at 0x7e1301629800>, random_state=42)), 'model__passthrough': False, 'model__svm__select': SelectPercentile(percentile=75,
+                 score_func=functools.partial(<function mutual_info_classif at 0x7e1301629800>, random_state=42))}"
 Stack_ET_SVM_LR,3,3,0.9007504236262405,0.7654642207965976,"{'model__et__select': SelectPercentile(percentile=75,
-                 score_func=functools.partial(<function mutual_info_classif at 0x72e75e579a80>, random_state=42)), 'model__final_estimator__model__C': np.float64(0.10567449838095058), 'model__lr__select': 'passthrough', 'model__passthrough': True, 'model__svm__select': SelectPercentile(percentile=75,
-                 score_func=functools.partial(<function mutual_info_classif at 0x72e75e579a80>, random_state=42))}"
+                 score_func=functools.partial(<function mutual_info_classif at 0x7e1301629800>, random_state=42)), 'model__final_estimator__model__C': np.float64(0.10567449838095058), 'model__lr__select': 'passthrough', 'model__passthrough': True, 'model__svm__select': SelectPercentile(percentile=75,
+                 score_func=functools.partial(<function mutual_info_classif at 0x7e1301629800>, random_state=42))}"
 Stack_ET_SVM_LR,3,4,0.9002662793512467,0.749574430958936,"{'model__et__select': SelectPercentile(percentile=75,
-                 score_func=functools.partial(<function mutual_info_classif at 0x72e75e579a80>, random_state=42)), 'model__final_estimator__model__C': np.float64(0.03616363338111653), 'model__lr__select': SelectPercentile(percentile=75,
-                 score_func=functools.partial(<function mutual_info_classif at 0x72e75e579a80>, random_state=42)), 'model__passthrough': False, 'model__svm__select': SelectPercentile(percentile=50,
-                 score_func=functools.partial(<function mutual_info_classif at 0x72e75e579a80>, random_state=42))}"
+                 score_func=functools.partial(<function mutual_info_classif at 0x7e1301629800>, random_state=42)), 'model__final_estimator__model__C': np.float64(0.03616363338111653), 'model__lr__select': SelectPercentile(percentile=75,
+                 score_func=functools.partial(<function mutual_info_classif at 0x7e1301629800>, random_state=42)), 'model__passthrough': False, 'model__svm__select': SelectPercentile(percentile=50,
+                 score_func=functools.partial(<function mutual_info_classif at 0x7e1301629800>, random_state=42))}"
 Stack_ET_SVM_LR,3,5,0.896151053013798,0.7983740974355512,"{'model__et__select': SelectPercentile(percentile=75,
-                 score_func=functools.partial(<function mutual_info_classif at 0x72e75e579a80>, random_state=42)), 'model__final_estimator__model__C': np.float64(0.05918781711492754), 'model__lr__select': SelectPercentile(percentile=75,
-                 score_func=functools.partial(<function mutual_info_classif at 0x72e75e579a80>, random_state=42)), 'model__passthrough': False, 'model__svm__select': SelectPercentile(percentile=50,
-                 score_func=functools.partial(<function mutual_info_classif at 0x72e75e579a80>, random_state=42))}"
+                 score_func=functools.partial(<function mutual_info_classif at 0x7e1301629800>, random_state=42)), 'model__final_estimator__model__C': np.float64(0.05918781711492754), 'model__lr__select': SelectPercentile(percentile=75,
+                 score_func=functools.partial(<function mutual_info_classif at 0x7e1301629800>, random_state=42)), 'model__passthrough': False, 'model__svm__select': SelectPercentile(percentile=50,
+                 score_func=functools.partial(<function mutual_info_classif at 0x7e1301629800>, random_state=42))}"
 Stack_ET_RF_KNN,1,1,0.9018759018759018,0.8126005907868653,"{'model__et__select': 'passthrough', 'model__final_estimator__model__C': np.float64(1.2229467525390603), 'model__knn__select': SelectPercentile(percentile=50,
-                 score_func=functools.partial(<function mutual_info_classif at 0x72e75e579a80>, random_state=42)), 'model__passthrough': True, 'model__rf__select': 'passthrough'}"
+                 score_func=functools.partial(<function mutual_info_classif at 0x7e1301629800>, random_state=42)), 'model__passthrough': True, 'model__rf__select': 'passthrough'}"
 Stack_ET_RF_KNN,1,2,0.9010270774976658,0.7767982712506863,"{'model__et__select': 'passthrough', 'model__final_estimator__model__C': np.float64(0.3050046722923099), 'model__knn__select': SelectPercentile(percentile=50,
-                 score_func=functools.partial(<function mutual_info_classif at 0x72e75e579a80>, random_state=42)), 'model__passthrough': True, 'model__rf__select': SelectPercentile(percentile=75,
-                 score_func=functools.partial(<function mutual_info_classif at 0x72e75e579a80>, random_state=42))}"
+                 score_func=functools.partial(<function mutual_info_classif at 0x7e1301629800>, random_state=42)), 'model__passthrough': True, 'model__rf__select': SelectPercentile(percentile=75,
+                 score_func=functools.partial(<function mutual_info_classif at 0x7e1301629800>, random_state=42))}"
 Stack_ET_RF_KNN,1,3,0.9641733236504478,0.8322960454476475,"{'model__et__select': 'passthrough', 'model__final_estimator__model__C': np.float64(0.13748572409646068), 'model__knn__select': SelectPercentile(percentile=50,
-                 score_func=functools.partial(<function mutual_info_classif at 0x72e75e579a80>, random_state=42)), 'model__passthrough': False, 'model__rf__select': 'passthrough'}"
+                 score_func=functools.partial(<function mutual_info_classif at 0x7e1301629800>, random_state=42)), 'model__passthrough': False, 'model__rf__select': 'passthrough'}"
 Stack_ET_RF_KNN,1,4,0.8472524812394093,0.8070101485991011,"{'model__et__select': 'passthrough', 'model__final_estimator__model__C': np.float64(1.7803775340503685), 'model__knn__select': SelectPercentile(percentile=75,
-                 score_func=functools.partial(<function mutual_info_classif at 0x72e75e579a80>, random_state=42)), 'model__passthrough': False, 'model__rf__select': 'passthrough'}"
+                 score_func=functools.partial(<function mutual_info_classif at 0x7e1301629800>, random_state=42)), 'model__passthrough': False, 'model__rf__select': 'passthrough'}"
 Stack_ET_RF_KNN,1,5,0.8402323892519971,0.7461507717665059,"{'model__et__select': SelectPercentile(percentile=75,
-                 score_func=functools.partial(<function mutual_info_classif at 0x72e75e579a80>, random_state=42)), 'model__final_estimator__model__C': np.float64(0.1354406269150556), 'model__knn__select': SelectPercentile(percentile=75,
-                 score_func=functools.partial(<function mutual_info_classif at 0x72e75e579a80>, random_state=42)), 'model__passthrough': True, 'model__rf__select': 'passthrough'}"
+                 score_func=functools.partial(<function mutual_info_classif at 0x7e1301629800>, random_state=42)), 'model__final_estimator__model__C': np.float64(0.1354406269150556), 'model__knn__select': SelectPercentile(percentile=75,
+                 score_func=functools.partial(<function mutual_info_classif at 0x7e1301629800>, random_state=42)), 'model__passthrough': True, 'model__rf__select': 'passthrough'}"
 Stack_ET_RF_KNN,2,1,0.8119288119288119,0.8138812832440284,"{'model__et__select': 'passthrough', 'model__final_estimator__model__C': np.float64(0.040835675152469574), 'model__knn__select': SelectPercentile(percentile=75,
-                 score_func=functools.partial(<function mutual_info_classif at 0x72e75e579a80>, random_state=42)), 'model__passthrough': False, 'model__rf__select': SelectPercentile(percentile=75,
-                 score_func=functools.partial(<function mutual_info_classif at 0x72e75e579a80>, random_state=42))}"
+                 score_func=functools.partial(<function mutual_info_classif at 0x7e1301629800>, random_state=42)), 'model__passthrough': False, 'model__rf__select': SelectPercentile(percentile=75,
+                 score_func=functools.partial(<function mutual_info_classif at 0x7e1301629800>, random_state=42))}"
 Stack_ET_RF_KNN,2,2,0.8933239962651727,0.7740813805196876,"{'model__et__select': 'passthrough', 'model__final_estimator__model__C': np.float64(0.24994220258883962), 'model__knn__select': SelectPercentile(percentile=75,
-                 score_func=functools.partial(<function mutual_info_classif at 0x72e75e579a80>, random_state=42)), 'model__passthrough': True, 'model__rf__select': SelectPercentile(percentile=75,
-                 score_func=functools.partial(<function mutual_info_classif at 0x72e75e579a80>, random_state=42))}"
+                 score_func=functools.partial(<function mutual_info_classif at 0x7e1301629800>, random_state=42)), 'model__passthrough': True, 'model__rf__select': SelectPercentile(percentile=75,
+                 score_func=functools.partial(<function mutual_info_classif at 0x7e1301629800>, random_state=42))}"
 Stack_ET_RF_KNN,2,3,0.8366013071895424,0.7924266686581368,"{'model__et__select': SelectPercentile(percentile=75,
-                 score_func=functools.partial(<function mutual_info_classif at 0x72e75e579a80>, random_state=42)), 'model__final_estimator__model__C': np.float64(6.503521995349808), 'model__knn__select': SelectPercentile(percentile=50,
-                 score_func=functools.partial(<function mutual_info_classif at 0x72e75e579a80>, random_state=42)), 'model__passthrough': False, 'model__rf__select': 'passthrough'}"
+                 score_func=functools.partial(<function mutual_info_classif at 0x7e1301629800>, random_state=42)), 'model__final_estimator__model__C': np.float64(6.503521995349808), 'model__knn__select': SelectPercentile(percentile=50,
+                 score_func=functools.partial(<function mutual_info_classif at 0x7e1301629800>, random_state=42)), 'model__passthrough': False, 'model__rf__select': 'passthrough'}"
 Stack_ET_RF_KNN,2,4,0.869523117889131,0.7226850236175918,"{'model__et__select': SelectPercentile(percentile=75,
-                 score_func=functools.partial(<function mutual_info_classif at 0x72e75e579a80>, random_state=42)), 'model__final_estimator__model__C': np.float64(0.054038840615544405), 'model__knn__select': SelectPercentile(percentile=75,
-                 score_func=functools.partial(<function mutual_info_classif at 0x72e75e579a80>, random_state=42)), 'model__passthrough': False, 'model__rf__select': SelectPercentile(percentile=75,
-                 score_func=functools.partial(<function mutual_info_classif at 0x72e75e579a80>, random_state=42))}"
+                 score_func=functools.partial(<function mutual_info_classif at 0x7e1301629800>, random_state=42)), 'model__final_estimator__model__C': np.float64(0.054038840615544405), 'model__knn__select': SelectPercentile(percentile=75,
+                 score_func=functools.partial(<function mutual_info_classif at 0x7e1301629800>, random_state=42)), 'model__passthrough': False, 'model__rf__select': SelectPercentile(percentile=75,
+                 score_func=functools.partial(<function mutual_info_classif at 0x7e1301629800>, random_state=42))}"
 Stack_ET_RF_KNN,2,5,0.8380537400145243,0.8056618789999948,"{'model__et__select': 'passthrough', 'model__final_estimator__model__C': np.float64(15.483104083500676), 'model__knn__select': SelectPercentile(percentile=75,
-                 score_func=functools.partial(<function mutual_info_classif at 0x72e75e579a80>, random_state=42)), 'model__passthrough': False, 'model__rf__select': SelectPercentile(percentile=75,
-                 score_func=functools.partial(<function mutual_info_classif at 0x72e75e579a80>, random_state=42))}"
+                 score_func=functools.partial(<function mutual_info_classif at 0x7e1301629800>, random_state=42)), 'model__passthrough': False, 'model__rf__select': SelectPercentile(percentile=75,
+                 score_func=functools.partial(<function mutual_info_classif at 0x7e1301629800>, random_state=42))}"
 Stack_ET_RF_KNN,3,1,0.8696488696488697,0.8202970126989735,"{'model__et__select': SelectPercentile(percentile=75,
-                 score_func=functools.partial(<function mutual_info_classif at 0x72e75e579a80>, random_state=42)), 'model__final_estimator__model__C': np.float64(0.134781352586467), 'model__knn__select': SelectPercentile(percentile=50,
-                 score_func=functools.partial(<function mutual_info_classif at 0x72e75e579a80>, random_state=42)), 'model__passthrough': False, 'model__rf__select': SelectPercentile(percentile=75,
-                 score_func=functools.partial(<function mutual_info_classif at 0x72e75e579a80>, random_state=42))}"
+                 score_func=functools.partial(<function mutual_info_classif at 0x7e1301629800>, random_state=42)), 'model__final_estimator__model__C': np.float64(0.134781352586467), 'model__knn__select': SelectPercentile(percentile=50,
+                 score_func=functools.partial(<function mutual_info_classif at 0x7e1301629800>, random_state=42)), 'model__passthrough': False, 'model__rf__select': SelectPercentile(percentile=75,
+                 score_func=functools.partial(<function mutual_info_classif at 0x7e1301629800>, random_state=42))}"
 Stack_ET_RF_KNN,3,2,0.8335667600373484,0.8323888091822095,"{'model__et__select': SelectPercentile(percentile=75,
-                 score_func=functools.partial(<function mutual_info_classif at 0x72e75e579a80>, random_state=42)), 'model__final_estimator__model__C': np.float64(7.441423900081703), 'model__knn__select': 'passthrough', 'model__passthrough': False, 'model__rf__select': SelectPercentile(percentile=75,
-                 score_func=functools.partial(<function mutual_info_classif at 0x72e75e579a80>, random_state=42))}"
+                 score_func=functools.partial(<function mutual_info_classif at 0x7e1301629800>, random_state=42)), 'model__final_estimator__model__C': np.float64(7.441423900081703), 'model__knn__select': 'passthrough', 'model__passthrough': False, 'model__rf__select': SelectPercentile(percentile=75,
+                 score_func=functools.partial(<function mutual_info_classif at 0x7e1301629800>, random_state=42))}"
 Stack_ET_RF_KNN,3,3,0.9092229484386347,0.7878333737850715,"{'model__et__select': 'passthrough', 'model__final_estimator__model__C': np.float64(2.277306623107771), 'model__knn__select': SelectPercentile(percentile=75,
-                 score_func=functools.partial(<function mutual_info_classif at 0x72e75e579a80>, random_state=42)), 'model__passthrough': False, 'model__rf__select': 'passthrough'}"
+                 score_func=functools.partial(<function mutual_info_classif at 0x7e1301629800>, random_state=42)), 'model__passthrough': False, 'model__rf__select': 'passthrough'}"
 Stack_ET_RF_KNN,3,4,0.9237472766884531,0.7397127938555487,"{'model__et__select': SelectPercentile(percentile=50,
-                 score_func=functools.partial(<function mutual_info_classif at 0x72e75e579a80>, random_state=42)), 'model__final_estimator__model__C': np.float64(2.9877712677290447), 'model__knn__select': 'passthrough', 'model__passthrough': True, 'model__rf__select': SelectPercentile(percentile=50,
-                 score_func=functools.partial(<function mutual_info_classif at 0x72e75e579a80>, random_state=42))}"
+                 score_func=functools.partial(<function mutual_info_classif at 0x7e1301629800>, random_state=42)), 'model__final_estimator__model__C': np.float64(2.9877712677290447), 'model__knn__select': 'passthrough', 'model__passthrough': True, 'model__rf__select': SelectPercentile(percentile=50,
+                 score_func=functools.partial(<function mutual_info_classif at 0x7e1301629800>, random_state=42))}"
 Stack_ET_RF_KNN,3,5,0.9140643911885742,0.8034426284246944,"{'model__et__select': SelectPercentile(percentile=75,
-                 score_func=functools.partial(<function mutual_info_classif at 0x72e75e579a80>, random_state=42)), 'model__final_estimator__model__C': np.float64(3.3222928312277604), 'model__knn__select': SelectPercentile(percentile=75,
-                 score_func=functools.partial(<function mutual_info_classif at 0x72e75e579a80>, random_state=42)), 'model__passthrough': False, 'model__rf__select': SelectPercentile(percentile=50,
-                 score_func=functools.partial(<function mutual_info_classif at 0x72e75e579a80>, random_state=42))}"
+                 score_func=functools.partial(<function mutual_info_classif at 0x7e1301629800>, random_state=42)), 'model__final_estimator__model__C': np.float64(3.3222928312277604), 'model__knn__select': SelectPercentile(percentile=75,
+                 score_func=functools.partial(<function mutual_info_classif at 0x7e1301629800>, random_state=42)), 'model__passthrough': False, 'model__rf__select': SelectPercentile(percentile=50,
+                 score_func=functools.partial(<function mutual_info_classif at 0x7e1301629800>, random_state=42))}"
 Stack_ET_RF_LR,1,1,0.9006734006734007,0.8264256903962787,"{'model__et__select': 'passthrough', 'model__final_estimator__model__C': np.float64(1.2229467525390603), 'model__lr__select': SelectPercentile(percentile=50,
-                 score_func=functools.partial(<function mutual_info_classif at 0x72e75e579a80>, random_state=42)), 'model__passthrough': True, 'model__rf__select': 'passthrough'}"
+                 score_func=functools.partial(<function mutual_info_classif at 0x7e1301629800>, random_state=42)), 'model__passthrough': True, 'model__rf__select': 'passthrough'}"
 Stack_ET_RF_LR,1,2,0.8965919701213818,0.7778362293426856,"{'model__et__select': 'passthrough', 'model__final_estimator__model__C': np.float64(0.3050046722923099), 'model__lr__select': SelectPercentile(percentile=50,
-                 score_func=functools.partial(<function mutual_info_classif at 0x72e75e579a80>, random_state=42)), 'model__passthrough': True, 'model__rf__select': SelectPercentile(percentile=75,
-                 score_func=functools.partial(<function mutual_info_classif at 0x72e75e579a80>, random_state=42))}"
+                 score_func=functools.partial(<function mutual_info_classif at 0x7e1301629800>, random_state=42)), 'model__passthrough': True, 'model__rf__select': SelectPercentile(percentile=75,
+                 score_func=functools.partial(<function mutual_info_classif at 0x7e1301629800>, random_state=42))}"
 Stack_ET_RF_LR,1,3,0.9777293633502784,0.8438267236629264,"{'model__et__select': 'passthrough', 'model__final_estimator__model__C': np.float64(4.664174326090816), 'model__lr__select': 'passthrough', 'model__passthrough': False, 'model__rf__select': 'passthrough'}"
 Stack_ET_RF_LR,1,4,0.8491890583393852,0.8105686987800809,"{'model__et__select': 'passthrough', 'model__final_estimator__model__C': np.float64(1.2344469126146365), 'model__lr__select': 'passthrough', 'model__passthrough': False, 'model__rf__select': SelectPercentile(percentile=75,
-                 score_func=functools.partial(<function mutual_info_classif at 0x72e75e579a80>, random_state=42))}"
+                 score_func=functools.partial(<function mutual_info_classif at 0x7e1301629800>, random_state=42))}"
 Stack_ET_RF_LR,1,5,0.8627450980392156,0.7449167543918859,"{'model__et__select': 'passthrough', 'model__final_estimator__model__C': np.float64(0.09339225859313798), 'model__lr__select': SelectPercentile(percentile=75,
-                 score_func=functools.partial(<function mutual_info_classif at 0x72e75e579a80>, random_state=42)), 'model__passthrough': False, 'model__rf__select': SelectPercentile(percentile=75,
-                 score_func=functools.partial(<function mutual_info_classif at 0x72e75e579a80>, random_state=42))}"
+                 score_func=functools.partial(<function mutual_info_classif at 0x7e1301629800>, random_state=42)), 'model__passthrough': False, 'model__rf__select': SelectPercentile(percentile=75,
+                 score_func=functools.partial(<function mutual_info_classif at 0x7e1301629800>, random_state=42))}"
 Stack_ET_RF_LR,2,1,0.8157768157768158,0.8144296257041356,"{'model__et__select': 'passthrough', 'model__final_estimator__model__C': np.float64(0.040835675152469574), 'model__lr__select': SelectPercentile(percentile=75,
-                 score_func=functools.partial(<function mutual_info_classif at 0x72e75e579a80>, random_state=42)), 'model__passthrough': False, 'model__rf__select': SelectPercentile(percentile=75,
-                 score_func=functools.partial(<function mutual_info_classif at 0x72e75e579a80>, random_state=42))}"
+                 score_func=functools.partial(<function mutual_info_classif at 0x7e1301629800>, random_state=42)), 'model__passthrough': False, 'model__rf__select': SelectPercentile(percentile=75,
+                 score_func=functools.partial(<function mutual_info_classif at 0x7e1301629800>, random_state=42))}"
 Stack_ET_RF_LR,2,2,0.8996265172735761,0.7817356572258533,"{'model__et__select': 'passthrough', 'model__final_estimator__model__C': np.float64(1.8052805307850346), 'model__lr__select': SelectPercentile(percentile=75,
-                 score_func=functools.partial(<function mutual_info_classif at 0x72e75e579a80>, random_state=42)), 'model__passthrough': False, 'model__rf__select': SelectPercentile(percentile=75,
-                 score_func=functools.partial(<function mutual_info_classif at 0x72e75e579a80>, random_state=42))}"
+                 score_func=functools.partial(<function mutual_info_classif at 0x7e1301629800>, random_state=42)), 'model__passthrough': False, 'model__rf__select': SelectPercentile(percentile=75,
+                 score_func=functools.partial(<function mutual_info_classif at 0x7e1301629800>, random_state=42))}"
 Stack_ET_RF_LR,2,3,0.8128782377148389,0.7886760564964774,"{'model__et__select': SelectPercentile(percentile=75,
-                 score_func=functools.partial(<function mutual_info_classif at 0x72e75e579a80>, random_state=42)), 'model__final_estimator__model__C': np.float64(4.057441648769642), 'model__lr__select': SelectPercentile(percentile=50,
-                 score_func=functools.partial(<function mutual_info_classif at 0x72e75e579a80>, random_state=42)), 'model__passthrough': False, 'model__rf__select': 'passthrough'}"
+                 score_func=functools.partial(<function mutual_info_classif at 0x7e1301629800>, random_state=42)), 'model__final_estimator__model__C': np.float64(4.057441648769642), 'model__lr__select': SelectPercentile(percentile=50,
+                 score_func=functools.partial(<function mutual_info_classif at 0x7e1301629800>, random_state=42)), 'model__passthrough': False, 'model__rf__select': 'passthrough'}"
 Stack_ET_RF_LR,2,4,0.841442749939482,0.7351589932830965,"{'model__et__select': 'passthrough', 'model__final_estimator__model__C': np.float64(0.0044245888624385825), 'model__lr__select': SelectPercentile(percentile=50,
-                 score_func=functools.partial(<function mutual_info_classif at 0x72e75e579a80>, random_state=42)), 'model__passthrough': True, 'model__rf__select': SelectPercentile(percentile=75,
-                 score_func=functools.partial(<function mutual_info_classif at 0x72e75e579a80>, random_state=42))}"
+                 score_func=functools.partial(<function mutual_info_classif at 0x7e1301629800>, random_state=42)), 'model__passthrough': True, 'model__rf__select': SelectPercentile(percentile=75,
+                 score_func=functools.partial(<function mutual_info_classif at 0x7e1301629800>, random_state=42))}"
 Stack_ET_RF_LR,2,5,0.8320019365771,0.8038992304116647,"{'model__et__select': 'passthrough', 'model__final_estimator__model__C': np.float64(15.483104083500676), 'model__lr__select': SelectPercentile(percentile=75,
-                 score_func=functools.partial(<function mutual_info_classif at 0x72e75e579a80>, random_state=42)), 'model__passthrough': False, 'model__rf__select': SelectPercentile(percentile=75,
-                 score_func=functools.partial(<function mutual_info_classif at 0x72e75e579a80>, random_state=42))}"
+                 score_func=functools.partial(<function mutual_info_classif at 0x7e1301629800>, random_state=42)), 'model__passthrough': False, 'model__rf__select': SelectPercentile(percentile=75,
+                 score_func=functools.partial(<function mutual_info_classif at 0x7e1301629800>, random_state=42))}"
 Stack_ET_RF_LR,3,1,0.8674843674843674,0.8271445465072916,"{'model__et__select': SelectPercentile(percentile=75,
-                 score_func=functools.partial(<function mutual_info_classif at 0x72e75e579a80>, random_state=42)), 'model__final_estimator__model__C': np.float64(0.134781352586467), 'model__lr__select': SelectPercentile(percentile=50,
-                 score_func=functools.partial(<function mutual_info_classif at 0x72e75e579a80>, random_state=42)), 'model__passthrough': False, 'model__rf__select': SelectPercentile(percentile=75,
-                 score_func=functools.partial(<function mutual_info_classif at 0x72e75e579a80>, random_state=42))}"
+                 score_func=functools.partial(<function mutual_info_classif at 0x7e1301629800>, random_state=42)), 'model__final_estimator__model__C': np.float64(0.134781352586467), 'model__lr__select': SelectPercentile(percentile=50,
+                 score_func=functools.partial(<function mutual_info_classif at 0x7e1301629800>, random_state=42)), 'model__passthrough': False, 'model__rf__select': SelectPercentile(percentile=75,
+                 score_func=functools.partial(<function mutual_info_classif at 0x7e1301629800>, random_state=42))}"
 Stack_ET_RF_LR,3,2,0.8426704014939309,0.8327924349504933,"{'model__et__select': SelectPercentile(percentile=75,
-                 score_func=functools.partial(<function mutual_info_classif at 0x72e75e579a80>, random_state=42)), 'model__final_estimator__model__C': np.float64(7.441423900081703), 'model__lr__select': 'passthrough', 'model__passthrough': False, 'model__rf__select': SelectPercentile(percentile=75,
-                 score_func=functools.partial(<function mutual_info_classif at 0x72e75e579a80>, random_state=42))}"
+                 score_func=functools.partial(<function mutual_info_classif at 0x7e1301629800>, random_state=42)), 'model__final_estimator__model__C': np.float64(7.441423900081703), 'model__lr__select': 'passthrough', 'model__passthrough': False, 'model__rf__select': SelectPercentile(percentile=75,
+                 score_func=functools.partial(<function mutual_info_classif at 0x7e1301629800>, random_state=42))}"
 Stack_ET_RF_LR,3,3,0.907286371338659,0.7896607750744528,"{'model__et__select': 'passthrough', 'model__final_estimator__model__C': np.float64(2.277306623107771), 'model__lr__select': SelectPercentile(percentile=75,
-                 score_func=functools.partial(<function mutual_info_classif at 0x72e75e579a80>, random_state=42)), 'model__passthrough': False, 'model__rf__select': 'passthrough'}"
+                 score_func=functools.partial(<function mutual_info_classif at 0x7e1301629800>, random_state=42)), 'model__passthrough': False, 'model__rf__select': 'passthrough'}"
 Stack_ET_RF_LR,3,4,0.9024449285887195,0.7419977426015207,"{'model__et__select': SelectPercentile(percentile=75,
-                 score_func=functools.partial(<function mutual_info_classif at 0x72e75e579a80>, random_state=42)), 'model__final_estimator__model__C': np.float64(0.03616363338111653), 'model__lr__select': SelectPercentile(percentile=75,
-                 score_func=functools.partial(<function mutual_info_classif at 0x72e75e579a80>, random_state=42)), 'model__passthrough': False, 'model__rf__select': SelectPercentile(percentile=50,
-                 score_func=functools.partial(<function mutual_info_classif at 0x72e75e579a80>, random_state=42))}"
+                 score_func=functools.partial(<function mutual_info_classif at 0x7e1301629800>, random_state=42)), 'model__final_estimator__model__C': np.float64(0.03616363338111653), 'model__lr__select': SelectPercentile(percentile=75,
+                 score_func=functools.partial(<function mutual_info_classif at 0x7e1301629800>, random_state=42)), 'model__passthrough': False, 'model__rf__select': SelectPercentile(percentile=50,
+                 score_func=functools.partial(<function mutual_info_classif at 0x7e1301629800>, random_state=42))}"
 Stack_ET_RF_LR,3,5,0.8995400629387557,0.8179242848778956,"{'model__et__select': SelectPercentile(percentile=75,
-                 score_func=functools.partial(<function mutual_info_classif at 0x72e75e579a80>, random_state=42)), 'model__final_estimator__model__C': np.float64(3.3222928312277604), 'model__lr__select': SelectPercentile(percentile=75,
-                 score_func=functools.partial(<function mutual_info_classif at 0x72e75e579a80>, random_state=42)), 'model__passthrough': False, 'model__rf__select': SelectPercentile(percentile=50,
-                 score_func=functools.partial(<function mutual_info_classif at 0x72e75e579a80>, random_state=42))}"
+                 score_func=functools.partial(<function mutual_info_classif at 0x7e1301629800>, random_state=42)), 'model__final_estimator__model__C': np.float64(3.3222928312277604), 'model__lr__select': SelectPercentile(percentile=75,
+                 score_func=functools.partial(<function mutual_info_classif at 0x7e1301629800>, random_state=42)), 'model__passthrough': False, 'model__rf__select': SelectPercentile(percentile=50,
+                 score_func=functools.partial(<function mutual_info_classif at 0x7e1301629800>, random_state=42))}"
 Stack_ET_KNN_LR,1,1,0.8792688792688793,0.7870198630002552,"{'model__et__select': 'passthrough', 'model__final_estimator__model__C': np.float64(70.72114131472235), 'model__knn__select': SelectPercentile(percentile=50,
-                 score_func=functools.partial(<function mutual_info_classif at 0x72e75e579a80>, random_state=42)), 'model__lr__select': SelectPercentile(percentile=50,
-                 score_func=functools.partial(<function mutual_info_classif at 0x72e75e579a80>, random_state=42)), 'model__passthrough': True}"
+                 score_func=functools.partial(<function mutual_info_classif at 0x7e1301629800>, random_state=42)), 'model__lr__select': SelectPercentile(percentile=50,
+                 score_func=functools.partial(<function mutual_info_classif at 0x7e1301629800>, random_state=42)), 'model__passthrough': True}"
 Stack_ET_KNN_LR,1,2,0.9105975723622782,0.7557621286997184,"{'model__et__select': 'passthrough', 'model__final_estimator__model__C': np.float64(0.3050046722923099), 'model__knn__select': SelectPercentile(percentile=50,
-                 score_func=functools.partial(<function mutual_info_classif at 0x72e75e579a80>, random_state=42)), 'model__lr__select': SelectPercentile(percentile=50,
-                 score_func=functools.partial(<function mutual_info_classif at 0x72e75e579a80>, random_state=42)), 'model__passthrough': False}"
+                 score_func=functools.partial(<function mutual_info_classif at 0x7e1301629800>, random_state=42)), 'model__lr__select': SelectPercentile(percentile=50,
+                 score_func=functools.partial(<function mutual_info_classif at 0x7e1301629800>, random_state=42)), 'model__passthrough': False}"
 Stack_ET_KNN_LR,1,3,0.9348825950133139,0.8217761221288241,"{'model__et__select': 'passthrough', 'model__final_estimator__model__C': np.float64(0.3633219922060705), 'model__knn__select': SelectPercentile(percentile=50,
-                 score_func=functools.partial(<function mutual_info_classif at 0x72e75e579a80>, random_state=42)), 'model__lr__select': SelectPercentile(percentile=75,
-                 score_func=functools.partial(<function mutual_info_classif at 0x72e75e579a80>, random_state=42)), 'model__passthrough': False}"
+                 score_func=functools.partial(<function mutual_info_classif at 0x7e1301629800>, random_state=42)), 'model__lr__select': SelectPercentile(percentile=75,
+                 score_func=functools.partial(<function mutual_info_classif at 0x7e1301629800>, random_state=42)), 'model__passthrough': False}"
 Stack_ET_KNN_LR,1,4,0.8203824739772453,0.7799629794787614,"{'model__et__select': 'passthrough', 'model__final_estimator__model__C': np.float64(0.23122769438778124), 'model__knn__select': SelectPercentile(percentile=50,
-                 score_func=functools.partial(<function mutual_info_classif at 0x72e75e579a80>, random_state=42)), 'model__lr__select': SelectPercentile(percentile=75,
-                 score_func=functools.partial(<function mutual_info_classif at 0x72e75e579a80>, random_state=42)), 'model__passthrough': True}"
+                 score_func=functools.partial(<function mutual_info_classif at 0x7e1301629800>, random_state=42)), 'model__lr__select': SelectPercentile(percentile=75,
+                 score_func=functools.partial(<function mutual_info_classif at 0x7e1301629800>, random_state=42)), 'model__passthrough': True}"
 Stack_ET_KNN_LR,1,5,0.8712176228516098,0.7515535083146275,"{'model__et__select': SelectPercentile(percentile=75,
-                 score_func=functools.partial(<function mutual_info_classif at 0x72e75e579a80>, random_state=42)), 'model__final_estimator__model__C': np.float64(8.097609953791824), 'model__knn__select': SelectPercentile(percentile=75,
-                 score_func=functools.partial(<function mutual_info_classif at 0x72e75e579a80>, random_state=42)), 'model__lr__select': SelectPercentile(percentile=75,
-                 score_func=functools.partial(<function mutual_info_classif at 0x72e75e579a80>, random_state=42)), 'model__passthrough': True}"
+                 score_func=functools.partial(<function mutual_info_classif at 0x7e1301629800>, random_state=42)), 'model__final_estimator__model__C': np.float64(8.097609953791824), 'model__knn__select': SelectPercentile(percentile=75,
+                 score_func=functools.partial(<function mutual_info_classif at 0x7e1301629800>, random_state=42)), 'model__lr__select': SelectPercentile(percentile=75,
+                 score_func=functools.partial(<function mutual_info_classif at 0x7e1301629800>, random_state=42)), 'model__passthrough': True}"
 Stack_ET_KNN_LR,2,1,0.7753727753727753,0.8223480833774951,"{'model__et__select': SelectPercentile(percentile=75,
-                 score_func=functools.partial(<function mutual_info_classif at 0x72e75e579a80>, random_state=42)), 'model__final_estimator__model__C': np.float64(3.389651554280592), 'model__knn__select': SelectPercentile(percentile=50,
-                 score_func=functools.partial(<function mutual_info_classif at 0x72e75e579a80>, random_state=42)), 'model__lr__select': 'passthrough', 'model__passthrough': False}"
+                 score_func=functools.partial(<function mutual_info_classif at 0x7e1301629800>, random_state=42)), 'model__final_estimator__model__C': np.float64(3.389651554280592), 'model__knn__select': SelectPercentile(percentile=50,
+                 score_func=functools.partial(<function mutual_info_classif at 0x7e1301629800>, random_state=42)), 'model__lr__select': 'passthrough', 'model__passthrough': False}"
 Stack_ET_KNN_LR,2,2,0.8940242763772175,0.7589424252085658,"{'model__et__select': 'passthrough', 'model__final_estimator__model__C': np.float64(23.79244763714445), 'model__knn__select': 'passthrough', 'model__lr__select': SelectPercentile(percentile=75,
-                 score_func=functools.partial(<function mutual_info_classif at 0x72e75e579a80>, random_state=42)), 'model__passthrough': False}"
+                 score_func=functools.partial(<function mutual_info_classif at 0x7e1301629800>, random_state=42)), 'model__passthrough': False}"
 Stack_ET_KNN_LR,2,3,0.8094892277898813,0.7748008290452097,"{'model__et__select': SelectPercentile(percentile=75,
-                 score_func=functools.partial(<function mutual_info_classif at 0x72e75e579a80>, random_state=42)), 'model__final_estimator__model__C': np.float64(0.23371457593125172), 'model__knn__select': SelectPercentile(percentile=50,
-                 score_func=functools.partial(<function mutual_info_classif at 0x72e75e579a80>, random_state=42)), 'model__lr__select': SelectPercentile(percentile=75,
-                 score_func=functools.partial(<function mutual_info_classif at 0x72e75e579a80>, random_state=42)), 'model__passthrough': False}"
+                 score_func=functools.partial(<function mutual_info_classif at 0x7e1301629800>, random_state=42)), 'model__final_estimator__model__C': np.float64(0.23371457593125172), 'model__knn__select': SelectPercentile(percentile=50,
+                 score_func=functools.partial(<function mutual_info_classif at 0x7e1301629800>, random_state=42)), 'model__lr__select': SelectPercentile(percentile=75,
+                 score_func=functools.partial(<function mutual_info_classif at 0x7e1301629800>, random_state=42)), 'model__passthrough': False}"
 Stack_ET_KNN_LR,2,4,0.8436213991769547,0.7528024258117515,"{'model__et__select': 'passthrough', 'model__final_estimator__model__C': np.float64(0.05738839613929007), 'model__knn__select': SelectPercentile(percentile=75,
-                 score_func=functools.partial(<function mutual_info_classif at 0x72e75e579a80>, random_state=42)), 'model__lr__select': SelectPercentile(percentile=75,
-                 score_func=functools.partial(<function mutual_info_classif at 0x72e75e579a80>, random_state=42)), 'model__passthrough': False}"
+                 score_func=functools.partial(<function mutual_info_classif at 0x7e1301629800>, random_state=42)), 'model__lr__select': SelectPercentile(percentile=75,
+                 score_func=functools.partial(<function mutual_info_classif at 0x7e1301629800>, random_state=42)), 'model__passthrough': False}"
 Stack_ET_KNN_LR,2,5,0.9106753812636166,0.8011649023485465,"{'model__et__select': 'passthrough', 'model__final_estimator__model__C': np.float64(0.5481628294036462), 'model__knn__select': 'passthrough', 'model__lr__select': SelectPercentile(percentile=50,
-                 score_func=functools.partial(<function mutual_info_classif at 0x72e75e579a80>, random_state=42)), 'model__passthrough': True}"
+                 score_func=functools.partial(<function mutual_info_classif at 0x7e1301629800>, random_state=42)), 'model__passthrough': True}"
 Stack_ET_KNN_LR,3,1,0.8431938431938432,0.8244604899016664,"{'model__et__select': 'passthrough', 'model__final_estimator__model__C': np.float64(1.4999156068670163), 'model__knn__select': SelectPercentile(percentile=75,
-                 score_func=functools.partial(<function mutual_info_classif at 0x72e75e579a80>, random_state=42)), 'model__lr__select': SelectPercentile(percentile=50,
-                 score_func=functools.partial(<function mutual_info_classif at 0x72e75e579a80>, random_state=42)), 'model__passthrough': True}"
+                 score_func=functools.partial(<function mutual_info_classif at 0x7e1301629800>, random_state=42)), 'model__lr__select': SelectPercentile(percentile=50,
+                 score_func=functools.partial(<function mutual_info_classif at 0x7e1301629800>, random_state=42)), 'model__passthrough': True}"
 Stack_ET_KNN_LR,3,2,0.7705415499533147,0.8211182847122589,"{'model__et__select': 'passthrough', 'model__final_estimator__model__C': np.float64(0.021023789212833294), 'model__knn__select': SelectPercentile(percentile=50,
-                 score_func=functools.partial(<function mutual_info_classif at 0x72e75e579a80>, random_state=42)), 'model__lr__select': SelectPercentile(percentile=75,
-                 score_func=functools.partial(<function mutual_info_classif at 0x72e75e579a80>, random_state=42)), 'model__passthrough': False}"
+                 score_func=functools.partial(<function mutual_info_classif at 0x7e1301629800>, random_state=42)), 'model__lr__select': SelectPercentile(percentile=75,
+                 score_func=functools.partial(<function mutual_info_classif at 0x7e1301629800>, random_state=42)), 'model__passthrough': False}"
 Stack_ET_KNN_LR,3,3,0.8910675381263617,0.7569938183041961,"{'model__et__select': SelectPercentile(percentile=75,
-                 score_func=functools.partial(<function mutual_info_classif at 0x72e75e579a80>, random_state=42)), 'model__final_estimator__model__C': np.float64(57.81641444403813), 'model__knn__select': SelectPercentile(percentile=50,
-                 score_func=functools.partial(<function mutual_info_classif at 0x72e75e579a80>, random_state=42)), 'model__lr__select': SelectPercentile(percentile=75,
-                 score_func=functools.partial(<function mutual_info_classif at 0x72e75e579a80>, random_state=42)), 'model__passthrough': False}"
+                 score_func=functools.partial(<function mutual_info_classif at 0x7e1301629800>, random_state=42)), 'model__final_estimator__model__C': np.float64(57.81641444403813), 'model__knn__select': SelectPercentile(percentile=50,
+                 score_func=functools.partial(<function mutual_info_classif at 0x7e1301629800>, random_state=42)), 'model__lr__select': SelectPercentile(percentile=75,
+                 score_func=functools.partial(<function mutual_info_classif at 0x7e1301629800>, random_state=42)), 'model__passthrough': False}"
 Stack_ET_KNN_LR,3,4,0.8842895182764464,0.7477430383515989,"{'model__et__select': 'passthrough', 'model__final_estimator__model__C': np.float64(0.0016050950939500751), 'model__knn__select': SelectPercentile(percentile=75,
-                 score_func=functools.partial(<function mutual_info_classif at 0x72e75e579a80>, random_state=42)), 'model__lr__select': SelectPercentile(percentile=50,
-                 score_func=functools.partial(<function mutual_info_classif at 0x72e75e579a80>, random_state=42)), 'model__passthrough': True}"
+                 score_func=functools.partial(<function mutual_info_classif at 0x7e1301629800>, random_state=42)), 'model__lr__select': SelectPercentile(percentile=50,
+                 score_func=functools.partial(<function mutual_info_classif at 0x7e1301629800>, random_state=42)), 'model__passthrough': True}"
 Stack_ET_KNN_LR,3,5,0.8675865407891553,0.7813278007802159,"{'model__et__select': SelectPercentile(percentile=75,
-                 score_func=functools.partial(<function mutual_info_classif at 0x72e75e579a80>, random_state=42)), 'model__final_estimator__model__C': np.float64(0.0030267079134089223), 'model__knn__select': SelectPercentile(percentile=50,
-                 score_func=functools.partial(<function mutual_info_classif at 0x72e75e579a80>, random_state=42)), 'model__lr__select': 'passthrough', 'model__passthrough': False}"
+                 score_func=functools.partial(<function mutual_info_classif at 0x7e1301629800>, random_state=42)), 'model__final_estimator__model__C': np.float64(0.0030267079134089223), 'model__knn__select': SelectPercentile(percentile=50,
+                 score_func=functools.partial(<function mutual_info_classif at 0x7e1301629800>, random_state=42)), 'model__lr__select': 'passthrough', 'model__passthrough': False}"
 Stack_ET_RF_KNN_LR,1,1,0.8667628667628667,0.7957283263655812,"{'model__et__select': SelectPercentile(percentile=75,
-                 score_func=functools.partial(<function mutual_info_classif at 0x72e75e579a80>, random_state=42)), 'model__final_estimator__model__C': np.float64(9.6098129470364), 'model__knn__select': SelectPercentile(percentile=75,
-                 score_func=functools.partial(<function mutual_info_classif at 0x72e75e579a80>, random_state=42)), 'model__lr__select': SelectPercentile(percentile=75,
-                 score_func=functools.partial(<function mutual_info_classif at 0x72e75e579a80>, random_state=42)), 'model__passthrough': True, 'model__rf__select': 'passthrough'}"
+                 score_func=functools.partial(<function mutual_info_classif at 0x7e1301629800>, random_state=42)), 'model__final_estimator__model__C': np.float64(9.6098129470364), 'model__knn__select': SelectPercentile(percentile=75,
+                 score_func=functools.partial(<function mutual_info_classif at 0x7e1301629800>, random_state=42)), 'model__lr__select': SelectPercentile(percentile=75,
+                 score_func=functools.partial(<function mutual_info_classif at 0x7e1301629800>, random_state=42)), 'model__passthrough': True, 'model__rf__select': 'passthrough'}"
 Stack_ET_RF_KNN_LR,1,2,0.9133986928104575,0.7709376162389076,"{'model__et__select': 'passthrough', 'model__final_estimator__model__C': np.float64(0.3050046722923099), 'model__knn__select': SelectPercentile(percentile=50,
-                 score_func=functools.partial(<function mutual_info_classif at 0x72e75e579a80>, random_state=42)), 'model__lr__select': SelectPercentile(percentile=50,
-                 score_func=functools.partial(<function mutual_info_classif at 0x72e75e579a80>, random_state=42)), 'model__passthrough': False, 'model__rf__select': 'passthrough'}"
+                 score_func=functools.partial(<function mutual_info_classif at 0x7e1301629800>, random_state=42)), 'model__lr__select': SelectPercentile(percentile=50,
+                 score_func=functools.partial(<function mutual_info_classif at 0x7e1301629800>, random_state=42)), 'model__passthrough': False, 'model__rf__select': 'passthrough'}"
 Stack_ET_RF_KNN_LR,1,3,0.9590898087630113,0.824007262882203,"{'model__et__select': 'passthrough', 'model__final_estimator__model__C': np.float64(0.14544826070394645), 'model__knn__select': SelectPercentile(percentile=50,
-                 score_func=functools.partial(<function mutual_info_classif at 0x72e75e579a80>, random_state=42)), 'model__lr__select': 'passthrough', 'model__passthrough': False, 'model__rf__select': SelectPercentile(percentile=75,
-                 score_func=functools.partial(<function mutual_info_classif at 0x72e75e579a80>, random_state=42))}"
+                 score_func=functools.partial(<function mutual_info_classif at 0x7e1301629800>, random_state=42)), 'model__lr__select': 'passthrough', 'model__passthrough': False, 'model__rf__select': SelectPercentile(percentile=75,
+                 score_func=functools.partial(<function mutual_info_classif at 0x7e1301629800>, random_state=42))}"
 Stack_ET_RF_KNN_LR,1,4,0.8470104091019124,0.7647167911574894,"{'model__et__select': SelectPercentile(percentile=75,
-                 score_func=functools.partial(<function mutual_info_classif at 0x72e75e579a80>, random_state=42)), 'model__final_estimator__model__C': np.float64(1.1031151464493878), 'model__knn__select': 'passthrough', 'model__lr__select': SelectPercentile(percentile=50,
-                 score_func=functools.partial(<function mutual_info_classif at 0x72e75e579a80>, random_state=42)), 'model__passthrough': False, 'model__rf__select': 'passthrough'}"
+                 score_func=functools.partial(<function mutual_info_classif at 0x7e1301629800>, random_state=42)), 'model__final_estimator__model__C': np.float64(1.1031151464493878), 'model__knn__select': 'passthrough', 'model__lr__select': SelectPercentile(percentile=50,
+                 score_func=functools.partial(<function mutual_info_classif at 0x7e1301629800>, random_state=42)), 'model__passthrough': False, 'model__rf__select': 'passthrough'}"
 Stack_ET_RF_KNN_LR,1,5,0.8424110384894699,0.7536151885984502,"{'model__et__select': SelectPercentile(percentile=75,
-                 score_func=functools.partial(<function mutual_info_classif at 0x72e75e579a80>, random_state=42)), 'model__final_estimator__model__C': np.float64(10.245666946656806), 'model__knn__select': 'passthrough', 'model__lr__select': 'passthrough', 'model__passthrough': False, 'model__rf__select': 'passthrough'}"
+                 score_func=functools.partial(<function mutual_info_classif at 0x7e1301629800>, random_state=42)), 'model__final_estimator__model__C': np.float64(10.245666946656806), 'model__knn__select': 'passthrough', 'model__lr__select': 'passthrough', 'model__passthrough': False, 'model__rf__select': 'passthrough'}"
 Stack_ET_RF_KNN_LR,2,1,0.8114478114478115,0.8150184498223715,"{'model__et__select': 'passthrough', 'model__final_estimator__model__C': np.float64(0.040835675152469574), 'model__knn__select': SelectPercentile(percentile=75,
-                 score_func=functools.partial(<function mutual_info_classif at 0x72e75e579a80>, random_state=42)), 'model__lr__select': 'passthrough', 'model__passthrough': False, 'model__rf__select': SelectPercentile(percentile=75,
-                 score_func=functools.partial(<function mutual_info_classif at 0x72e75e579a80>, random_state=42))}"
+                 score_func=functools.partial(<function mutual_info_classif at 0x7e1301629800>, random_state=42)), 'model__lr__select': 'passthrough', 'model__passthrough': False, 'model__rf__select': SelectPercentile(percentile=75,
+                 score_func=functools.partial(<function mutual_info_classif at 0x7e1301629800>, random_state=42))}"
 Stack_ET_RF_KNN_LR,2,2,0.8909897292250234,0.7793887383318276,"{'model__et__select': SelectPercentile(percentile=75,
-                 score_func=functools.partial(<function mutual_info_classif at 0x72e75e579a80>, random_state=42)), 'model__final_estimator__model__C': np.float64(0.5509973774243951), 'model__knn__select': 'passthrough', 'model__lr__select': 'passthrough', 'model__passthrough': True, 'model__rf__select': SelectPercentile(percentile=75,
-                 score_func=functools.partial(<function mutual_info_classif at 0x72e75e579a80>, random_state=42))}"
+                 score_func=functools.partial(<function mutual_info_classif at 0x7e1301629800>, random_state=42)), 'model__final_estimator__model__C': np.float64(0.5509973774243951), 'model__knn__select': 'passthrough', 'model__lr__select': 'passthrough', 'model__passthrough': True, 'model__rf__select': SelectPercentile(percentile=75,
+                 score_func=functools.partial(<function mutual_info_classif at 0x7e1301629800>, random_state=42))}"
 Stack_ET_RF_KNN_LR,2,3,0.802469135802469,0.7847442791907163,"{'model__et__select': SelectPercentile(percentile=75,
-                 score_func=functools.partial(<function mutual_info_classif at 0x72e75e579a80>, random_state=42)), 'model__final_estimator__model__C': np.float64(0.23371457593125172), 'model__knn__select': SelectPercentile(percentile=50,
-                 score_func=functools.partial(<function mutual_info_classif at 0x72e75e579a80>, random_state=42)), 'model__lr__select': SelectPercentile(percentile=75,
-                 score_func=functools.partial(<function mutual_info_classif at 0x72e75e579a80>, random_state=42)), 'model__passthrough': False, 'model__rf__select': SelectPercentile(percentile=75,
-                 score_func=functools.partial(<function mutual_info_classif at 0x72e75e579a80>, random_state=42))}"
+                 score_func=functools.partial(<function mutual_info_classif at 0x7e1301629800>, random_state=42)), 'model__final_estimator__model__C': np.float64(0.23371457593125172), 'model__knn__select': SelectPercentile(percentile=50,
+                 score_func=functools.partial(<function mutual_info_classif at 0x7e1301629800>, random_state=42)), 'model__lr__select': SelectPercentile(percentile=75,
+                 score_func=functools.partial(<function mutual_info_classif at 0x7e1301629800>, random_state=42)), 'model__passthrough': False, 'model__rf__select': SelectPercentile(percentile=75,
+                 score_func=functools.partial(<function mutual_info_classif at 0x7e1301629800>, random_state=42))}"
 Stack_ET_RF_KNN_LR,2,4,0.8339385136770757,0.7329621168274922,"{'model__et__select': 'passthrough', 'model__final_estimator__model__C': np.float64(0.0044245888624385825), 'model__knn__select': SelectPercentile(percentile=50,
-                 score_func=functools.partial(<function mutual_info_classif at 0x72e75e579a80>, random_state=42)), 'model__lr__select': SelectPercentile(percentile=50,
-                 score_func=functools.partial(<function mutual_info_classif at 0x72e75e579a80>, random_state=42)), 'model__passthrough': False, 'model__rf__select': 'passthrough'}"
+                 score_func=functools.partial(<function mutual_info_classif at 0x7e1301629800>, random_state=42)), 'model__lr__select': SelectPercentile(percentile=50,
+                 score_func=functools.partial(<function mutual_info_classif at 0x7e1301629800>, random_state=42)), 'model__passthrough': False, 'model__rf__select': 'passthrough'}"
 Stack_ET_RF_KNN_LR,2,5,0.8995400629387558,0.7948637901411694,"{'model__et__select': 'passthrough', 'model__final_estimator__model__C': np.float64(1.7128830864472935), 'model__knn__select': SelectPercentile(percentile=75,
-                 score_func=functools.partial(<function mutual_info_classif at 0x72e75e579a80>, random_state=42)), 'model__lr__select': SelectPercentile(percentile=75,
-                 score_func=functools.partial(<function mutual_info_classif at 0x72e75e579a80>, random_state=42)), 'model__passthrough': True, 'model__rf__select': SelectPercentile(percentile=50,
-                 score_func=functools.partial(<function mutual_info_classif at 0x72e75e579a80>, random_state=42))}"
+                 score_func=functools.partial(<function mutual_info_classif at 0x7e1301629800>, random_state=42)), 'model__lr__select': SelectPercentile(percentile=75,
+                 score_func=functools.partial(<function mutual_info_classif at 0x7e1301629800>, random_state=42)), 'model__passthrough': True, 'model__rf__select': SelectPercentile(percentile=50,
+                 score_func=functools.partial(<function mutual_info_classif at 0x7e1301629800>, random_state=42))}"
 Stack_ET_RF_KNN_LR,3,1,0.8357383357383358,0.8210305894129424,"{'model__et__select': 'passthrough', 'model__final_estimator__model__C': np.float64(0.06954692885826745), 'model__knn__select': 'passthrough', 'model__lr__select': SelectPercentile(percentile=75,
-                 score_func=functools.partial(<function mutual_info_classif at 0x72e75e579a80>, random_state=42)), 'model__passthrough': True, 'model__rf__select': SelectPercentile(percentile=75,
-                 score_func=functools.partial(<function mutual_info_classif at 0x72e75e579a80>, random_state=42))}"
+                 score_func=functools.partial(<function mutual_info_classif at 0x7e1301629800>, random_state=42)), 'model__passthrough': True, 'model__rf__select': SelectPercentile(percentile=75,
+                 score_func=functools.partial(<function mutual_info_classif at 0x7e1301629800>, random_state=42))}"
 Stack_ET_RF_KNN_LR,3,2,0.8085901027077498,0.8281034681261845,"{'model__et__select': 'passthrough', 'model__final_estimator__model__C': np.float64(0.18389343653494397), 'model__knn__select': 'passthrough', 'model__lr__select': SelectPercentile(percentile=50,
-                 score_func=functools.partial(<function mutual_info_classif at 0x72e75e579a80>, random_state=42)), 'model__passthrough': False, 'model__rf__select': SelectPercentile(percentile=50,
-                 score_func=functools.partial(<function mutual_info_classif at 0x72e75e579a80>, random_state=42))}"
+                 score_func=functools.partial(<function mutual_info_classif at 0x7e1301629800>, random_state=42)), 'model__passthrough': False, 'model__rf__select': SelectPercentile(percentile=50,
+                 score_func=functools.partial(<function mutual_info_classif at 0x7e1301629800>, random_state=42))}"
 Stack_ET_RF_KNN_LR,3,3,0.8946986201888163,0.7568059570809451,"{'model__et__select': SelectPercentile(percentile=50,
-                 score_func=functools.partial(<function mutual_info_classif at 0x72e75e579a80>, random_state=42)), 'model__final_estimator__model__C': np.float64(0.06549339215957933), 'model__knn__select': SelectPercentile(percentile=50,
-                 score_func=functools.partial(<function mutual_info_classif at 0x72e75e579a80>, random_state=42)), 'model__lr__select': 'passthrough', 'model__passthrough': False, 'model__rf__select': SelectPercentile(percentile=50,
-                 score_func=functools.partial(<function mutual_info_classif at 0x72e75e579a80>, random_state=42))}"
+                 score_func=functools.partial(<function mutual_info_classif at 0x7e1301629800>, random_state=42)), 'model__final_estimator__model__C': np.float64(0.06549339215957933), 'model__knn__select': SelectPercentile(percentile=50,
+                 score_func=functools.partial(<function mutual_info_classif at 0x7e1301629800>, random_state=42)), 'model__lr__select': 'passthrough', 'model__passthrough': False, 'model__rf__select': SelectPercentile(percentile=50,
+                 score_func=functools.partial(<function mutual_info_classif at 0x7e1301629800>, random_state=42))}"
 Stack_ET_RF_KNN_LR,3,4,0.907286371338659,0.7469618829733607,"{'model__et__select': 'passthrough', 'model__final_estimator__model__C': np.float64(0.05775567034031689), 'model__knn__select': SelectPercentile(percentile=50,
-                 score_func=functools.partial(<function mutual_info_classif at 0x72e75e579a80>, random_state=42)), 'model__lr__select': SelectPercentile(percentile=75,
-                 score_func=functools.partial(<function mutual_info_classif at 0x72e75e579a80>, random_state=42)), 'model__passthrough': True, 'model__rf__select': 'passthrough'}"
+                 score_func=functools.partial(<function mutual_info_classif at 0x7e1301629800>, random_state=42)), 'model__lr__select': SelectPercentile(percentile=75,
+                 score_func=functools.partial(<function mutual_info_classif at 0x7e1301629800>, random_state=42)), 'model__passthrough': True, 'model__rf__select': 'passthrough'}"
 Stack_ET_RF_KNN_LR,3,5,0.8944565480513192,0.7786295920502041,"{'model__et__select': SelectPercentile(percentile=75,
-                 score_func=functools.partial(<function mutual_info_classif at 0x72e75e579a80>, random_state=42)), 'model__final_estimator__model__C': np.float64(0.05918781711492754), 'model__knn__select': SelectPercentile(percentile=75,
-                 score_func=functools.partial(<function mutual_info_classif at 0x72e75e579a80>, random_state=42)), 'model__lr__select': 'passthrough', 'model__passthrough': True, 'model__rf__select': SelectPercentile(percentile=75,
-                 score_func=functools.partial(<function mutual_info_classif at 0x72e75e579a80>, random_state=42))}"
+                 score_func=functools.partial(<function mutual_info_classif at 0x7e1301629800>, random_state=42)), 'model__final_estimator__model__C': np.float64(0.05918781711492754), 'model__knn__select': SelectPercentile(percentile=75,
+                 score_func=functools.partial(<function mutual_info_classif at 0x7e1301629800>, random_state=42)), 'model__lr__select': 'passthrough', 'model__passthrough': True, 'model__rf__select': SelectPercentile(percentile=75,
+                 score_func=functools.partial(<function mutual_info_classif at 0x7e1301629800>, random_state=42))}"

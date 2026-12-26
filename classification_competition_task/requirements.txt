@@ -1,5 +1,6 @@
 catboost>=1.2.8
 huggingface-hub>=0.36.0
+joblib>=1.5.2
 jupyter_client>=8.7.0
 jupyter_core>=5.9.1
 lightgbm>=4.6.0
@@ -10,7 +11,5 @@ pandas>=2.3.3
 scikit-learn>=1.8.0
 scipy>=1.16.3
 seaborn>=0.13.2
-shap>=0.52.0
-statsmodels>=0.14.6
 tabulate>=0.10.0
 xgboost>=3.1.3
