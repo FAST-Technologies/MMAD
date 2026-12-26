@@ -1,3 +1,2 @@
 select,model__n_estimators,model__min_samples_split,model__min_samples_leaf,model__max_features,model__max_depth,model__criterion,model__class_weight,inner_best_cv_roc_auc
-"SelectPercentile(percentile=75,
-                 score_func=functools.partial(<function mutual_info_classif at 0x7e1301629800>, random_state=42))",1000,2,1,0.7,30,gini,,0.8801039594581793
+passthrough,1000,2,1,0.3,,gini,balanced,0.9015347216327608
