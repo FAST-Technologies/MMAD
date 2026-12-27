@@ -1,0 +1,2 @@
+select,model__n_estimators,model__min_samples_split,model__min_samples_leaf,model__max_features,model__max_depth,model__criterion,model__class_weight,inner_best_cv_roc_auc
+passthrough,1000,2,1,0.3,,gini,balanced,0.9015347216327608
