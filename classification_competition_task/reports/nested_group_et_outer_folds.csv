@@ -1,0 +1,11 @@
+seed,outer_fold,best_candidate_id,best_inner_group_auc,outer_group_auc,best_params,train_rows,valid_rows
+42,1,8,0.7512193566115134,0.7561327561327561,"{'n_estimators': 700, 'max_features': 0.3, 'max_depth': None, 'min_samples_leaf': 1, 'class_weight': None}",721,181
+42,2,8,0.6525669889162237,0.8115468409586056,"{'n_estimators': 700, 'max_features': 0.3, 'max_depth': None, 'min_samples_leaf': 1, 'class_weight': None}",722,180
+42,3,2,0.7109403251888904,0.775357056402808,"{'n_estimators': 500, 'max_features': 0.3, 'max_depth': None, 'min_samples_leaf': 1, 'class_weight': 'balanced'}",722,180
+42,4,8,0.711846219725225,0.8313967562333574,"{'n_estimators': 700, 'max_features': 0.3, 'max_depth': None, 'min_samples_leaf': 1, 'class_weight': None}",722,180
+42,5,7,0.7240158439166091,0.7331932773109244,"{'n_estimators': 700, 'max_features': 0.5, 'max_depth': 20, 'min_samples_leaf': 1, 'class_weight': 'balanced'}",721,181
+123,1,2,0.6941862205342598,0.6998556998556998,"{'n_estimators': 500, 'max_features': 0.3, 'max_depth': None, 'min_samples_leaf': 1, 'class_weight': 'balanced'}",721,181
+123,2,8,0.6956566322419983,0.7147179859598161,"{'n_estimators': 700, 'max_features': 0.3, 'max_depth': None, 'min_samples_leaf': 1, 'class_weight': None}",722,180
+123,3,3,0.7048163449197643,0.6730815783103365,"{'n_estimators': 500, 'max_features': 0.5, 'max_depth': None, 'min_samples_leaf': 1, 'class_weight': 'balanced'}",722,180
+123,4,3,0.6596084816284481,0.7079399661099007,"{'n_estimators': 500, 'max_features': 0.5, 'max_depth': None, 'min_samples_leaf': 1, 'class_weight': 'balanced'}",722,180
+123,5,4,0.7143239545140551,0.7399626517273576,"{'n_estimators': 500, 'max_features': 0.3, 'max_depth': 20, 'min_samples_leaf': 1, 'class_weight': 'balanced'}",721,181

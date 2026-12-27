@@ -1,0 +1,5 @@
+protocol,feature_set,total_validation_rows,total_exact_matches,share_validation_exact_match,max_fold_exact_match_share
+group_mutual_1nn_30,12_features,1804,0,0.0,0.0
+group_mutual_1nn_30,30_features,1804,0,0.0,0.0
+random_stratified,12_features,1804,0,0.0,0.0
+random_stratified,30_features,1804,0,0.0,0.0

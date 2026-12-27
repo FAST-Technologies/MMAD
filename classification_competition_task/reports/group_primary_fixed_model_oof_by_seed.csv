@@ -1,0 +1,17 @@
+feature_set,seed,model,oof_roc_auc
+12_features,42,ExtraTrees_old_fixed,0.7888429196743972
+12_features,42,ExtraTrees_new_search,0.790546767009676
+12_features,42,Stack_old_ET_RF_KNN,0.8093418829672863
+12_features,42,Stack_new_ET_RF_KNN,0.8134887114114575
+12_features,123,ExtraTrees_old_fixed,0.709515627399785
+12_features,123,ExtraTrees_new_search,0.6992061511288589
+12_features,123,Stack_old_ET_RF_KNN,0.752111810781754
+12_features,123,Stack_new_ET_RF_KNN,0.7389129933957916
+30_features,42,ExtraTrees_old_fixed,0.711872216249424
+30_features,42,ExtraTrees_new_search,0.7027626324681308
+30_features,42,Stack_old_ET_RF_KNN,0.7278451850714175
+30_features,42,Stack_new_ET_RF_KNN,0.7512382890493012
+30_features,123,ExtraTrees_old_fixed,0.6700199662110274
+30_features,123,ExtraTrees_new_search,0.6617071110428505
+30_features,123,Stack_old_ET_RF_KNN,0.7041833051758563
+30_features,123,Stack_new_ET_RF_KNN,0.719263553985563

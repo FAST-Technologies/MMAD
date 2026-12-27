@@ -1,0 +1,14 @@
+grouping,feature_set,method,n_groups,n_singletons,n_non_singleton_groups,n_rows_in_non_singleton_groups,share_rows_in_non_singleton_groups,largest_group,median_group_size,groups_with_mixed_labels,share_groups_label_pure,distance_threshold
+12_features__mutual_1nn,12_features,mutual_1NN,548,194,354,708,0.7849223946784922,2,2.0,2,0.9963503649635036,
+12_features__mutual_2NN,12_features,mutual_2NN,353,64,289,838,0.9290465631929047,9,2.0,30,0.9150141643059491,
+12_features__mutual_3NN,12_features,mutual_3NN,212,26,186,876,0.9711751662971175,75,2.0,36,0.8301886792452831,
+12_features__distance_q50,12_features,threshold_graph_q50,652,451,201,451,0.5,10,1.0,2,0.9969325153374233,0.24646118352928298
+12_features__distance_q75,12_features,threshold_graph_q75,467,225,242,677,0.7505543237250555,72,2.0,13,0.9721627408993576,0.3441876235263005
+12_features__distance_q90,12_features,threshold_graph_q90,233,91,142,811,0.8991130820399114,431,2.0,8,0.9656652360515021,0.49778673360332915
+30_features__mutual_1nn,30_features,mutual_1NN,640,378,262,524,0.5809312638580931,2,1.0,15,0.9765625,
+30_features__mutual_2NN,30_features,mutual_2NN,416,176,240,726,0.8048780487804879,12,2.0,42,0.8990384615384616,
+30_features__mutual_3NN,30_features,mutual_3NN,237,98,139,804,0.8913525498891353,105,2.0,35,0.8523206751054853,
+30_features__distance_q50,30_features,threshold_graph_q50,560,451,109,451,0.5,170,1.0,8,0.9857142857142858,1.8640200502911761
+30_features__distance_q75,30_features,threshold_graph_q75,312,226,86,676,0.7494456762749445,486,1.0,4,0.9871794871794872,2.1704886823800784
+30_features__distance_q90,30_features,threshold_graph_q90,133,91,42,811,0.8991130820399114,720,1.0,2,0.9849624060150376,2.5649858927938536
+sequential_blocks_6_within_class,not_distance_based,six_consecutive_rows_within_each_class,151,0,151,902,1.0,6,6.0,0,1.0,
