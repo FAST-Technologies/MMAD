@@ -1,5 +1,5 @@
 Model,Evaluation,Mean ROC-AUC,Std,Directly comparable
-ExtraTrees fixed,Repeated CV (reference only),0.8870709184457072,0.011830702400756942,False
+ExtraTrees_new_search,Repeated CV (reference only),0.8886115804023959,0.015178777150908053,False
 Stacking,Nested CV,0.8822121537910204,0.015514331552993602,True
 ExtraTrees,Nested CV,0.867015115445656,0.01556149841828031,True
 Voting,Nested CV,0.8556545333538116,0.015106622872306961,True
