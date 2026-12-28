@@ -1,0 +1,5 @@
+Feature group,n_features,Nested mean ROC-AUC (historical),Std across repeats (historical),Interpretation
+only_f17_f18,12,0.87644,0.01766,Лучший исторический результат; не критерий текущего выбора
+without_weak,22,0.86843,0.00591,"Устойчивее по std, но средний AUC ниже"
+f17_f18_plus_f452,18,0.86622,0.01565,Добавление f_4_5_2 не улучшило результат
+all_30,30,0.81587,0.01032,Худший из четырёх исторических вариантов

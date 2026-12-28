@@ -1,0 +1,3 @@
+model,package,available,enabled
+XGBoost,xgboost,True,True
+LightGBM,lightgbm,True,True

@@ -1,0 +1,3 @@
+Feature scope,n_features,n_test,n_exact_matches,share_test_matched,n_ambiguous_test_matches,n_test_with_multiple_train_rows
+All_30,30,264,94,0.3560606060606061,0,0
+Only_f17_f18_12,12,264,94,0.3560606060606061,0,0

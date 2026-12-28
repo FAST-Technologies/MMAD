@@ -1,0 +1,3 @@
+feature_set,n_rows,nearest_neighbor_is_adjacent,share_nearest_neighbor_is_adjacent,random_order_adjacent_nn_mean_1000,random_order_adjacent_nn_q95,random_order_empirical_p,mutual_1NN_pairs,mutual_1NN_pairs_same_label,share_mutual_1NN_pairs_same_label,nearest_neighbor_same_label,share_nearest_neighbor_same_label,median_nearest_neighbor_distance,q90_nearest_neighbor_distance
+12_features,902,730,0.8093126385809313,1.993,6.0,0.000999000999000999,354,352,0.9943502824858758,872,0.9667405764966741,0.24646118352928298,0.49778673360332915
+30_features,902,481,0.5332594235033259,1.99,5.0,0.000999000999000999,262,247,0.9427480916030534,804,0.8913525498891353,1.8640200502911761,2.5649858927938536
