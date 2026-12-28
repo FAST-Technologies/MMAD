@@ -1,0 +1,92 @@
+{
+  "train_sha256": "0604a02aaffecede742c89da98aaa23da1e4d0a9fa1485da8b5996760243b955",
+  "test_sha256": "19b87a704bc7462ff13d1951409da19e9b29056064155d25a0205c37cf0ee4d0",
+  "sklearn_version": "1.8.0",
+  "primary_grouping": "union_mutual_1nn_12_30",
+  "core_scenarios": [
+    "30_features__mutual_1nn",
+    "12_features__mutual_1nn",
+    "union_mutual_1nn_12_30"
+  ],
+  "cv_seeds": [
+    42,
+    123,
+    2025,
+    2026,
+    2027
+  ],
+  "submissions": [
+    {
+      "feature_set": "12_features",
+      "model": "ExtraTrees_old_fixed",
+      "filename": "submission_Ямщиков_v71_12_features.csv",
+      "sha256": "7d8a5f0a7e77bad5e06924669b6cede120e0739d9531c20796b054825db59201",
+      "rows": 264,
+      "min": 0.0,
+      "max": 0.9996666666666666,
+      "mean": 0.1256089824339912,
+      "std": 0.1588919215338812,
+      "grouping": "union_mutual_1nn_12_30",
+      "model_seed": 42,
+      "features": [
+        "f_1_1_7__left__v1",
+        "f_1_1_7__right__v1",
+        "f_1_1_7__v1",
+        "f_1_1_7__left__v2",
+        "f_1_1_7__right__v2",
+        "f_1_1_7__v2",
+        "f_1_1_8__left__v1",
+        "f_1_1_8__right__v1",
+        "f_1_1_8__v1",
+        "f_1_1_8__left__v2",
+        "f_1_1_8__right__v2",
+        "f_1_1_8__v2"
+      ]
+    },
+    {
+      "feature_set": "30_features",
+      "model": "ExtraTrees_old_fixed",
+      "filename": "submission_Ямщиков_v71_30_features.csv",
+      "sha256": "ef0e038d28fcfc0be45e991a6859709aa634526df393c40bc1f1df82315207ab",
+      "rows": 264,
+      "min": 0.0,
+      "max": 1.0,
+      "mean": 0.11076239015649174,
+      "std": 0.13987096034667673,
+      "grouping": "union_mutual_1nn_12_30",
+      "model_seed": 42,
+      "features": [
+        "f_1_1_7__left__v1",
+        "f_1_1_7__right__v1",
+        "f_1_1_7__v1",
+        "f_1_1_7__left__v2",
+        "f_1_1_7__right__v2",
+        "f_1_1_7__v2",
+        "f_1_1_8__left__v1",
+        "f_1_1_8__right__v1",
+        "f_1_1_8__v1",
+        "f_1_1_8__left__v2",
+        "f_1_1_8__right__v2",
+        "f_1_1_8__v2",
+        "f_2_7__left__v1__34",
+        "f_2_7__right__v1__34",
+        "f_2_7__v1__34",
+        "f_2_7__left__v2__34",
+        "f_2_7__right__v2__34",
+        "f_2_7__v2__34",
+        "f_2_7__left__v1__48",
+        "f_2_7__right__v1__48",
+        "f_2_7__v1__48",
+        "f_2_7__left__v2__48",
+        "f_2_7__right__v2__48",
+        "f_2_7__v2__48",
+        "f_4_5_2__left__v1__(bw_3)__0_3__min",
+        "f_4_5_2__right__v1__(bw_3)__0_3__min",
+        "f_4_5_2__v1__(bw_3)__0_3__min",
+        "f_4_5_2__left__v2__(bw_3)__0_3__min",
+        "f_4_5_2__right__v2__(bw_3)__0_3__min",
+        "f_4_5_2__v2__(bw_3)__0_3__min"
+      ]
+    }
+  ]
+}
